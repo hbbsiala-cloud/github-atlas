@@ -1,54 +1,162 @@
 {
  "contrast": [
   {
-   "pair": "Text on the page",
-   "light": 15.2,
-   "dark": 16.4
+   "pair": "Text on page",
+   "need": 4.5,
+   "light": 16.1,
+   "dark": 15.95
   },
   {
-   "pair": "Text on a card",
-   "light": 16.2,
-   "dark": 14.9
+   "pair": "Text on surface",
+   "need": 4.5,
+   "light": 17.43,
+   "dark": 14.85
   },
   {
-   "pair": "Small grey text on the page",
-   "light": 6.9,
-   "dark": 8.4
+   "pair": "Text on raised surface",
+   "need": 4.5,
+   "light": 14.72,
+   "dark": 13.29
   },
   {
-   "pair": "Small grey text on a card",
-   "light": 7.4,
-   "dark": 7.6
+   "pair": "Muted text on page",
+   "need": 4.5,
+   "light": 6.29,
+   "dark": 7.38
   },
   {
-   "pair": "Text on the orange button",
-   "light": 5.7,
+   "pair": "Muted text on surface",
+   "need": 4.5,
+   "light": 6.81,
+   "dark": 6.87
+  },
+  {
+   "pair": "Muted text on raised surface",
+   "need": 4.5,
+   "light": 5.75,
+   "dark": 6.15
+  },
+  {
+   "pair": "Accent text on surface",
+   "need": 4.5,
+   "light": 5.59,
+   "dark": 8.85
+  },
+  {
+   "pair": "Accent text on page",
+   "need": 4.5,
+   "light": 5.16,
+   "dark": 9.5
+  },
+  {
+   "pair": "Text on accent button",
+   "need": 4.5,
+   "light": 5.59,
    "dark": 8.0
   },
   {
-   "pair": "Green status on a card",
-   "light": 5.4,
-   "dark": 7.7
+   "pair": "Good on surface",
+   "need": 4.5,
+   "light": 5.38,
+   "dark": 7.83
   },
   {
-   "pair": "Blue status on a card",
-   "light": 6.7,
-   "dark": 7.9
+   "pair": "Info on surface",
+   "need": 4.5,
+   "light": 5.67,
+   "dark": 7.69
   },
   {
-   "pair": "Amber status on a card",
-   "light": 5.9,
-   "dark": 8.6
+   "pair": "Warning on surface",
+   "need": 4.5,
+   "light": 5.93,
+   "dark": 8.89
   },
   {
-   "pair": "Red status on a card",
-   "light": 5.2,
-   "dark": 6.8
-  },
-  {
-   "pair": "Grey status on a card",
-   "light": 5.6,
+   "pair": "Danger on surface",
+   "need": 4.5,
+   "light": 5.46,
    "dark": 7.6
+  },
+  {
+   "pair": "Good on page",
+   "need": 4.5,
+   "light": 4.97,
+   "dark": 8.41
+  },
+  {
+   "pair": "Warning on page",
+   "need": 4.5,
+   "light": 5.47,
+   "dark": 9.54
+  },
+  {
+   "pair": "Danger on page",
+   "need": 4.5,
+   "light": 5.04,
+   "dark": 8.16
+  },
+  {
+   "pair": "Info on page",
+   "need": 4.5,
+   "light": 5.23,
+   "dark": 8.26
+  },
+  {
+   "pair": "Control border on surface",
+   "need": 3,
+   "light": 3.72,
+   "dark": 4.2
+  },
+  {
+   "pair": "Control border on page",
+   "need": 3,
+   "light": 3.43,
+   "dark": 4.5
+  },
+  {
+   "pair": "Focus ring on page",
+   "need": 3,
+   "light": 5.16,
+   "dark": 9.5
+  },
+  {
+   "pair": "Focus ring on raised surface",
+   "need": 3,
+   "light": 4.72,
+   "dark": 7.92
   }
- ]
+ ],
+ "tokens": {
+  "light": {
+   "page": "#f6f6f3",
+   "surface": "#ffffff",
+   "raised": "#ecece8",
+   "line": "#d8d8d2",
+   "edge": "#85857d",
+   "text": "#1a1a18",
+   "mute": "#5c5b55",
+   "accent": "#0b7285",
+   "on-accent": "#ffffff",
+   "good": "#1f7a3a",
+   "info": "#3b5bdb",
+   "warn": "#8a5a00",
+   "bad": "#c92a2a"
+  },
+  "dark": {
+   "page": "#111110",
+   "surface": "#191918",
+   "raised": "#232321",
+   "line": "#34342f",
+   "edge": "#7d7c74",
+   "text": "#ecece8",
+   "mute": "#a3a29b",
+   "accent": "#3bc9db",
+   "on-accent": "#06262b",
+   "good": "#56c271",
+   "info": "#91a7ff",
+   "warn": "#e5b03c",
+   "bad": "#ff8787"
+  }
+ }
 }

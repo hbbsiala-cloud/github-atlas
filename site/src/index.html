@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GitHub Atlas</title>
+<meta name="description" content="GitHub projects in plain words, with what people say, videos and articles, and light security-check results. An independent project.">
+<meta name="color-scheme" content="dark light">
+<script>try{var t=localStorage.getItem("atlas-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>/*CSS*/</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"GitHub Atlas","description":"A plain-language catalogue of GitHub projects with community verdicts and light security-check results.","keywords":["GitHub","open source","AI tools","security check"]}</script>
+</head>
+<body>
+<!--ICONS-->
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#feed" aria-label="GitHub Atlas, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="18.4" cy="5.6" r="2.4" fill="var(--accent)"/></svg><h1>GitHub Atlas</h1></a>
+<div class="find"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search all repositories" aria-label="Search all repositories" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
+<nav class="tabs" aria-label="Sections">
+<a href="#feed">Feed</a><a href="#explore">Explore</a><a href="#picks">Picks</a><a href="#map">Map</a><a href="#for-ai">For your AI</a><a href="#built-with">Built with</a><a href="#about">About</a>
+</nav>
+<button class="iconbtn" id="keysbtn" aria-label="Keyboard shortcuts"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></button>
+<button class="iconbtn" id="themebtn" aria-label="Switch to light theme"><svg class="ic" aria-hidden="true"><use id="themeicon" href="#i-sun"/></svg></button>
+</div></header>
+<div class="statusline"><div class="wrap" id="status" aria-live="off"></div></div>
+
+<main id="main" class="wrap" tabindex="-1">
+
+<section id="view-feed" aria-labelledby="h-feed">
+<div class="cols"><div>
+<div class="viewhead"><h2 id="h-feed">Feed</h2><span class="small" id="feednote"></span></div>
+<div class="seg" id="feedkinds" role="group" aria-label="Kind of post"></div>
+<div class="panel" id="feed-list" style="margin-top:12px"></div>
+<button class="btn more" id="feedmore" hidden>Show more</button>
+</div><aside class="side" id="side" aria-label="Highlights"></aside></div>
+</section>
+
+<section id="view-list" hidden aria-labelledby="h-list">
+<div class="layout">
+<details class="filters" id="filters" open><summary><svg class="ic" aria-hidden="true"><use href="#i-filter"/></svg>Filters</summary>
+<h2 class="sr">Filters</h2>
+<h3>Categories</h3><div class="catlist" id="cats" role="group" aria-label="Categories"></div>
+<h3>Evidence</h3>
+<label class="fld" style="margin-top:0">What people say<select id="f-verdict"><option value="">Any</option><option value="1">Top</option><option value="2">Promising</option><option value="3">Too early</option><option value="4">Caution</option><option value="0">Not searched yet</option></select></label>
+<label class="fld">Security check<select id="f-sec"><option value="">Any</option><option value="ok">Passed light check</option><option value="stale">Passed, code changed since</option><option value="hold">On hold</option><option value="none">Not checked</option></select></label>
+<h3>Repository</h3>
+<label class="fld" style="margin-top:0">Language<select id="f-lang"><option value="">Any</option></select></label>
+<label class="fld">Licence<select id="f-lic"><option value="">Any</option></select></label>
+<label class="fld">Last push<select id="f-push"><option value="">Any time</option><option value="30">Last 30 days</option><option value="365">Last 12 months</option></select></label>
+<label class="fld">Created<select id="f-era"><option value="">Any time</option><option value="new">This year</option><option value="classic">Before this year</option></select></label>
+<h3>Use case</h3><div class="seg" id="jobs" role="group" aria-label="Use case"></div>
+</details>
+<div>
+<div class="viewhead"><h2 id="h-list">Explore</h2><span class="small" id="active"></span></div>
+<details class="panel ask" id="ask" hidden><summary>Describe what you need and let Claude suggest repositories</summary>
+<label class="fld">What you need<textarea id="need" placeholder="Example: I sell handmade soap online and want help writing product pages and making short videos."></textarea></label>
+<p style="margin-top:8px"><button class="btn primary" id="askgo">Suggest repositories</button></p>
+<p class="small" style="margin-top:6px">Claude reads only the short descriptions on this page. Treat its answer as a starting point and open each repository to check.</p>
+<div id="askout" aria-live="polite"></div></details>
+<div class="toolbar"><span class="count" id="count" aria-live="polite"></span>
+<select id="f-sort" aria-label="Sort by" style="width:auto"><option value="best">Best evidence first</option><option value="stars">Most stars</option><option value="pushed">Recently pushed</option><option value="new">Newest repositories</option><option value="rise">Most stars gained since listed</option></select>
+<button class="btn" id="onlyfollow" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><span>Following</span></button>
+<button class="iconbtn" id="v-rows" aria-pressed="true" aria-label="Show as rows"><svg class="ic" aria-hidden="true"><use href="#i-rows-3"/></svg></button>
+<button class="iconbtn" id="v-cards" aria-pressed="false" aria-label="Show as cards"><svg class="ic" aria-hidden="true"><use href="#i-layout-grid"/></svg></button>
+<button class="btn" id="reset">Clear filters</button></div>
+<div id="list"></div>
+<button class="btn more" id="more" hidden>Show more</button>
+</div></div>
+</section>
+
+<section id="view-map" hidden aria-labelledby="h-map">
+<h2 id="h-map">Map</h2><p class="small">Each block is a category. The bar shows how many repositories it holds. Press one to explore it.</p>
+<div id="mapblocks"></div>
+<div class="section" id="langsec" hidden><h2>Languages</h2><p class="small">Main language of each repository, as GitHub reports it.</p><div id="langs"></div></div>
+<div class="section"><h2>Owners with several repositories</h2><p class="small">Press an owner to see everything they publish here.</p><div class="seg" id="makers"></div></div>
+<div class="section"><h2>Big companies</h2><p class="small">Repositories published by large companies.</p><div class="seg" id="companies"></div></div>
+<div class="section"><h2>Universities and labs</h2><p class="small">Repositories from research groups.</p><div class="seg" id="labs"></div></div>
+</section>
+
+<section id="view-ai" hidden aria-labelledby="h-ai"><div class="prose">
+<h2 id="h-ai">Give this catalogue to your AI</h2>
+<p>Everything here is also plain data, so an AI assistant can read it without scraping pages.</p>
+<p class="actions"><button class="btn primary" id="cp-md"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy the catalogue as text</button><button class="btn" id="cp-json">Copy as JSON</button><button class="btn" id="cp-follow">Copy briefs of repositories I follow</button></p>
+<div class="small" id="cp-msg" aria-live="polite"></div>
+<h2>One repository at a time</h2>
+<p>Open any repository and press Copy brief. The brief holds the description, what people say with sources, the security result and the links we collected and read ourselves.</p>
+<h2>Files an AI tool can fetch</h2>
+<ul id="endpoints"></ul>
+<p>The project also ships a small MCP server (<code>mcp/atlas_mcp.py</code>), so an assistant such as Claude can search the catalogue as a tool.</p>
+<h2>What your AI should know</h2>
+<p>A passed security check is a light check of one version. Visitor notes are not verified. Videos found automatically are left out of every file and brief meant for AI, because nobody has watched them and their titles are written by strangers. We link to videos and articles and describe them in our own words; we do not copy them.</p>
+</div></section>
+
+<section id="view-built" hidden aria-labelledby="h-built"><div id="built"></div></section>
+
+<section id="view-about" hidden aria-labelledby="h-about"><div class="prose">
+<p class="small" style="margin-bottom:14px">More: <a href="#for-ai">For your AI</a> · <a href="#built-with">Built with</a></p>
+<h2 id="h-about">Why this exists</h2>
+<p>GitHub and social media hold a mountain of projects. This atlas collects useful ones, explains them in plain words, and puts the evidence next to each: how popular it is, what people who tried it say, and what a light security check found. We give the facts. You choose.</p>
+<h2>The path every repository follows</h2>
+<ol class="steps" id="steps"></ol>
+<h2>What the labels mean</h2>
+<p><b>Top</b>: people who used it say it works well. <b>Promising</b>: strong interest, not proven. <b>Too early</b>: little or nothing said. <b>Caution</b>: a real catch. <b>Not searched</b>: we have not looked yet.</p>
+<p><b>Passed light check</b>: scanning tools looked for warning signs in one version of the code, and a reviewer read what they flagged. Nothing harmful was found in what was read. The code was never run. <b>On hold</b>: an important part was too big to read, so treat it as not checked. <b>Code changed since</b>: the repository changed after our check, and the newer code is not checked.</p>
+<h2>How far to trust the security check</h2>
+<p>We tested our own scanner with 30 harmless files that imitate known attack styles. It caught 15, gave a weak signal on 4, missed 10 and skipped 1 large file. So a pass means no obvious warning signs. It is not proof of safety. Files over 1 MB, ready-made downloads and AI models were not checked.</p>
+<h2>How it stays fresh</h2>
+<p>Every few minutes a small script asks GitHub for each repository's stars, forks, language, licence, last push and latest release. It needs no AI, so it costs almost nothing. Judgement work, such as reading what people say or checking security, is done less often and is dated on each repository.</p>
+<h2>Share your experience</h2>
+<p id="about-share"></p>
+<h2>Videos, articles and discussions</h2>
+<p>For each researched repository we list what we found and say how far we read each one. Videos found automatically by a daily YouTube search are marked as such: nobody here has watched them. We link and describe in our own words. We do not copy other people's work.</p>
+<h2>What this page loads</h2>
+<p id="about-privacy"></p>
+<h2>Credits</h2>
+<p>Icons are <a href="https://lucide.dev" target="_blank" rel="noopener">Lucide</a> (ISC licence). Type is IBM Plex (SIL Open Font Licence). The working method borrows from open projects in the catalogue; the <a href="#built-with">Built with</a> page lists each one, what was taken from it and what was checked.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p>Independent project. Not affiliated with, sponsored by or endorsed by GitHub.</p>
+<p>Stars show popularity, not quality or safety. Descriptions are short summaries and were not tested. A passed security check covers one version and is not a guarantee. This is a selection, not all of GitHub.</p>
+</div></footer>
+
+<nav class="dock" aria-label="Sections">
+<a href="#feed"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg>Feed</a>
+<a href="#explore"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>Explore</a>
+<a href="#picks"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Picks</a>
+<a href="#map"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Map</a>
+<a href="#about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>About</a>
+</nav>
+
+<dialog id="dlg" aria-labelledby="dlg-title"><div class="sheet" id="sheet"></div></dialog>
+<dialog id="keys" aria-labelledby="keys-title"><div class="keys">
+<h2 id="keys-title">Keyboard shortcuts</h2>
+<dl><dt><kbd>/</kbd></dt><dd>Search all repositories</dd><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Move down and up the list</dd><dt><kbd>Enter</kbd></dt><dd>Open the highlighted repository</dd><dt><kbd>f</kbd></dt><dd>Follow or unfollow it</dd><dt><kbd>t</kbd></dt><dd>Switch light and dark</dd><dt><kbd>?</kbd></dt><dd>Show this list</dd><dt><kbd>Esc</kbd></dt><dd>Close</dd></dl>
+<p><button class="btn" id="keys-x">Close</button></p></div></dialog>
+<noscript><div class="crash">This page needs JavaScript to show the catalogue. The same data is in plain files: <a href="llms.txt">llms.txt</a> and <a href="api/projects.json">api/projects.json</a>.</div></noscript>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+/*JS*/
+</script>
+</body>
+</html>

@@ -1,18 +1,26 @@
 [
  {
+  "repo": "lucide-icons/lucide",
+  "licence": "ISC",
+  "use": "Used directly",
+  "took": "36 icons, copied as drawing files from its official package. No program was run.",
+  "where": "Every icon on the site: search, star, shields for the security result, bell for follow, and the rest.",
+  "status": "Used"
+ },
+ {
   "repo": "walkinglabs/learn-harness-engineering",
   "licence": "MIT",
   "use": "Copied and adapted",
-  "took": "The starter layout for agent work: AGENTS.md, init.sh, feature_list.json and a progress log, plus the AGENTS.md sections (startup steps, routing map, working contract, definition of done, end of session).",
-  "where": "Our files use that layout, rewritten for this project. This is what lets any AI pick the work up without getting lost.",
+  "took": "Its repository template, file for file: AGENTS.md, init.sh, a feature list with status and evidence, a progress log with a verified-state block, a session handoff, a clean-state checklist, an evaluator rubric and a quality document.",
+  "where": "feature_list.json, progress.md and docs/harness/ now follow its templates. A reviewer found the first attempt matched only the file names; that is corrected.",
   "status": "Used"
  },
  {
   "repo": "addyosmani/agent-skills",
   "licence": "MIT",
   "use": "Copied and adapted",
-  "took": "The shape of a skill file, and its accessibility checks.",
-  "where": "The six guides in skills/. Contrast is measured for ten colour pairs and shown on this page. Its automatic audit tool was not run.",
+  "took": "The anatomy of a skill (overview, when to use, process, common rationalizations, red flags, verification) and its accessibility checklist.",
+  "where": "All six guides in skills/ follow that anatomy. Contrast of 21 colour pairs is measured on every build; labels, heading order, focus and touch targets were checked by an independent reviewer.",
   "status": "Used"
  },
  {
@@ -27,57 +35,57 @@
   "repo": "abdiraimov-otabek/dashboard-design-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
-  "took": "Its everywhere rules: say a number once, calm until something is wrong, design the stale state, width grows with the screen.",
-  "where": "One freshness line; the dot turns amber when live facts are older than 30 minutes; the page now uses up to 1,440 pixels of width.",
+  "took": "Calm controls, one status line, numbers in mono type, dense tables before cards.",
+  "where": "The mono status line under the header (the dot turns amber when facts are older than 30 minutes) and the row view in Explore.",
   "status": "Used"
  },
  {
   "repo": "heydamir/unslop",
   "licence": "CC BY 4.0",
   "use": "Used directly (rules applied)",
-  "took": "Its spacing, weight and label rules. Its advice to remove colour was dropped at the owner's request.",
-  "where": "Spacing on a 4-pixel grid, calm headings, sentence-case labels. Credit: Damir Sokolovsky, CC BY 4.0.",
+  "took": "Its rule file, applied by an independent reviewer as a checklist: neutral backgrounds, colour only for meaning, sentence case, not everything a pill, keyboard shortcuts shown as keycaps.",
+  "where": "Graphite page, tags with 4-pixel corners, sentence-case labels, the / keycap in the search field. Credit: Damir Sokolovsky, CC BY 4.0.",
   "status": "Used"
  },
  {
   "repo": "Leonxlnx/taste-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
-  "took": "Its dashboard rules: start inside the task, pair every answer with its evidence, restore the reader's choices and position.",
-  "where": "Each card pairs the verdict and the security status; closing a project returns you to where you were in the list.",
+  "took": "Its rules on card grids, badges, icons and copy: no card trios, no letter in a circle, cut slogans, say what changed.",
+  "where": "Rows instead of card grids, Lucide icons, generated owner patterns instead of letters, the slogan removed, release posts that carry the release title.",
   "status": "Used"
  },
  {
   "repo": "nexu-io/open-design",
   "licence": "Apache-2.0",
   "use": "Copied and adapted",
-  "took": "Its \"colorful\" design system: page yellow, white cards, warm highlight, orange accent, rounder corners.",
-  "where": "Every colour and corner on the site. We kept our own fonts and changed the button text to dark, because white on its orange measures only 2.9 for contrast.",
-  "status": "Used"
+  "took": "We copied its warm 'friendly' colour system in the previous version.",
+  "where": "Replaced. An independent reviewer judged the cream page wrong for developers, and the owner called it slop. Nothing of it remains on the site.",
+  "status": "Not used"
  },
  {
   "repo": "kaankiziltug/logo-design-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
   "took": "Its process: list the tired symbols, write concepts, build in plain shapes, test at 16 pixels.",
-  "where": "Three logo ideas on this page; the first is in the top bar.",
+  "where": "Three logo ideas on this page; the first is in the header, now with the accent dot in cyan.",
   "status": "Used"
  },
  {
   "repo": "coreyhaines31/marketingskills",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
-  "took": "Its page-conversion checklist (say what this is in 5 seconds, one clear main action) and its community rules (value to members first, recruit 20 to 50 founding members by hand before opening).",
-  "where": "The headline now says what the site does for the visitor; the feed has one main button. The founding-member rule is in the launch plan, not yet carried out.",
-  "status": "Used"
+  "took": "Its headline advice shaped the previous version.",
+  "where": "The headline was removed: for this audience taste-skill's rule (cut slogans) won. Nothing of it remains on the site.",
+  "status": "Not used"
  },
  {
   "repo": "mattpocock/skills",
   "licence": "MIT",
   "use": "Inspired",
-  "took": "A shared glossary so people and agents use the same short words, and asking hard questions before building.",
-  "where": "GLOSSARY.md defines our labels once. docs/OPEN-QUESTIONS.md lists what I would have asked you. Its coding skills were not needed.",
-  "status": "Idea used"
+  "took": "Its glossary format (one term, a tight definition, words to avoid, flagged ambiguities) and its habit of one file per decision.",
+  "where": "GLOSSARY.md and docs/adr/ follow its formats. The site's labels (Repository, Verdict, Light check) come from that glossary.",
+  "status": "Used"
  },
  {
   "repo": "tigerless-labs/agent-memory",
@@ -107,9 +115,9 @@
   "repo": "cloudflare/security-audit-skill",
   "licence": "MIT",
   "use": "Inspired",
-  "took": "The checker of a finding is never its finder; a lead that cannot be confirmed stays open; one run finds about half.",
-  "where": "This matches our audit step and the On hold label. Their half matches our own test: 15 of 30 planted cases caught.",
-  "status": "Idea used"
+  "took": "Its method: list candidate findings, try to disprove each by reading the code path end to end, report only what survives, and mark the rest as needing validation.",
+  "where": "An independent reviewer ran that method on this site's own code and found nine problems; eight are fixed (table above). The same method is now step 3 of skills/security-check.",
+  "status": "Used"
  },
  {
   "repo": "blader/humanizer",
@@ -140,7 +148,7 @@
   "licence": "MIT",
   "use": "Inspired",
   "took": "Watch what is rising, then check later whether it held.",
-  "where": "\"Growing fastest since listed\" beside the feed, from the stars at listing and the stars now.",
+  "where": "'Stars gained since listed' beside the feed, and the same order as a sort choice in Explore.",
   "status": "Idea used"
  },
  {
@@ -148,7 +156,7 @@
   "licence": "MIT",
   "use": "Inspired",
   "took": "Its pipeline order: score items, then group the ones about the same thing.",
-  "where": "The feed groups a project's videos into one post and mixes videos, releases, discussions and articles, so releases no longer bury everything else.",
+  "where": "The feed groups a repository's videos into one post. Its mixing of kinds was removed because it broke newest-first order.",
   "status": "Idea used"
  },
  {
@@ -188,7 +196,7 @@
   "licence": "MIT",
   "use": "Inspired",
   "took": "A product page puts the key facts and the proof above the fold.",
-  "where": "Each project page opens with one line of facts: what people say, security status, videos, experiences.",
+  "where": "Each repository page opens with a grid of key facts: stars, forks, language, licence, last push, latest release.",
   "status": "Idea used"
  },
  {
@@ -196,7 +204,7 @@
   "licence": "MIT",
   "use": "Inspired",
   "took": "A community needs moderation before it opens.",
-  "where": "On the public site a visitor shares an experience through GitHub, and it appears only after the owner approves it.",
+  "where": "On the public site a visitor shares an experience through GitHub; it appears only after the owner approves it and disappears if edited afterwards.",
   "status": "Idea used"
  },
  {

@@ -9,3 +9,6 @@
 7. **Experiences are short, unverified and labelled so.** One note per person per project; the owner can remove notes.
 8. **Ideas from other repos are re-implemented, not pasted.** Layouts and formats are adapted under their licences, with credit in `docs/REPO-USAGE.md`.
 9. **Nothing from a catalogued project is ever run.**
+
+
+From 23 December 2026, each new decision is its own file in `docs/adr/`.

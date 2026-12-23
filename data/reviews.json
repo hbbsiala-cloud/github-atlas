@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-23",
+ "note": "Reviewers that did not build the site read the code and the pictures on 23 December. Each row is one thing they found and where it stands now. The design was then looked at a second time by a fresh reviewer, who downgraded four of our own 'fixed' marks; the table shows their count, not ours.",
+ "reviewers": [
+  {
+   "name": "Design, for the GitHub visitor",
+   "items": [
+    {
+     "what": "Cream-yellow page read as a marketing site, not a developer tool",
+     "state": "fixed",
+     "how": "Graphite greys, dark by default, one cyan accent"
+    },
+    {
+     "what": "No way to switch between light and dark",
+     "state": "fixed",
+     "how": "Theme button in the header, remembered in the browser; t on the keyboard"
+    },
+    {
+     "what": "Repository identity hidden: no owner/name, language, licence, forks or last push",
+     "state": "partly",
+     "how": "owner/name in mono type everywhere; language, forks and topics appear once the updater's first run with the new query has finished"
+    },
+    {
+     "what": "Six big cards per screen out of 548",
+     "state": "fixed",
+     "how": "Dense rows by default with sortable Stars and Pushed; cards are optional"
+    },
+    {
+     "what": "Accent orange looked like the danger colour",
+     "state": "fixed",
+     "how": "Accent is cyan; danger is a true red"
+    },
+    {
+     "what": "Everything was a pill",
+     "state": "fixed",
+     "how": "Corners of 4, 6, 8 and 12 pixels by role"
+    },
+    {
+     "what": "No keyboard support",
+     "state": "fixed",
+     "how": "/ search, j and k move, Enter opens, f follows, ? lists them"
+    },
+    {
+     "what": "Slogan and status repeated on every tab",
+     "state": "fixed",
+     "how": "Slogan removed; one mono status line"
+    },
+    {
+     "what": "Feed items said little about what changed",
+     "state": "partly",
+     "how": "Releases show the release title when GitHub has one; posts are grouped by day. A weekly star change needs history we have only started to keep"
+    },
+    {
+     "what": "Three coloured badges per card, verdicts in capitals",
+     "state": "partly",
+     "how": "Category is a coloured dot and text; verdicts in sentence case; unchecked rows show nothing. Checked rows still carry two outlined tags"
+    },
+    {
+     "what": "No icon set; letters in circles as avatars",
+     "state": "fixed",
+     "how": "Lucide icons; avatars are the owner's picture over a generated pattern"
+    },
+    {
+     "what": "Explore opened with job chips and plain drop-downs",
+     "state": "partly",
+     "how": "Sort, evidence, language, licence and last push come first; the drop-downs are still the browser's own"
+    }
+   ]
+  },
+  {
+   "name": "Design, second look",
+   "items": [
+    {
+     "what": "The feed was a release ticker: 83 pixels per release, with repeated labels",
+     "state": "fixed",
+     "how": "A release is one 40-pixel line: owner/name, tag, what the repository does"
+    },
+    {
+     "what": "Unchecked rows drew an empty shield box; evidence tags were ragged",
+     "state": "fixed",
+     "how": "Nothing is drawn for unchecked rows; People say and Security check are two aligned columns"
+    },
+    {
+     "what": "Map caption promised sizes it did not deliver",
+     "state": "fixed",
+     "how": "Equal blocks, each with a bar for its count"
+    },
+    {
+     "what": "Filters: sort duplicated the column headers; categories below the fold",
+     "state": "fixed",
+     "how": "Sort moved to the toolbar with a chevron on the active column; categories come first"
+    },
+    {
+     "what": "Repository page: side stripes, a gain without a baseline, a missing date",
+     "state": "fixed",
+     "how": "Stripes removed; 'Gained since listed' is its own fact; the date shows"
+    },
+    {
+     "what": "Kind icons borrowed warning colours; spacing off the 4-pixel grid",
+     "state": "fixed",
+     "how": "Icons are neutral; paddings moved to 4, 8, 12 and 16"
+    },
+    {
+     "what": "Phone: tall header, wrapping chips, last push hidden",
+     "state": "partly",
+     "how": "Status line shortened, chips scroll sideways, last push shown. Checked at a narrow window, not on a phone"
+    },
+    {
+     "what": "The words address a beginner: simplified descriptions instead of GitHub's own",
+     "state": "partly",
+     "how": "The owner asked for plain words, so they stay. The owner's own description, topics, language and licence are added to each repository page from GitHub"
+    },
+    {
+     "what": "Tabs that talk about the site itself (Built with, For your AI)",
+     "state": "open",
+     "how": "Kept: the owner asked to see what each repo contributed"
+    },
+    {
+     "what": "Dark is forced even when the visitor's system is set to light",
+     "state": "open",
+     "how": "Kept as a decision for this audience (docs/adr/0001); the switch is one press"
+    }
+   ]
+  },
+  {
+   "name": "Code, accessibility and structure",
+   "items": [
+    {
+     "what": "If GitHub's API failed once, stars, licences and releases were wiped for every repository",
+     "state": "fixed",
+     "how": "The fallback now keeps every fact it cannot re-read; tested offline"
+    },
+    {
+     "what": "A broken API answer could mark 50 repositories as gone",
+     "state": "fixed",
+     "how": "Only GitHub's own NOT_FOUND counts; any other gap stops the run; tested offline"
+    },
+    {
+     "what": "Closing a repository page collapsed the list and lost your place",
+     "state": "fixed",
+     "how": "The list is left alone on close; Back closes the page instead of reopening it"
+    },
+    {
+     "what": "A half-typed note was wiped when new data arrived",
+     "state": "fixed",
+     "how": "The note form is redrawn only when untouched; saving waits until your notes have loaded"
+    },
+    {
+     "what": "A second layer of styles overrode the first",
+     "state": "fixed",
+     "how": "Stylesheet rewritten once, in its own file, with a check against !important"
+    },
+    {
+     "what": "The year 2026 was written into the page code",
+     "state": "fixed",
+     "how": "Dates are worked out from today; a check blocks hard-coded years"
+    },
+    {
+     "what": "Feed order mixed dated and undated links",
+     "state": "fixed",
+     "how": "Latest shows only dated events, newest first; undated links sit under their own tabs"
+    },
+    {
+     "what": "Blank page if the script failed",
+     "state": "fixed",
+     "how": "A message with links to the plain data files"
+    },
+    {
+     "what": "Phone: seven tabs in a scrolling bar, zooming inputs, close button scrolling away",
+     "state": "fixed",
+     "how": "Five fixed tabs, 16-pixel inputs on touch screens, sticky header on the repository page"
+    },
+    {
+     "what": "Keyboard focus lost on every Follow press",
+     "state": "fixed",
+     "how": "Buttons are updated in place"
+    },
+    {
+     "what": "Inputs without labels, skipped heading levels, colour-only status, small touch targets",
+     "state": "fixed",
+     "how": "Labels on every field, a heading per view, text beside every colour, 32-pixel targets (44 on touch)"
+    },
+    {
+     "what": "Focus ring and input borders too faint",
+     "state": "fixed",
+     "how": "Both measured: 3 or more against every background"
+    },
+    {
+     "what": "The two automatic jobs could push each other out, and a crash counted as 'no change'",
+     "state": "fixed",
+     "how": "Separate queues, an explicit exit code, publishing before saving"
+    },
+    {
+     "what": "Video search matched everyday words such as 'skills'",
+     "state": "fixed",
+     "how": "The title must name the repository as a whole word; short names also need the owner"
+    },
+    {
+     "what": "Files named like the repos' templates, but not filled like them",
+     "state": "fixed",
+     "how": "Feature list, progress log, skills, glossary and decision records rewritten to the templates"
+    },
+    {
+     "what": "The site is republished every five minutes even when nothing changed",
+     "state": "open",
+     "how": "Kept on purpose: it is what keeps stars fresh"
+    },
+    {
+     "what": "The checks only read the page code; nothing opens it in a browser automatically",
+     "state": "open",
+     "how": "Looked at by hand in an emulator each time; an automatic browser test is not set up"
+    }
+   ]
+  },
+  {
+   "name": "Security",
+   "items": [
+    {
+     "what": "An approved visitor note could be rewritten by its author afterwards",
+     "state": "fixed",
+     "how": "A note edited or retitled after approval disappears until approved again; closed issues are ignored; tested offline"
+    },
+    {
+     "what": "Videos found automatically were published unreviewed, and their titles reached visitors' AI tools",
+     "state": "partly",
+     "how": "They are now kept out of every brief and data file for AI and labelled as not watched; they still appear on the site unreviewed"
+    },
+    {
+     "what": "Repositories were tracked by name only, so a re-registered name would inherit the verdict",
+     "state": "fixed",
+     "how": "GitHub's permanent id is stored on first sight; a mismatch marks the repository as not reachable"
+    },
+    {
+     "what": "Some data files reached the page without being checked",
+     "state": "fixed",
+     "how": "Kinds, links, colours, dates and notes are checked before every publish; colours and links are checked again in the page"
+    },
+    {
+     "what": "Link stripping missed capital letters and bare addresses",
+     "state": "fixed",
+     "how": "Links, bare addresses and invisible characters are removed; tested offline"
+    },
+    {
+     "what": "The job that reads strangers' text also held publishing rights",
+     "state": "fixed",
+     "how": "Rights are set per job; build steps are pinned to exact versions"
+    },
+    {
+     "what": "Addresses such as #constructor broke the page",
+     "state": "fixed",
+     "how": "Look-ups no longer touch built-in names"
+    },
+    {
+     "what": "Fonts came from Google on every visit",
+     "state": "fixed",
+     "how": "Fonts are served from this site; pictures are requested without a referrer; About says what loads"
+    },
+    {
+     "what": "On the Claude page, a visitor's optional link is shown without review",
+     "state": "open",
+     "how": "Shown as an https link marked not verified; needs a moderation step"
+    }
+   ]
+  },
+  {
+   "name": "Code and security, second look",
+   "items": [
+    {
+     "what": "All eleven earlier fixes re-read end to end: seven held, four held in part",
+     "state": "fixed",
+     "how": "The four gaps are the next rows"
+    },
+    {
+     "what": "A visitor note containing the plain word 'http' would have stopped every publish",
+     "state": "fixed",
+     "how": "The check now looks for an address, not the word"
+    },
+    {
+     "what": "One over-long release link from any repository would have stopped every publish",
+     "state": "fixed",
+     "how": "The updater drops a link that is not a plain https address; tested"
+    },
+    {
+     "what": "The skip link jumped to the Feed tab",
+     "state": "fixed",
+     "how": "It now moves focus to the content"
+    },
+    {
+     "what": "In the fallback mode, a re-registered repository name looked reachable again",
+     "state": "fixed",
+     "how": "The fallback keeps it marked; tested"
+    },
+    {
+     "what": "One blocked repository could force the fallback mode on every run",
+     "state": "fixed",
+     "how": "An error about one repository leaves that one untouched and the run goes on; tested"
+    },
+    {
+     "what": "Address stripping covered only 27 endings and removed product names such as socket.io from descriptions",
+     "state": "fixed",
+     "how": "Visitor notes lose anything address-shaped; descriptions keep product names; tested"
+    },
+    {
+     "what": "A video about another 'React' could match when the owner's name sat in the description",
+     "state": "fixed",
+     "how": "For everyday names the owner must be in the title, or the full owner/name in the text"
+    },
+    {
+     "what": "The build script went on after a failed test",
+     "state": "fixed",
+     "how": "Found while fixing the above: each step now stops the run"
+    },
+    {
+     "what": "Two repositories could share one page address",
+     "state": "fixed",
+     "how": "A check before every publish"
+    },
+    {
+     "what": "GitHub's answer format for the new query was confirmed from knowledge only, not from a real run",
+     "state": "open",
+     "how": "If GitHub rejects it, the updater falls back and keeps the old facts. To confirm on the first automatic run"
+    },
+    {
+     "what": "A note edited in the same second it was approved would pass; only the newest 100 approved notes are read",
+     "state": "open",
+     "how": "Accepted limits for now"
+    }
+   ]
+  }
+ ]
+}

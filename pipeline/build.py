@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the website from the data files. No network, no AI. Usage: python3 pipeline/build.py"""
-import json, os, re, shutil, time
+import hashlib, json, os, re, shutil, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda n: json.load(open(os.path.join(ROOT, "data", n + ".json"), encoding="utf-8"))
 
@@ -10,11 +10,18 @@ def main():
     page = {"cats": cats, "jobs": data["jobs"], "projects": data["projects"], "say": data["verdicts"],
             "sec": data["security"], "live": data["live"], "changelog": data["changelog"],
             "content": data["content"], "sheets": data["test_sheets"],
-            "site": D("site"), "quality": D("quality"), "studied": D("studied_repos"), "pub": D("experiences"),
+            "site": D("site"), "quality": D("quality"), "studied": D("studied_repos"), "pub": D("experiences"), "reviews": D("reviews"),
             "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     blob = json.dumps(page, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    html = open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8").read()
-    assert html.count("/*DATA*/") == 1, "template must contain the data marker exactly once"
+    # the page is written as four source files and published as one
+    src = lambda n: open(os.path.join(ROOT, "site", "src", n), encoding="utf-8").read()
+    html = src("index.html")
+    for marker, name in (("/*CSS*/", "styles.css"), ("<!--ICONS-->", "icons.svg"), ("/*JS*/", "app.js")):
+        assert html.count(marker) == 1, "index.html must contain %s exactly once" % marker
+        part = src(name)
+        assert "</script" not in part.lower() and "</style" not in part.lower() and "/*DATA*/" not in part, name + " must not close a tag or hold the data marker"
+        html = html.replace(marker, part)
+    assert html.count("/*DATA*/") == 1, "page must contain the data marker exactly once"
     dist = os.path.join(ROOT, "site", "dist")
     os.makedirs(os.path.join(dist, "data"), exist_ok=True)
     site = D("site")
@@ -23,9 +30,12 @@ def main():
     html = html.replace('<meta name="description"', head, 1)
     open(os.path.join(dist, "index.html"), "w", encoding="utf-8").write(html.replace("/*DATA*/", blob))
     open(os.path.join(dist, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>%s</loc><lastmod>%s</lastmod></url></urlset>\n' % (site["url"], time.strftime("%Y-%m-%d", time.gmtime())))
-    img = os.path.join(ROOT, "site", "img")
-    if os.path.isdir(img):
-        shutil.copytree(img, os.path.join(dist, "img"), dirs_exist_ok=True)
+    for folder in ("img", "fonts"):
+        if os.path.isdir(os.path.join(ROOT, "site", folder)):
+            shutil.copytree(os.path.join(ROOT, "site", folder), os.path.join(dist, folder), dirs_exist_ok=True)
+    notices = os.path.join(ROOT, "NOTICE.md")
+    if os.path.exists(notices):
+        shutil.copy(notices, os.path.join(dist, "NOTICE.md"))
     shutil.copy(os.path.join(ROOT, "data", "live.json"), os.path.join(dist, "data", "live.json"))
     # llms.txt: a plain map of the site for AI search tools (idea from geo-seo-claude)
     lines = ["# GitHub Atlas", "", "> GitHub projects in plain words, with what people say and light security-check results.", "",
@@ -36,7 +46,7 @@ def main():
         lines.append("- [%s](https://github.com/%s): %s (%s)%s" % (p["repo"], p["repo"], p["what"], cats[p["cat"]]["name"], " [" + extra + "]" if extra else ""))
     open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     feed = {"version": "https://jsonfeed.org/version/1.1", "title": "GitHub Atlas: what changed",
-            "items": [{"id": "%s-%d" % (c["date"], i), "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for i, c in enumerate(data["changelog"])]}
+            "items": [{"id": hashlib.sha1((c["date"] + c["text"]).encode()).hexdigest()[:16], "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for c in data["changelog"]]}
     json.dump(feed, open(os.path.join(dist, "feed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % D("site")["url"])
     # Data for AI tools: one file for everything, and one brief per project (JSON and plain text)
@@ -45,16 +55,17 @@ def main():
     index = []
     for p in data["projects"]:
         v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"]); l = data["live"]["repos"].get(p["repo"], {})
-        links = data["content"].get(p["repo"], [])
+        links = [x for x in data["content"].get(p["repo"], []) if not x.get("auto")]  # auto-found videos stay out of everything handed to AI
         state = "not reachable" if l.get("gone") else "not checked" if not s else "on hold" if s["result"] == "hold" else \
                 "passed light check, newer code not checked" if l.get("head") and not s["sha"].startswith(l["head"]) else "passed light check"
         rec = {"repo": p["repo"], "url": "https://github.com/" + p["repo"], "category": cats[p["cat"]]["name"], "what": p["what"],
-               "stars": l.get("stars", p["stars"]), "created": p["created"], "caution": p.get("caution"),
+               "stars": l.get("stars", p["stars"]), "forks": l.get("forks"), "language": l.get("lang") or p.get("lang"), "licence": l.get("licence"),
+               "last_push": l.get("pushed"), "created": p["created"], "caution": p.get("caution"),
                "people_say": v and {"label": v["label"], "text": v["text"], "sources": v["sources"]},
                "security": {"state": state, "version_checked": s and s["sha"], "date": s and s["date"], "note": s and s["note"],
                             "not_read": s and s["unread"], "packages": s and s["packages"],
                             "meaning": "A light check of one version. Not proof of safety."},
-               "links": links, "live": l, "facts_checked": data["live"]["checked"]}
+               "links": links, "live": {k: ({f: x for f, x in v.items() if f != "name"} if k == "release" and isinstance(v, dict) else v) for k, v in l.items() if k not in ("desc", "topics")}, "facts_checked": data["live"]["checked"]}
         json.dump(rec, open(os.path.join(api, slug(p["repo"]) + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         md = ["# " + p["repo"], rec["url"], "", "What it does: " + p["what"], "Category: %s. Stars: %s. Created: %s." % (rec["category"], rec["stars"], p["created"] or "unknown")]
         if p.get("caution"): md.append("Caution: %s." % p["caution"])

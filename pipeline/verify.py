@@ -11,6 +11,8 @@ projects, cats, say, sec, jobs, live = (load(n) for n in ("projects", "categorie
 names = [p["repo"] for p in projects]
 check(len(names) == len(set(names)), "no project is listed twice")
 check(all(re.fullmatch(r"[\w.-]+/[\w.-]+", n) for n in names), "every project name looks like owner/name")
+slugs = [re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", n.lower())) for n in names]
+check(len(slugs) == len(set(slugs)), "no two projects share a page address")
 check(all(0 <= p["cat"] < len(cats) for p in projects), "every project has a known category")
 check(all(p["what"].strip() for p in projects), "every project has a description")
 check(all(re.fullmatch(r"(\d{4}(-\d{2}(-\d{2})?)?)?", p["created"]) for p in projects), "every creation date is YYYY-MM-DD, YYYY-MM, YYYY or empty")
@@ -20,6 +22,27 @@ check(all(re.fullmatch(r"[0-9a-f]{40}", s["sha"]) and s["result"] in ("passed", 
 check(all(v["level"] in (1, 2, 3, 4, 5) and all(x["url"].startswith("https://") for x in v["sources"]) for v in say.values()), "every verdict has a known level and https sources")
 check(all(0 <= c < len(cats) for j in jobs for c in j["cats"]), "every job points to known categories")
 check(not any("adult" in (p.get("caution") or "").lower() for p in projects), "no project marked 'leave out' is listed")
+# Everything below reaches the page as text, a link or a colour. One bad entry must fail here, not in a visitor's browser.
+content, quality, pub, changelog = (load(n) for n in ("content", "quality", "experiences", "changelog"))
+KINDS = {"video", "discussion", "article", "post", "official", "listing", "summary"}
+okurl = lambda u: isinstance(u, str) and u.startswith("https://") and len(u) <= 300 and not re.search(r"[\s<>\"']", u)
+links = [x for l in content.values() for x in l]
+check(set(content) <= set(names), "every collected link belongs to a listed project")
+check(all(x.get("kind") in KINDS and okurl(x.get("url")) for x in links), "every collected link has a known kind and a plain https address")
+check(all(re.fullmatch(r"https://www\.youtube\.com/watch\?v=[\w-]{11}", x["url"]) for x in links if x.get("auto")), "every auto-found video points at youtube.com")
+check(all(re.fullmatch(r"(\d{4}-\d{2}-\d{2})?", x.get("date", "")) for x in links), "every link date is YYYY-MM-DD or empty")
+check(all(re.fullmatch(r"#[0-9a-fA-F]{6}", c.get("color", "")) for c in cats), "every category colour is a plain hex colour")
+check(all(isinstance(r.get(k), (int, float)) for r in quality.get("contrast", []) for k in ("light", "dark", "need")), "contrast figures are numbers")
+check(all(min(r["light"], r["dark"]) >= r["need"] for r in quality.get("contrast", [])), "every colour pair meets its contrast target")
+check(all(okurl(v["release"]["url"]) or not v["release"].get("url") for v in live["repos"].values() if isinstance(v.get("release"), dict)), "every release link is a plain https address")
+check(all(isinstance(l, list) and all(set(e) <= {"r", "t", "at", "via", "cmp", "n"} and len(str(e.get("t", ""))) <= 280 and not re.search(r"://|www\.", str(e.get("t", "")), re.I) for e in l) for l in pub.values()), "approved visitor notes are short text without links")
+check(all(re.fullmatch(r"\d{4}-\d{2}-\d{2}", c.get("date", "")) and isinstance(c.get("text"), str) for c in changelog), "every change-log line has a date and text")
+src = os.path.join(ROOT, "site", "src")
+css = open(os.path.join(src, "styles.css"), encoding="utf-8").read()
+check("fonts.googleapis" not in css and "@import" not in css, "the stylesheet loads nothing from other sites")
+check(len(re.findall(r"!important", css)) <= 5, "the stylesheet does not lean on !important")
+js = open(os.path.join(src, "app.js"), encoding="utf-8").read()
+check(not re.search(r"\b20\d\d\b", js), "the page code holds no hard-coded year")
 dist = os.path.join(ROOT, "site", "dist", "index.html")
 if os.path.exists(dist):
     html = open(dist, encoding="utf-8").read()

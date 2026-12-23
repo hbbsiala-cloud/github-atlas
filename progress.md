@@ -1,4 +1,12 @@
-# Progress log (newest first)
+# Progress log
+
+## Current verified state
+- Repository root: this folder (`hbbsiala-cloud/github-atlas`, branch `main`).
+- Standard startup path: read `AGENTS.md`, then `sh init.sh`.
+- Standard verification path: `sh init.sh` (contrast, 20 updater tests, build, 27 checks), then look at `site/dist/index.html` in dark, light and a narrow window.
+- Current highest-priority unfinished feature: `upd-001` in `feature_list.json` (confirm the new GitHub query on a real run).
+- Current blocker: none for building. `sec-001` waits on the owner.
+
 
 ## 2026-12-23, session 6: colour back, repos used with visible effect
 - Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
@@ -42,3 +50,13 @@
 ## 2026-12-23, session 1: security check and audit
 - Light check of 27 TOP and PROMISING projects: 24 passed, 3 on hold.
 - Audit: scanner caught 15 of 30 planted cases; 7 projects changed after the check.
+
+## Session 7 (23 December 2026, evening)
+- Goal: the owner called version 5 slop and asked for the persona to lead, for agents to check the work, and for files structured as the repos say.
+- Completed: three independent reviews (design, code and structure, security); pipeline faults fixed; page rebuilt from four source files for the GitHub visitor (graphite, dark first, rows, owner/name, Lucide icons, IBM Plex served locally, keyboard); second-round reviews; files rewritten to the harness, agent-skills and mattpocock templates.
+- Verification run: `sh init.sh` (all pass); 20 offline updater tests; contrast of 21 pairs; emulator pictures of feed, rows, cards, repository page, map, built-with in dark and light, with no page errors.
+- Evidence captured: `data/reviews.json` (every finding and its state), `data/quality.json`, `site/img/v6.jpg`, `tests/test_update.py`.
+- Commits: see `git log` for 23 December ("Rebuild for the GitHub visitor ...").
+- Files or artifacts updated: `pipeline/*`, `.github/workflows/*`, `site/src/*`, `site/fonts/*`, `skills/*`, `GLOSSARY.md`, `feature_list.json`, `docs/PERSONA.md`, `docs/DESIGN.md`, `docs/FRONTEND.md`, `docs/adr/*`, `docs/harness/*`, `NOTICE.md`. `site/template.html` is gone.
+- Known risk or unresolved issue: the new GitHub query (forks, language, topics, description, node id, issue events) could not be run from the workspace, only tested with made-up answers. If GitHub rejects it, the updater falls back to git mode and keeps the old facts. No real visitor note and no YouTube run seen yet. Not looked at on a real phone.
+- Next best step: read `data/live.json` on the public site after the first automatic run and confirm `mode` is `api` and entries carry `forks` and `lang`.
