@@ -1,5 +1,13 @@
 # Progress log (newest first)
 
+## 2026-12-23, session 5: social design
+- Owner asked for a 2027 social-media feel, quality over quantity.
+- Replaced the dark header with a sticky app bar: logo, one search box that works from every tab, quiet tabs. On phones the tabs sit at the bottom.
+- Feed is now a timeline of posts: avatar, project, kind, source, time, Follow button. Releases from GitHub are posts with real dates. On the public site, makers' GitHub pictures and YouTube thumbnails load; on Claude a coloured letter stands in.
+- Highlights rail: just released, most starred, projects you follow.
+- Project page shows last code change, latest release and licence from the live facts.
+- Not done: the YouTube collector has not had its first daily run; no video digested; no field test run.
+
 ## 2026-12-23, session 4: public deployment
 - Repository hbbsiala-cloud/github-atlas created by the owner; project pushed.
 - First update run with GitHub's token worked: stars, licence, last push and latest release for 546 of 548 projects.
