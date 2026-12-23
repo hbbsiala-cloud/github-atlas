@@ -19,9 +19,9 @@
    "area": "first screen",
    "title": "Centre of gravity: we in the centre, jobs and categories circling",
    "user_visible_behavior": "The first screen shows the Atlas in the centre with a ring of 11 jobs and a ring of 34 categories in colour. Picking a job lights its categories.",
-   "status": "blocked",
+   "status": "done",
    "verification": "Plan steps 5 and 7 in plans/centre-of-gravity.md: keyboard walk, pictures wide and narrow, motion review.",
-   "evidence": "",
+   "evidence": "docs/evidence/browser-check-2026-12-23.json (35 checks), docs/evidence/screens/, two review files of 23 December",
    "notes": "Blocked until the owner approves docs/design/centre-of-gravity.md."
   },
   {
@@ -30,9 +30,9 @@
    "area": "window",
    "title": "A window with everything related to what was picked",
    "user_visible_behavior": "Picking a category or a repository opens a window with its record: what it does, key facts, what people say, security, videos and articles, related repositories, and a brief for the visitor's AI.",
-   "status": "blocked",
+   "status": "done",
    "verification": "Plan steps 4 and 6: every repository has a record; every window has its own link; opens and closes by mouse, keyboard and link.",
-   "evidence": "",
+   "evidence": "The record opens in the list column (decision 7); tested in tests/browser_check.py",
    "notes": "Blocked until the owner approves the design."
   },
   {

@@ -3,7 +3,7 @@
    Every place is a plain link (#j-..., #c-..., #p-...), so Back, bookmarks and screen readers work without the drawing.
    The list in the panel is the real content; the sky is a picture of the same items for people who use a pointer.
    Rules followed: docs/research/rules (diagram-design, emilkowalski/skills, agent-skills, security-audit-skill). */
-const sl = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const sl = slugOf;
 const jobBy = new Map(jobs.map(j => [sl(j.name), j])), catBy = new Map(cats.map(c => [sl(c.name), c]));
 const mainJob = c => jobs.find(j => j.main.includes(c.id));
 const inCat = c => projects.filter(p => p.cat == c.id);
@@ -18,7 +18,7 @@ const DEPTH = { home: 0, job: 1, cat: 2, repo: 3 };
 const tint = c => `--c:var(--k${c.id})`;                 // the category's colour in the current theme (written by the build)
 const many = (n, one, more) => n + " " + (n == 1 ? one : more || one + "s");
 const still = matchMedia("(prefers-reduced-motion: reduce)");
-let here = null, lastPointer = -1e9, catFilter = { say: false, sec: false, fresh: false };
+let here = null, lastPointer = -1e9, catFilter = { say: false, sec: false, fresh: false }, filterCat = -1, lit = "", coreRest = "";
 
 function spacePlace(h) {                                  // the hash is outside input: it is only ever looked up, never written into the page
   if (h == "" || h == "space") return { kind: "home" };
@@ -42,7 +42,7 @@ const at = (deg, r) => { const a = (deg - 90) * Math.PI / 180; return [50 + r * 
 const ring = (n, r, start = 0) => Array.from({ length: n }, (_, i) => { const deg = start + i * 360 / n; return { deg, r, xy: at(deg, r) }; });
 function node(o, i, dir) {                               // one thing in the sky: a link the pointer can use; keyboards use the list
   const [x, y] = o.xy, a = (o.deg - 90) * Math.PI / 180, d = (o.r > 36 ? 16 : 10) * (dir < 0 ? 1 : -1);
-  return `<a class="b ${o.cls}" href="${esc(o.href)}" tabindex="-1" data-k="${esc(o.k)}" data-n="${esc(o.name)}" data-s="${esc(o.sub || "")}" title="${esc(o.name)}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;${o.tint || ""};--z:${o.size};--dx:${(d * Math.cos(a)).toFixed(1)}px;--dy:${(d * Math.sin(a)).toFixed(1)}px;animation-delay:${Math.min(i, 6) * 28}ms"><span class="d">${o.icon ? ic(o.icon) : ""}</span>${o.label ? `<span class="l">${o.label}</span>` : ""}</a>`;
+  return `<a class="b ${o.cls}" href="${esc(o.href)}" tabindex="-1" data-k="${esc(o.k)}" data-n="${esc(o.name)}" data-s="${esc(o.sub || "")}" title="${esc(o.title || o.name)}" style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;${o.tint || ""};--z:${o.size};--dx:${(d * Math.cos(a)).toFixed(1)}px;--dy:${(d * Math.sin(a)).toFixed(1)}px;animation-delay:${Math.min(i, 3) * 30}ms"><span class="d">${o.icon ? ic(o.icon) : ""}</span>${o.label ? `<span class="l">${o.label}</span>` : ""}</a>`;
 }
 function homeNodes() {
   const gap = 14, slot = (360 - gap * FAMILIES.length) / jobs.length, out = [], lines = [], fams = [];
@@ -94,7 +94,7 @@ function panelJob(j) {
 function catList(c) {
   const year = String(new Date().getUTCFullYear());
   const rows = inCat(c).filter(p => (!catFilter.say || p.v) && (!catFilter.sec || secState(p).k == "ok") && (!catFilter.fresh || p.created >= year)).sort(best);
-  return rows.length ? `<ul class="plist">${rows.map(repoRow).join("")}</ul>` : `<p class="small">Nothing here matches these filters. Turn one off to see more.</p>`;
+  return rows.length ? `<ul class="plist">${rows.map(repoRow).join("")}</ul>` : `<p class="small">${inCat(c).length ? "Nothing here matches these filters. Turn one off to see more." : "This category has no repositories yet."}</p>`;
 }
 function panelCat(c) {
   const chip = (k, text) => `<button class="btn" data-flt="${k}" aria-pressed="${catFilter[k]}">${text}</button>`;
@@ -103,18 +103,18 @@ function panelCat(c) {
 }
 
 /* ---- drawing a place ---- */
-function drawSpace(pl) {
-  const dir = here ? DEPTH[pl.kind] - DEPTH[here.kind] : 0, first = !here;
+function drawSpace(pl, back) {
+  const dir = here ? DEPTH[pl.kind] - DEPTH[here.kind] : 0, first = !here, samePicture = here && here.kind == "home" && pl.kind == "home";
   const moved = !here || hrefOf(here) != hrefOf(pl);
-  if (pl.kind == "cat" && !(here && here.kind == "cat" && here.cat == pl.cat)) catFilter = { say: false, sec: false, fresh: false };
-  here = pl;
+  if (pl.kind == "cat" && pl.cat.id != filterCat) { catFilter = { say: false, sec: false, fresh: false }; filterCat = pl.cat.id; }   // filters last until another category is opened
+  here = pl; lit = "";
   let nodes = [], extra = "", core = "", label = "", say = "", upTo = "#space";
   if (pl.kind == "home") {
     const h = homeNodes(); nodes = h.nodes;
     extra = `<circle cx="50" cy="50" r="33.5"/><circle cx="50" cy="50" r="46.5"/>${h.lines.join("")}`;
     core = `<b>Center of Gravity</b><span>${many(projects.length, "repository", "repositories")}</span>`;
-    label = `A map with ${jobs.length} jobs in three groups around the centre. Small coloured dots on the outer ring stand for each job's categories. The list beside it holds the jobs; choose By category there to list the categories.`;
-    say = pl.by ? "All categories, grouped by job." : "Home. " + jobs.length + " jobs in three groups.";
+    label = `A map with ${jobs.length} jobs in ${FAMILIES.length} groups around the centre. Small coloured dots on the outer ring stand for each job's categories. The list beside it holds the jobs; choose By category there to list the categories.`;
+    say = pl.by ? "All categories, grouped by job." : `Home. ${jobs.length} jobs in ${FAMILIES.length} groups.`;
     nodes.fams = h.fams;
   } else if (pl.kind == "job") {
     const j = pl.job, spots = ring(j.main.length, 30, j.main.length == 2 ? 90 : 0);
@@ -124,7 +124,7 @@ function drawSpace(pl) {
     label = `${j.name} in the centre with its ${many(j.main.length, "main category", "main categories")} around it. The list beside it holds the same items.`; say = `${j.name}. ${many(j.main.length, "main category", "main categories")}.`;
   } else if (pl.kind == "cat") {
     const c = pl.cat, all = inCat(c).sort(best), top = all.slice(0, 8), spots = ring(top.length, 30);
-    nodes = top.map((p, i) => ({ ...spots[i], k: "p-" + p.slug, href: "#p-" + p.slug, name: p.repo, sub: p.what, cls: "star" + (praised(p) < 2 ? " praised" : ""), tint: tint(c), size: starSize(p), label: esc(short(p, top)) }));
+    nodes = top.map((p, i) => ({ ...spots[i], k: "p-" + p.slug, href: "#p-" + p.slug, name: short(p, top), title: p.repo, sub: p.what, cls: "star" + (praised(p) < 2 ? " praised" : ""), tint: tint(c), size: starSize(p), label: esc(short(p, top)) }));
     extra = `<circle cx="50" cy="50" r="30"/>`;
     core = `<b>${esc(c.name)}</b><span>${many(all.length, "repository", "repositories")}</span>`;
     $("core").style.cssText = tint(c);
@@ -132,7 +132,7 @@ function drawSpace(pl) {
     upTo = hrefOf(parentOf(pl));
   } else {
     const p = pl.p, near = [...new Set([...related(p), ...projects.filter(o => o.owner == p.owner && o !== p), ...inCat(cats[p.cat]).filter(o => o !== p).sort(best)])].slice(0, 6), spots = ring(near.length, 30);
-    nodes = near.map((o, i) => ({ ...spots[i], k: "p-" + o.slug, href: "#p-" + o.slug, name: o.repo, sub: o.what, cls: "star" + (praised(o) < 2 ? " praised" : ""), tint: tint(cats[o.cat]), size: starSize(o), label: esc(short(o, near)) }));
+    nodes = near.map((o, i) => ({ ...spots[i], k: "p-" + o.slug, href: "#p-" + o.slug, name: short(o, near), title: o.repo, sub: o.what, cls: "star" + (praised(o) < 2 ? " praised" : ""), tint: tint(cats[o.cat]), size: starSize(o), label: esc(short(o, near)) }));
     extra = near.length ? `<circle cx="50" cy="50" r="30"/>` : "";
     core = `<span>${esc(p.owner)}</span><b class="mono">${esc(p.name)}</b><span>${fmt(starsOf(p))} stars</span>`;
     $("core").style.cssText = tint(cats[p.cat]);
@@ -140,13 +140,13 @@ function drawSpace(pl) {
     upTo = hrefOf(parentOf(pl));
   }
   if (pl.kind == "home" || pl.kind == "job") $("core").style.cssText = "";
-  const moving = !first && moved && performance.now() - lastPointer < 900;    // keyboard moves and first paint get no animation (emilkowalski: frequency rule)
+  const moving = !first && moved && !samePicture && performance.now() - lastPointer < 900;    // keyboard moves and first paint get no animation (emilkowalski: frequency rule)
   $("sky").className = "sky at-" + pl.kind + (moving ? " moving" : "") + ($("sky").classList.contains("still") ? " still" : "");
   $("sky").setAttribute("aria-label", label);
   $("rings").innerHTML = extra;
-  $("bodies").innerHTML = nodes.map((o, i) => node(o, i, dir)).join("") + (nodes.fams || []).map(f => `<span class="fam" style="left:${f.xy[0].toFixed(2)}%;top:${f.xy[1].toFixed(2)}%">${esc(f.name)}</span>`).join("");
+  $("bodies").innerHTML = nodes.map((o, i) => node(o, pl.kind == "home" ? 0 : i, dir)).join("") + (nodes.fams || []).map(f => `<span class="fam" style="left:${f.xy[0].toFixed(2)}%;top:${f.xy[1].toFixed(2)}%">${esc(f.name)}</span>`).join("");
   if (pl.kind != "home") core = `<span class="bk">${ic("arrow-left")}Back</span>` + core;
-  $("core").innerHTML = core; $("core").dataset.rest = core; $("core").href = upTo;
+  $("core").innerHTML = coreRest = core; $("core").href = upTo;
   $("skycap").textContent = pl.kind == "home" ? "" : pl.kind == "job" ? pl.job.name : pl.kind == "cat" ? pl.cat.name : pl.p.repo;
   const panel = $("guide");
   if (pl.kind == "repo") {
@@ -157,24 +157,26 @@ function drawSpace(pl) {
   document.title = (pl.kind == "home" ? "Center of Gravity: AI on GitHub, in one place" : (pl.kind == "job" ? pl.job.name : pl.kind == "cat" ? pl.cat.name : pl.p.repo) + " - Center of Gravity");
   if (first || !moved) return;
   $("where").textContent = say;                           // tells screen readers where they landed
-  if (matchMedia("(max-width:899px)").matches) $("view-space").scrollIntoView(); else scrollTo(0, 0);
+  if (!back) { if (matchMedia("(max-width:899px)").matches) $("view-space").scrollIntoView(); else scrollTo(0, 0); }
   $("h-space").focus({ preventScroll: true });
 }
 
 /* ---- pointer extras: the sky and the list light each other up; the centre reads out what is under the pointer ---- */
 function light(k) {
+  if (k == lit) return; lit = k;                          // nothing to do while the pointer stays on the same thing
   document.querySelectorAll("#view-space .hot").forEach(e => e.classList.remove("hot"));
-  const c = $("core"); if (!k) { c.innerHTML = c.dataset.rest; return; }
+  const c = $("core"); if (!k) { c.innerHTML = coreRest; return; }
   let name = "", sub = "";
   document.querySelectorAll("#view-space [data-k]").forEach(e => { if (e.dataset.k == k) { e.classList.add("hot"); if (e.dataset.n) { name = e.dataset.n; sub = e.dataset.s; } } });
-  c.innerHTML = name ? `<b>${esc(name)}</b><span>${esc(sub)}</span>` : c.dataset.rest;
+  c.innerHTML = name ? `<b>${esc(name)}</b><span>${esc(sub)}</span>` : coreRest;
 }
 const vs = $("view-space");
-vs.addEventListener("pointerover", e => { const a = e.target.closest("[data-k]"); light(a ? a.dataset.k : ""); });
+vs.addEventListener("pointerover", e => { if (e.target.closest("#core")) return; const a = e.target.closest("[data-k]"); light(a ? a.dataset.k : ""); });
 vs.addEventListener("pointerleave", () => light(""));
 vs.addEventListener("focusin", e => { const a = e.target.closest("[data-k]"); light(a ? a.dataset.k : ""); });
 vs.addEventListener("pointerdown", () => { lastPointer = performance.now(); });
 vs.addEventListener("click", e => {
+  if (e.detail > 1 && e.target.closest("#sky")) { e.preventDefault(); return; }   // a double click must not travel two steps
   const f = e.target.closest("[data-flt]"); if (!f || !here || here.kind != "cat") return;
   catFilter[f.dataset.flt] = !catFilter[f.dataset.flt]; f.setAttribute("aria-pressed", catFilter[f.dataset.flt]); $("catlist").innerHTML = catList(here.cat);
   $("where").textContent = many($("catlist").querySelectorAll(".prow").length, "repository", "repositories") + " shown.";

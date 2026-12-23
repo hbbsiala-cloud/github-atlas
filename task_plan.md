@@ -25,5 +25,18 @@ One clear place for AI on GitHub: we are the centre, jobs and categories circle 
 - `docs/DESIGN.md` and the contrast measurements wait for the owner's choice of look, because the colour pairs depend on it.
 - gstack's design tools and superpowers' workspace scripts were not used; their steps were followed by hand.
 
+## Rulings of 23 December, night (the owner said: decide alone, respect the repos)
+- The experience is travel through one sky, not windows (decision 7). Cost if wrong: the list view still works alone; the sky is two files.
+- Home shows 11 jobs although diagram-design says nine at most. Mitigation: three families. Cost if wrong: add a family level (one more click).
+- GitHub's design file wants capital-letter labels; hallmark forbids them. We follow hallmark.
+- Buttons are 32 pixels with a mouse (agent-skills allows 24) and 44 on touch (ui-ux-pro-max asks 44 everywhere).
+- Nothing clickable drifts; only a star layer turns (emilkowalski, agent-skills). The owner asked that "everything is circling"; this is the part of that wish the rules allow. Cost if wrong: one CSS rule.
+- The gold centre is about 15% darker in the dark theme, after the reviewer's remark on glare. Cost if wrong: one token.
+- logo-design-skill says stop for approval after three drafts; brainstorming says ask first. Both skipped on the owner's instruction to decide alone. The mark and the design stay easy to change.
+- open-design's colours were not used (light-only orange, against eye comfort).
+- last30days and geo-optimizer were not run: the first needs the owner's yes to a list of internet sites, the second needs the new screen to be public.
+- A job's count is the sum of its own main categories, so the 11 jobs add up to 555 and the 20 unsorted repositories are separate.
+- No accessibility scanner was installed: running new outside code is beyond the four programs the owner allowed.
+
 ## Next Step
-The owner chooses one of the three looks in `docs/design/variants/` (or asks for changes). Then: answer the second design review, rewrite `docs/DESIGN.md` for the chosen look, and start plan step 4 (records).
+The owner looks at the new first screen (pictures in `docs/evidence/screens/`, or the branch built with `sh init.sh`). Then, in order: (1) his yes or no on the sites last30days would contact; (2) publish the branch when he says so, then run geo-optimizer before and after; (3) remove the hidden feed, follow and notes code; (4) a screen-reader test by a person; (5) ECC's five-axis evaluator on the whole result.

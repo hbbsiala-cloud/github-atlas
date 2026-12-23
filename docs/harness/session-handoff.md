@@ -1,25 +1,25 @@
-# Session handoff (after session 7, 23 December 2026)
+# Session handoff (after session 11, 23 December 2026)
 
 ## Verified now
-- What is currently working: the site builds from `site/src/` and `data/`; all checks pass; views look right in the emulator in dark and light.
-- What verification actually ran: `sh init.sh`; pictures of six views; two rounds of independent review (findings in `data/reviews.json`).
+- What is currently working: on the branch `centre-of-gravity`, the new first screen (one sky: home, job, category, repository) builds from `site/src/` and `data/`; the list view, Picks, For your AI and About still work; both themes pass the contrast check.
+- What verification actually ran: `sh init.sh` (all checks passed); `python3 tests/browser_check.py` (35 checks, 0 failed); pictures looked at for four views at four widths; two independent reviews with 34 findings, answered in `docs/evidence/review-build-*.md`.
 
 ## Changed this session
-- Code or behaviour added: persona-led rebuild of the page; updater reads forks, language, topics, description and node id; approved notes drop when edited; auto-found videos kept out of AI data.
-- Infrastructure or harness changes: per-job permissions, pinned actions, separate queues, offline tests, contrast script, documents rewritten to the templates.
+- Code or behaviour added: `site/src/space.js` and `space.css` (the map); `pipeline/colour.py` (category colours per theme); short `llms.txt`, `llms-full.txt`, one file per job; record lint and other checks in `pipeline/verify.py`; `tests/browser_check.py`.
+- Infrastructure or harness changes: rule sheets for 18 repositories in `docs/research/rules/`; `docs/METHOD.md`; `docs/USE-RECORD.md`; decision 7; loop record in `docs/loops/`.
 
 ## Broken or unverified
-- Known defect: none known that blocks use.
-- Unverified path: a real approved note; the first YouTube collector run; a real phone; a screen reader.
-- Risk for the next session: if `data/live.json` on the site ever shows `mode: git`, GitHub rejected a query. Read the Actions log and fix the field name in `REPO_FIELDS` or in `experiences()`. (On 23 December at 18:08 UTC it ran in `api` mode.)
+- Known defect: none known that blocks use. The hidden feed, follow and notes code is still in the page and cannot run.
+- Unverified path: a screen reader; a real phone; forced colours; the page as published (the branch is not published); a second scoring after the fixes.
+- Risk for the next session: `main` keeps receiving "Refresh live facts" commits to `data/live.json`; merge or rebase before publishing. `docs/design/centre-of-gravity.md` and `docs/PERSONA.md` describe earlier designs; `docs/DESIGN.md` and decision 7 are current.
 
 ## Next best step
-- Highest-priority unfinished feature: `note-001`.
-- Why it is next: sharing is the social half of the site and has never carried a real note.
-- What counts as passing: a real issue, labelled `approved`, shows on the site after a run and disappears after an edit.
-- What must not change during that step: the rule that only GitHub's NOT_FOUND marks a repository as gone.
+- Highest-priority unfinished feature: the owner's look at the new screen, then publishing the branch.
+- Why it is next: nothing else can be measured on the public site (geo-optimizer, real phones) until it is published, and the owner decides when.
+- What counts as passing: the owner says publish; `sh init.sh` and the browser test pass on the merged code; the public page shows the map.
+- What must not change during that step: the rule that only GitHub's NOT_FOUND marks a repository as gone; the run rules in `docs/SECURITY.md`.
 
 ## Commands
 - Startup: `sh init.sh`
-- Verification: `python3 tests/test_update.py && python3 pipeline/verify.py`
+- Verification: `python3 tests/test_update.py && python3 pipeline/verify.py`, then `python3 tests/browser_check.py docs/evidence/screens` (needs Chrome and Playwright)
 - Focused debug command: `python3 pipeline/update.py --limit 5` (git mode without a token)

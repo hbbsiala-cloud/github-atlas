@@ -13,7 +13,7 @@
 .rings line{stroke-dasharray:.6 1}
 
 .core{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-content:center;justify-items:center;gap:.5cqw;width:22cqw;height:22cqw;padding:1.6cqw;border-radius:50%;background:var(--sun);color:var(--on-sun);text-align:center;text-decoration:none;line-height:1.2;border:2px solid var(--on-sun);overflow:hidden}
-.core b{font-size:clamp(12px,2.5cqw,18px);font-weight:600;overflow-wrap:anywhere}
+.core b{font-size:clamp(12px,2.5cqw,18px);font-weight:600;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .core span{font-size:clamp(12px,1.9cqw,13px);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .core .bk{display:flex;align-items:center;gap:3px;color:inherit;opacity:.85}
 .core .bk .ic{width:13px;height:13px}
@@ -21,30 +21,25 @@
 .at-cat .core,.at-repo .core{background:var(--surface);color:var(--text);border:.9cqw solid var(--c)}
 .at-repo .core span{color:var(--mute)}
 
-.b{position:absolute;translate:-50% -50%;display:grid;justify-items:center;gap:.8cqw;width:17cqw;text-decoration:none;text-align:center;line-height:1.2}
-.b .d{display:grid;place-items:center;width:calc(var(--z) * 1cqw);height:calc(var(--z) * 1cqw);border-radius:50%}
-.b .l{font-size:clamp(12px,2.05cqw,13.5px);font-weight:500;overflow-wrap:anywhere;max-width:15cqw}
+/* a body is a point: its disc is centred on the point, its name hangs under the disc */
+.b{position:absolute;width:0;height:0;text-decoration:none;text-align:center;line-height:1.2}
+.b .d{position:absolute;left:0;top:0;translate:-50% -50%;display:grid;place-items:center;width:calc(var(--z) * 1cqw);height:calc(var(--z) * 1cqw);border-radius:50%}
+.b .l{position:absolute;left:0;top:calc(var(--z) * .5cqw + .9cqw);translate:-50% 0;width:max-content;max-width:15cqw;font-size:clamp(12px,2.05cqw,13.5px);font-weight:500;overflow-wrap:anywhere}
 .b .l .mono{display:block;color:var(--mute);font-weight:400}
 .b.job .d{background:var(--raised);border:1.5px solid var(--edge);color:var(--text)}
 .b.job .ic{width:3.6cqw;height:3.6cqw;min-width:14px;min-height:14px}
-.b.job{margin-top:1.6cqw}
-.b.moon{width:auto}
 .b.moon .d,.b.planet .d{background:var(--c)}
 .b.planet .d{box-shadow:0 0 0 .7cqw color-mix(in srgb,var(--c) 28%,transparent)}
-.b.planet{margin-top:2.2cqw}
-.b.star{margin-top:1.8cqw}
 .b.star .d{background:var(--c)}
 .b.star.praised .d{outline:2px solid var(--text);outline-offset:3px}
 .b.star .l{font-family:var(--mono);font-weight:400}
 .b.hot .d,.b.star.hot .d{outline:2px solid var(--accent);outline-offset:3px}
 .b.hot .l{color:var(--accent)}
 .fam{position:absolute;translate:-50% -50%;max-width:11cqw;font-size:clamp(12px,1.9cqw,13px);line-height:1.15;color:var(--mute);text-align:center;pointer-events:none}
-.moving .b{animation:arrive 220ms var(--out) both}
+.moving .b{animation:arrive 200ms var(--out) both}
 .moving .b.moon{animation:fade 200ms linear both}
-.moving .core{animation:settle 240ms var(--out) both}
 @keyframes arrive{from{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.96)}}
 @keyframes fade{from{opacity:0}}
-@keyframes settle{from{opacity:.4;transform:scale(.97)}}
 .btn.quiet{border-color:transparent;background:none;color:var(--mute);font-size:14px}
 .btn.quiet:hover{background:var(--raised);color:var(--text)}
 
@@ -76,12 +71,12 @@
 /* the record of one repository, shown in the panel instead of a window */
 .guide .sheet{padding:0}
 .guide .sheethead{position:static;background:none;padding-top:0}
+.guide .sheethead h2{display:block}
 .guide #dlg-x,.guide #explist,.guide #expform,.guide .sheet h3:has(+ #explist),.guide .sheet .actions [data-f]{display:none}
 
 @container (max-width:459px){
   .b.job .l,.fam{display:none}
   .b.moon{pointer-events:none}
-  .b{width:25cqw}
   .b .l{max-width:24cqw}
   .core{width:28cqw;height:28cqw}
 }
@@ -96,4 +91,5 @@
   .guide h2{font-size:22px}
 }
 @media (pointer:coarse){.b.moon{pointer-events:none}}
+@media (max-width:899px) and (max-height:519px){.skywrap{display:none}}   /* too short for both: the list wins */
 @media print{.skywrap{display:none}.space{display:block}}

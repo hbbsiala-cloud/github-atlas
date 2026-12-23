@@ -11,7 +11,7 @@
   "produces": "plans/centre-of-gravity.md; a checkpoint log; reviewer reports scored on its five axes",
   "proof": "Plan file with the reviewer's findings; checkpoint log lines; each report names the role file and version it used",
   "needs": "Its installer (dry run first) and its harness-audit scorecard are programs: they wait for the owner's yes. ECC's own rule says not to hand-copy its files, so nothing is copied until then.",
-  "status": "In use. Version checked and run: 88e768f. Scorecard run with no network and no credentials: 15 of 39 before, 22 of 39 after. Installer run as a dry run only (77 copy operations on its smallest profile); not applied, because it brings far more than this project needs. Six role files copied to .claude/agents/. An independent reviewer is working from three of them. Evidence: docs/evidence/ecc-*."
+  "status": "Used. Its scorecard was run (15 of 39, then 22 of 39) and six of its role files were copied. In this session two of those roles (code-reviewer, a11y-architect) did the independent reviews. Not done: Its full installer was not applied (77 file operations were too many to read). Its five-axis evaluator has not scored the final result yet."
  },
  {
   "order": 2,
@@ -25,7 +25,7 @@
   "produces": "task_plan.md, findings.md (progress.md exists)",
   "proof": "The three files, updated at each step, in the commit history",
   "needs": "Its helper scripts are not run; the files are kept by hand.",
-  "status": "In use. task_plan.md and findings.md written; progress.md continues."
+  "status": "Used. `task_plan.md`, `findings.md` and `progress.md` are kept in its form and were updated in every session. Not done: None."
  },
  {
   "order": 3,
@@ -39,7 +39,7 @@
   "produces": "feature_list.json, docs/harness/*",
   "proof": "Diff of those files",
   "needs": "",
-  "status": "In place. feature_list.json and the handoff note updated to the new goal."
+  "status": "Used. Start-of-session and end-of-session routine, `init.sh` as the single check command, feature list and hand-off file. Not done: None."
  },
  {
   "order": 4,
@@ -53,7 +53,7 @@
   "produces": "docs/design/centre-of-gravity.md, approved by the owner; a task list",
   "proof": "The design document with the owner's approval noted; for each claim, the command and its output",
   "needs": "",
-  "status": "In use. Design approved by the owner on 23 December; the installed superpowers skill `executing-plans` is loaded for the build (work on a branch, rulings written down, proof before any claim)."
+  "status": "Used in part. Its `executing-plans` skill was loaded and followed: work on a branch, written rulings, proof before any claim. Not done: Its ledger scripts and test-first steps were not used. Its `brainstorming` skill asks the owner questions first; skipped because the owner said to decide alone."
  },
  {
   "order": 5,
@@ -67,7 +67,7 @@
   "produces": "Smaller, targeted changes",
   "proof": "A line in each task record saying which rule shaped the change",
   "needs": "No licence, so its text is not copied into the project.",
-  "status": "In use as working rules. Example: the full ECC install was refused in favour of six files (simplicity first, surgical changes)."
+  "status": "Followed, nothing copied. No licence, so nothing was copied. Its plain principles (state assumptions, smallest change, verify) were kept in mind only. Not done: Cannot be proved; listed for honesty."
  },
  {
   "order": 6,
@@ -81,7 +81,7 @@
   "produces": "GLOSSARY.md, docs/adr/00NN-centre-of-gravity.md",
   "proof": "The decision record",
   "needs": "",
-  "status": "In use. Decision record 0006 written in its format."
+  "status": "Used. Decision records 0006 and 0007 are written in its format. Not done: None."
  },
  {
   "order": 7,
@@ -95,7 +95,7 @@
   "produces": "Review findings and a revised design document",
   "proof": "Findings list with what changed for each",
   "needs": "",
-  "status": "Used once. A second reviewer followed its review stages 6, 7 and 9 on the design and found 3 high and 3 medium faults; five are fixed and one waits for the look (docs/evidence/review-design-2-2026-12-23.md). Its stages 5 and 8 and its fix loops were not used."
+  "status": "Used. Its review stages 6, 7 and 9 were applied to the written design by a separate reader: 3 high and 3 medium faults, all answered. Not done: Stages 5 and 8 and its fix loops were skipped."
  },
  {
   "order": 8,
@@ -109,7 +109,7 @@
   "produces": "DESIGN.md at the project root",
   "proof": "Our file, section for section against theirs",
   "needs": "",
-  "status": "Started. GitHub's design file was read for its sections (overview, colours, typography, layout, depth, shapes, components, do and don't). Ours is rewritten in those sections after the owner picks a look."
+  "status": "Used. `docs/DESIGN.md` was rewritten in the exact section order of its GitHub design file. Only the format was copied. Not done: Its file describes GitHub's marketing pages, not the app, so its colours were not taken. Where it asks for capital-letter labels we follow hallmark instead."
  },
  {
   "order": 9,
@@ -123,7 +123,7 @@
   "produces": "The colour and type choices in DESIGN.md",
   "proof": "Row references from its tables",
   "needs": "Its search script is a program; I read the tables directly instead.",
-  "status": "Started. Its colour and type tables were read (colour rows 7, 81 and 83; type rows 3, 9 and 13 were the candidates). Not applied yet: the final choice follows the owner's pick."
+  "status": "Used in part. Dark colours follow the roles and lightness steps of colors.csv line 195 (dark grey rather than black, amber for the centre), with the hue moved to night blue. Type follows typography.csv lines 32 and 10 (IBM Plex Sans with a mono face). The turning stars follow motion.csv line 19 (one layer, off switch). Not done: Its ux-guidelines.csv and charts.csv are not in our copy, so no rows from them could be used. Its search scripts were not run."
  },
  {
   "order": 10,
@@ -137,7 +137,7 @@
   "produces": "Three variants shown side by side; the owner's choice recorded",
   "proof": "The three pictures and the choice",
   "needs": "Its own browser program is not run; my test viewer takes its place.",
-  "status": "Used in part. Three looks were made and the owner's taste written down, as its first three steps ask. Its own tools were not run and only its section headings were read."
+  "status": "Used in part. Three different looks were drawn and the owner's taste written down, as its first three steps ask. Not done: Only its section headings were read and its tools were not run. The owner judged the three looks as training, not as the result."
  },
  {
   "order": 11,
@@ -151,7 +151,7 @@
   "produces": "The chosen variant, refined",
   "proof": "Its self-critique list, answered",
   "needs": "",
-  "status": "In use. The installed `frontend-design` skill was loaded and followed for the three looks: plan, review against the brief, build, critique from pictures."
+  "status": "Used. Followed as an installed skill: ground the design in the subject, plan colours and type, review the plan against the brief, build, then judge from real screenshots and cut. Not done: None."
  },
  {
   "order": 12,
@@ -165,7 +165,7 @@
   "produces": "A page that passes its gate",
   "proof": "Its checklist, answered",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. Its floor was applied while building (tokens only, no capital-letter labels, content readable without JavaScript, headline visible at 1280 by 720, never an invented number) and then answered question by question by the independent design reviewer. Not done: Its reference files (the full gate list) are not in our copy. Its limit of about 80 words per screen is not met (about 140) and cannot be for a list."
  },
  {
   "order": 13,
@@ -179,7 +179,7 @@
   "produces": "The centre view",
   "proof": "Its pre-output checklist, done by a reviewer",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. The sky follows its rules: few things per view, an overview first, a text twin of everything, complete without JavaScript or motion, only relations the data holds. Not done: Home shows 11 jobs, two over its limit of nine (decision 7). Its original checklist file is missing; the reviewer used the one assembled from its main file."
  },
  {
   "order": 14,
@@ -193,7 +193,7 @@
   "produces": "The circling motion and the opening window",
   "proof": "Its findings table and verdict",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. Motion was built to its rules: only position and opacity, 200 ms, 30 ms steps, forward and back in opposite directions, none for keyboard moves, nothing clickable drifts. The independent reviewer answered its ten standards: all ten pass, verdict Approve. Not done: Two of its reference files are missing from our copy. Checked on a desktop browser only, not on a phone."
  },
  {
   "order": 15,
@@ -207,7 +207,7 @@
   "produces": "site/src/icons.svg",
   "proof": "File fingerprints",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. 13 more icons were copied (jobs, back, pause, list, keyboard), each with its fingerprint. Not done: None."
  },
  {
   "order": 16,
@@ -221,7 +221,7 @@
   "produces": "Colour values in the stylesheet",
   "proof": "File fingerprints and NOTICE.md",
   "needs": "",
-  "status": "prepared"
+  "status": "Read, not used. Its 'colorful' colour file is light-only and orange, and disagrees with its own design file (blue). Taking it would have worked against eye comfort, so nothing was copied. Not done: Replaced by step 9's colour rows."
  },
  {
   "order": 17,
@@ -235,7 +235,7 @@
   "produces": "The centre mark",
   "proof": "Drafts and the chosen one",
   "needs": "",
-  "status": "prepared"
+  "status": "Used in part. Three marks were drawn in black on its 256 grid, looked at in black, reversed and at 16 pixels, and one was chosen: a centre, an open orbit, one body in the gap. Not done: Its process says to stop and wait for approval; the owner had said to decide alone. Its reference files are missing. Nobody checked that the mark is unlike existing logos."
  },
  {
   "order": 18,
@@ -249,7 +249,7 @@
   "produces": "One record per repository, feeding the window and the AI files",
   "proof": "Its lint step, run over the records",
   "needs": "",
-  "status": "prepared"
+  "status": "Used in part. Each repository's record file is treated as a note and all 575 are checked on every build the way its lint works: a title, four parts, no empty part, no dead link, no orphan. Not done: Its note format (front matter, double-bracket links) was not adopted; the records keep plain Markdown links. Its own lint program is not in our copy."
  },
  {
   "order": 19,
@@ -263,7 +263,7 @@
   "produces": "Shorter code",
   "proof": "Line counts before and after, with the review notes",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. The independent code review followed its order (correct, safe, load, tests, speed, lean) and named dead code; 11 findings, all answered; about 30 lines removed. Not done: The hidden feed, follow and notes code is still in the page (the owner's 'hidden, not removed')."
  },
  {
   "order": 20,
@@ -277,7 +277,7 @@
   "produces": "New verdicts with sources",
   "proof": "The command, its output and the verdicts",
   "needs": "A program, and some sources need keys.",
-  "status": "prepared"
+  "status": "Not run yet. Read only. It needs the internet (Reddit, Hacker News, GitHub and others), Python 3.12 or newer, and it writes into the home folder. Our rule is to name the sites before any run with network access. Not done: Waiting for the owner's yes to the listed sites."
  },
  {
   "order": 21,
@@ -291,7 +291,7 @@
   "produces": "Clean pages and data files",
   "proof": "Each guide used, named in the record",
   "needs": "",
-  "status": "prepared"
+  "status": "Used in part. The build now refuses a title outside 40 to 55 characters or a description outside 135 to 155; the page's main content is in the HTML; every count comes from the data. Not done: 8 of its 32 guides were read into the sheet. The site is one page, so its advice on links between pages does not apply yet."
  },
  {
   "order": 22,
@@ -305,7 +305,7 @@
   "produces": "llms.txt and one brief per repository",
   "proof": "Files checked against its guide",
   "needs": "Its scripts are not run.",
-  "status": "prepared"
+  "status": "Used. `llms.txt` is now a short guide in its structure (title, one quoted line, 14 entries of 15 to 29 words), with one file per job and the long list moved to `llms-full.txt`. A check keeps it that way. Not done: Parts of its long guides were read only in part."
  },
  {
   "order": 23,
@@ -319,7 +319,7 @@
   "produces": "Edited site text",
   "proof": "Before and after of changed lines",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. Its 26 habits were checked against every new sentence a visitor reads (about 60 strings). None needed rewriting for style; four were corrected for accuracy. Not done: Text that was already on the site (About, For your AI) got only small corrections."
  },
  {
   "order": 24,
@@ -333,7 +333,7 @@
   "produces": "A scored critique and a fixed page",
   "proof": "The rubric scores before and after",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. The independent design reviewer scored its ten heuristics: 27 of 40 ('Acceptable', one point under 'Good') before the fixes, with 23 findings. All four serious ones and most others are fixed. Not done: Not scored again after the fixes. Its rule 'at most four choices' is met only by grouping."
  },
  {
   "order": 25,
@@ -347,7 +347,7 @@
   "produces": "Accessibility fixes",
   "proof": "Audit results",
   "needs": "Its audit tools are programs; I use my test viewer and a manual check unless the owner allows them.",
-  "status": "prepared"
+  "status": "Used. Its accessibility list was answered by the reviewer, and a browser test that can be run again covers keyboard, focus, announcements, zoom, reduced motion and no-JavaScript: 35 checks pass. Not done: Not tested with a screen reader by anyone. No automatic accessibility scanner was run (installing one was outside what the owner allowed)."
  },
  {
   "order": 26,
@@ -361,7 +361,7 @@
   "produces": "Findings, fixed or recorded",
   "proof": "Findings list in data/reviews.json",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. The independent reviewer went through its phases on the new code: every place where outside text or the address reaches the page was traced. Confirmed findings: none. Not done: Its companion files are missing from our copy. Server headers cannot be seen from the repository."
  },
  {
   "order": 27,
@@ -375,7 +375,7 @@
   "produces": "Final review reports",
   "proof": "Scores and findings, each naming file and line",
   "needs": "",
-  "status": "prepared"
+  "status": "Used in part. Two ECC roles reviewed the build (see steps 14, 19, 24 to 26). Not done: Its agent-evaluator has not yet scored the whole result on its five axes."
  },
  {
   "order": 28,
@@ -389,7 +389,7 @@
   "produces": "A score",
   "proof": "The two scores",
   "needs": "A program.",
-  "status": "prepared"
+  "status": "Not run yet. Read only. It can only measure a public address, and the new screen is not published yet. Checks it would make that we could build in (title, description, llms.txt) are in the build. Not done: Run it on the public site before and after the new screen is published."
  },
  {
   "order": 29,
@@ -403,6 +403,6 @@
   "produces": "skills/update-loop",
   "proof": "Already recorded",
   "needs": "",
-  "status": "prepared"
+  "status": "Used. The five-minute update loop is written down in its format, with its named end states. Not done: Its run-record layout file is missing from our copy."
  }
 ]

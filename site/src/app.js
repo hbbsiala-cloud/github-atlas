@@ -102,7 +102,7 @@ const state = { tab: "space", feedKind: "latest", feedFollow: false, feedLimit: 
 try { if (localStorage.getItem("atlas-view") == "cards") state.view = "cards"; } catch (e) {}
 const TABS = new Map([["space", "view-space"], ["feed", "view-feed"], ["explore", "view-list"], ["picks", "view-list"], ["map", "view-map"], ["for-ai", "view-ai"], ["built-with", "view-built"], ["about", "view-about"]]);
 const TITLES = { space: "Map", feed: "Feed", explore: "List", picks: "Picks", map: "Map", "for-ai": "For your AI", "built-with": "Built with", about: "About" };
-let hashMoves = 0, openP = null;
+let openP = null;
 function go(tab) { if (location.hash == "#" + tab) route(); else location.hash = "#" + tab; }
 function showTab() {
   const tab = state.tab;
@@ -112,14 +112,22 @@ function showTab() {
   document.title = TITLES[tab] + " - Center of Gravity";
   if (TABS.get(tab) == "view-list") render();
 }
-function route() {
+function route(back) {
   let h = location.hash.slice(1); if (h == "top-picks") h = "picks";
   const place = spacePlace(h);                          // a job, a category or a repository on the map; null for the other pages
   const tab = place ? "space" : TABS.has(h) ? h : "space";
-  if (tab != state.tab) { state.tab = tab; state.limit = PAGE; showTab(); scrollTo(0, 0); }
-  if (tab == "space") drawSpace(place || { kind: "home" });
+  if (tab != state.tab) { if (tab != "space" && state.tab != "space") state.limit = PAGE; state.tab = tab; showTab(); if (!back) scrollTo(0, 0); }   // a visit to the map keeps the list as long as it was
+  if (tab == "space") drawSpace(place || { kind: "home" }, back);
 }
-addEventListener("hashchange", () => { hashMoves++; route(); });
+/* Going back to the place you just came from restores where you had scrolled to; any other move starts at the top. */
+const visited = [location.hash], scrolls = new Map();
+addEventListener("hashchange", () => {
+  scrolls.set(visited[visited.length - 1], scrollY);
+  const back = visited.length > 1 && visited[visited.length - 2] == location.hash;
+  if (back) visited.pop(); else visited.push(location.hash);
+  route(back);
+  if (back) scrollTo(0, scrolls.get(location.hash) || 0);
+});
 document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); $("main").focus(); $("main").scrollIntoView(); });
 
 /* ---------- explore ---------- */
@@ -230,7 +238,7 @@ function wall(p) {
 }
 function trial(p) {
   const job = jobs.find(j => j.cats.includes(p.cat)), t = job && sheets.find(x => x.job == job.name); if (!t) return "";
-  return `<h3>${ic("check")}Try it yourself</h3><div class="box"><div>Task for a ${esc(job.name.toLowerCase())}: ${esc(t.task)}</div><div>Old way: ${esc(t.old)}. New way: ${esc(t.new.toLowerCase())}</div><div>Measure: ${esc(t.measure)}</div><div class="small">We have not run this test ourselves. Share your result below.</div></div>`;
+  return `<h3>${ic("check")}Try it yourself</h3><div class="box"><div>Task for a ${esc(job.name.toLowerCase())}: ${esc(t.task)}</div><div>Old way: ${esc(t.old)}. New way: ${esc(t.new.toLowerCase())}</div><div>Measure: ${esc(t.measure)}</div><div class="small">We have not run this test ourselves.</div></div>`;
 }
 /* The brief is what a visitor hands to their own AI. Auto-found videos are left out: nobody read them. */
 function brief(p) {
@@ -459,7 +467,6 @@ addEventListener("keydown", e => {
   else if (list && e.key == "j") move(1);
   else if (list && e.key == "k") move(-1);
   else if (cur && cur.dataset.s && e.key == "Enter" && !t.closest("a,button")) location.hash = "#p-" + cur.dataset.s;
-  else if (cur && cur.dataset.s && e.key == "f") toggleFollow(cur.dataset.s);
 });
 
 addEventListener("claude:export", e => e.detail.setRows("#list", projects.map(p => ({ Repository: p.repo, Link: "https://github.com/" + p.repo, Category: cats[p.cat].name, Stars: starsOf(p), Language: langOf(p), Licence: licOf(p), Created: p.created, "What it does": p.what, "What people say": p.v ? cap(p.v.label) : "Not searched", Security: secState(p).label, "Version checked": p.s ? p.s.sha.slice(0, 7) : "" }))));

@@ -6,7 +6,7 @@
 - Standard verification path: `sh init.sh`, then look at `site/dist/index.html` in dark, light and a narrow window.
 - Current highest-priority work: the centre-of-gravity redesign. Read `task_plan.md`, then `docs/design/centre-of-gravity.md` and `plans/centre-of-gravity.md`. Phase A of `docs/USE-PLAN.md` is done. The owner approved the design on 23 December. Work is on the branch `centre-of-gravity`. Next: the owner chooses one of three looks in `docs/design/variants/`.
 - Set aside by the owner: social features (`note-001`, feed work). Do not extend them.
-- Current blocker: the look waits for the owner's choice. The owner allowed four named programs to be run (see `AGENTS.md`).
+- Current blocker: none for the build; publishing waits for the owner. The owner allowed four named programs to be run (see `AGENTS.md`).
 
 ## 2026-12-23, session 6: colour back, repos used with visible effect
 - Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
@@ -86,3 +86,10 @@
 - Known risk or unresolved issue: the pictures use a stand-in font; no motion and no window exist yet; `docs/DESIGN.md` still describes the old graphite look.
 - Next best step: the owner's choice of look.
 - Second design review (elephant-goldfish method) came back: 3 high, 3 medium. Checked each claim. Fixed: main job per category written by hand (`data/jobs.json`), layouts by width and height with laptop pictures, phone pictures with search and List, motion and window rules, contrast constant. Open: category shades too faint on some backgrounds, adjusted after the look is chosen. Record: `docs/evidence/review-design-2-2026-12-23.md`.
+
+## Session 11 (23 December 2026, night)
+- Goal (owner): "Go autonomous… Respect the repos… the most important is the experience of the travel to the information… not a lot of windows… like in the stars… colors and content friendly for screens… every repo and every process saved in the files."
+- Completed: rule sheets for 18 repositories (`docs/research/rules/`); decision 7 (travel through one sky); new first screen built from real data (`site/src/space.js`, `space.css`); design file rewritten in the copied format; colours measured in both themes including all 34 category colours; 13 icons and a new mark; short `llms.txt` with one file per job; lint of all 575 records; browser test with 35 checks; two independent reviews (34 findings) answered; `docs/USE-RECORD.md` and `docs/METHOD.md`.
+- Verification run: `sh init.sh` (all checks passed); `python3 tests/browser_check.py` (35 passed, 0 failed); pictures looked at for home, job, category and repository at 1280, 1024, 400 and 320 pixels, dark and light.
+- Known risk or unresolved issue: not tested with a screen reader; not scored again by a reviewer after the fixes; the hidden feed, follow and notes code is still in the page; last30days and geo-optimizer not run; the public site is unchanged (work is on the branch); an activation tool for Windows sits among Developer tools (owner's call).
+- Next best step: the owner looks at the result and says whether to publish.

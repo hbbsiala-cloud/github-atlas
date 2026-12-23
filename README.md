@@ -9,8 +9,11 @@
 | What was learned the hard way? | `findings.md` |
 | Where are we going, step by step? | `plans/centre-of-gravity.md` |
 | Which repo is used for what, in which order, with what proof? | `docs/USE-PLAN.md` |
-| What will the new first screen be? | `docs/design/centre-of-gravity.md` and the pictures in `docs/design/variants/` |
+| What is the design, and why? | `docs/DESIGN.md` and decision 7 in `docs/adr/`; pictures of the real page in `docs/evidence/screens/` |
 | What is done and what is not? | `feature_list.json` |
+| What was done with every repository? | `docs/USE-RECORD.md` |
+| How do we work, so another project can do the same? | `docs/METHOD.md` |
+| What does each repository tell us to do? | `docs/research/rules/` (one short sheet each) |
 | Proof of what was run or reviewed | `docs/evidence/` and `data/reviews.json` |
 | Rules every AI must follow here | `AGENTS.md`, `docs/SECURITY.md` |
 | The reviewers' role files (from ECC) | `.claude/agents/` |

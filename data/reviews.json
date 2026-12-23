@@ -421,6 +421,56 @@
      "how": "Measured: 4 colours cannot carry text; 8, 2 and 4 colours are too faint on the three backgrounds. Shades are adjusted after the owner picks a look"
     }
    ]
+  },
+  {
+   "name": "New first screen: design and accessibility (ECC a11y-architect role; agent-skills, impeccable, diagram-design, hallmark, logo-design checklists; 23 December)",
+   "items": [
+    {
+     "what": "4 serious findings: mislabelled screenshots, stop button inside the picture, selected state by colour only, shortcuts that cannot be turned off",
+     "state": "fixed",
+     "how": "All four fixed and covered by the browser test"
+    },
+    {
+     "what": "12 'should fix' findings (dots at home, small screens, zoom, category sky, back hint, small text, mark on light, glare, 1024 width, focus ring, wording)",
+     "state": "fixed",
+     "how": "See docs/evidence/review-build-design-2026-12-23.md"
+    },
+    {
+     "what": "7 polish findings",
+     "state": "open",
+     "how": "Five fixed; orbit line behind labels, the mark's grid angle and two 100vw uses in old code remain"
+    },
+    {
+     "what": "Not tested with a screen reader; impeccable score 27 of 40 before fixes, not scored again",
+     "state": "open",
+     "how": "Needs a person with a screen reader, and a second scoring"
+    }
+   ]
+  },
+  {
+   "name": "New first screen: code, motion and security (ECC code-reviewer role; ponytail, emilkowalski, security-audit-skill; 23 December)",
+   "items": [
+    {
+     "what": "5 medium findings (Back lost scroll and filters, double click, repeated work on hover, long names in the centre, one not found in the code)",
+     "state": "fixed",
+     "how": "All five fixed; four are covered by the browser test"
+    },
+    {
+     "what": "6 low findings (motion replays, arrival order, label layout, weak tests, fixed texts)",
+     "state": "fixed",
+     "how": "See docs/evidence/review-build-code-2026-12-23.md"
+    },
+    {
+     "what": "Motion: emilkowalski's ten standards",
+     "state": "fixed",
+     "how": "All ten pass; verdict Approve"
+    },
+    {
+     "what": "Security: outside text and the address traced to every place they reach the page",
+     "state": "fixed",
+     "how": "Confirmed findings 0; server headers cannot be seen from the repository"
+    }
+   ]
   }
  ]
 }

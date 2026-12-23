@@ -1,5 +1,5 @@
 {
- "passed": 28,
+ "passed": 35,
  "failed": [],
  "checks": {
   "home: 11 jobs and 33 category dots in the sky": {
@@ -41,6 +41,18 @@
   "category: at most 8 named stars": {
    "pass": true,
    "detail": "8"
+  },
+  "Back from a repository: the filter is still on and the list is where you left it": {
+   "pass": true,
+   "detail": "scrolled to 300, back at 300"
+  },
+  "a double click on a star travels one step, not two": {
+   "pass": true,
+   "detail": "#p-anthropics-rattle"
+  },
+  "hovering a star: its name fits inside the centre": {
+   "pass": true,
+   "detail": "fermats-last-theorem"
   },
   "keyboard: Escape goes back one step": {
    "pass": true,
@@ -98,6 +110,14 @@
    "pass": true,
    "detail": ""
   },
+  "phone category view: no sideways scrolling": {
+   "pass": true,
+   "detail": "400"
+  },
+  "phone repository view: no sideways scrolling": {
+   "pass": true,
+   "detail": "400"
+  },
   "narrow-320: no sideways scrolling": {
    "pass": true,
    "detail": "320"
@@ -106,9 +126,17 @@
    "pass": true,
    "detail": ""
   },
+  "narrow-320 category view: no sideways scrolling": {
+   "pass": true,
+   "detail": "320"
+  },
+  "narrow-320 repository view: no sideways scrolling": {
+   "pass": true,
+   "detail": "320"
+  },
   "zoomed to 200% (640 by 360): no sideways scrolling and the title is on screen": {
    "pass": true,
-   "detail": ""
+   "detail": "title bottom at 157"
   },
   "JavaScript off: jobs and categories are readable as text": {
    "pass": true,

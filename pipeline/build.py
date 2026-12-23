@@ -64,20 +64,20 @@ def main():
         lines.append("- [%s](https://github.com/%s): %s (%s)%s" % (p["repo"], p["repo"], p["what"], cats[p["cat"]]["name"], " [" + extra + "]" if extra else ""))
     open(os.path.join(dist, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
     # llms.txt itself stays short (geo-seo-claude: a title, one quoted line, then sections of "- [Title](full address): 10 to 30 words")
-    base = site["url"]; jslug = lambda n: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", n.lower()))
+    base = site["url"]; slug = lambda r: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", r.lower()))
     inside = lambda ids: [p for p in data["projects"] if p["cat"] in ids]
     short = ["# Center of Gravity", "", "> %d AI repositories from GitHub, sorted by job and by category, each with a plain description, what people say and a light security check." % len(data["projects"]), "",
              "A pass in the security check means no obvious warning signs in one version. It is not proof of safety.", "", "## Jobs", ""]
     os.makedirs(os.path.join(dist, "api", "j"), exist_ok=True)
     for j in data["jobs"]:
-        short.append("- [%s](%sapi/j/%s.md): %s Lists the %d repositories in its %d main categories, with a link to each record." % (j["name"], base, jslug(j["name"]), j["about"], len(inside(j["main"])), len(j["main"])))
+        short.append("- [%s](%sapi/j/%s.md): %s Lists the %d repositories in its %d main categories, with a link to each record." % (j["name"], base, slug(j["name"]), j["about"], len(inside(j["main"])), len(j["main"])))
         page_md = ["# " + j["name"], "", j["about"], "", "Part of Center of Gravity (%s). Each repository below links to its record." % base]
         for i in j["main"]:
             page_md += ["", "## %s (%d)" % (cats[i]["name"], len(inside([i]))), cats[i]["blurb"] + ".", ""]
-            page_md += ["- [%s](%sapi/p/%s.md): %s" % (p["repo"], base, jslug(p["repo"]), p["what"]) for p in sorted(inside([i]), key=lambda p: -p["stars"])]
+            page_md += ["- [%s](%sapi/p/%s.md): %s" % (p["repo"], base, slug(p["repo"]), p["what"]) for p in sorted(inside([i]), key=lambda p: -p["stars"])]
         also = [cats[i]["name"] for i in j["cats"] if i not in j["main"]]
         if also: page_md += ["", "## Also useful for this job", ", ".join(also) + ". These categories are listed under their own main job."]
-        open(os.path.join(dist, "api", "j", jslug(j["name"]) + ".md"), "w", encoding="utf-8").write("\n".join(page_md) + "\n")
+        open(os.path.join(dist, "api", "j", slug(j["name"]) + ".md"), "w", encoding="utf-8").write("\n".join(page_md) + "\n")
     short += ["", "## Everything", "",
               "- [All repositories in one file](%sllms-full.txt): every repository with its category, a one-line description, what people say and the result of the light security check." % base,
               "- [All repositories as data](%sapi/projects.json): the same list as JSON, with stars, creation date and the address of each repository's own record file." % base,
@@ -89,7 +89,6 @@ def main():
     open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % D("site")["url"])
     # Data for AI tools: one file for everything, and one brief per project (JSON and plain text)
     api = os.path.join(dist, "api", "p"); os.makedirs(api, exist_ok=True)
-    slug = lambda r: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", r.lower()))
     index = []
     for p in data["projects"]:
         v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"]); l = data["live"]["repos"].get(p["repo"], {})
