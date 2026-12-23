@@ -10,13 +10,13 @@
 
 ## Broken or unverified
 - Known defect: none known that blocks use.
-- Unverified path: the new GitHub query on a real run; a real approved note; the first YouTube collector run; a real phone; a screen reader.
-- Risk for the next session: if `data/live.json` on the site shows `mode: git`, GitHub rejected the query. Read the Actions log, fix the field name in `REPO_FIELDS` or in `experiences()`, and run again.
+- Unverified path: a real approved note; the first YouTube collector run; a real phone; a screen reader.
+- Risk for the next session: if `data/live.json` on the site ever shows `mode: git`, GitHub rejected a query. Read the Actions log and fix the field name in `REPO_FIELDS` or in `experiences()`. (On 23 December at 18:08 UTC it ran in `api` mode.)
 
 ## Next best step
-- Highest-priority unfinished feature: `upd-001`.
-- Why it is next: language, forks and licence filters stay empty until it works.
-- What counts as passing: `data/live.json` on the site has `mode: api` and entries with `forks` and `lang`.
+- Highest-priority unfinished feature: `note-001`.
+- Why it is next: sharing is the social half of the site and has never carried a real note.
+- What counts as passing: a real issue, labelled `approved`, shows on the site after a run and disappears after an edit.
 - What must not change during that step: the rule that only GitHub's NOT_FOUND marks a repository as gone.
 
 ## Commands

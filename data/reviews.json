@@ -17,8 +17,8 @@
     },
     {
      "what": "Repository identity hidden: no owner/name, language, licence, forks or last push",
-     "state": "partly",
-     "how": "owner/name in mono type everywhere; language, forks and topics appear once the updater's first run with the new query has finished"
+     "state": "fixed",
+     "how": "owner/name in mono type everywhere; language, forks, licence, topics and the owner's own description now come from GitHub on every run (seen live: 510 of 548 with a language)"
     },
     {
      "what": "Six big cards per screen out of 548",
@@ -316,9 +316,9 @@
      "how": "A check before every publish"
     },
     {
-     "what": "GitHub's answer format for the new query was confirmed from knowledge only, not from a real run",
-     "state": "open",
-     "how": "If GitHub rejects it, the updater falls back and keeps the old facts. To confirm on the first automatic run"
+     "what": "The new GitHub query had only been tested with made-up answers",
+     "state": "fixed",
+     "how": "Confirmed on the first real run at 18:08 UTC: 546 repositories answered with forks, 510 with a language, permanent ids stored for 546"
     },
     {
      "what": "A note edited in the same second it was approved would pass; only the newest 100 approved notes are read",

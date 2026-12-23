@@ -4,7 +4,7 @@
 - Repository root: this folder (`hbbsiala-cloud/github-atlas`, branch `main`).
 - Standard startup path: read `AGENTS.md`, then `sh init.sh`.
 - Standard verification path: `sh init.sh` (contrast, 20 updater tests, build, 27 checks), then look at `site/dist/index.html` in dark, light and a narrow window.
-- Current highest-priority unfinished feature: `upd-001` in `feature_list.json` (confirm the new GitHub query on a real run).
+- Current highest-priority unfinished feature: `note-001` in `feature_list.json` (a real visitor note through the approval path), then `vid-001` (first YouTube run).
 - Current blocker: none for building. `sec-001` waits on the owner.
 
 
@@ -58,5 +58,6 @@
 - Evidence captured: `data/reviews.json` (every finding and its state), `data/quality.json`, `site/img/v6.jpg`, `tests/test_update.py`.
 - Commits: see `git log` for 23 December ("Rebuild for the GitHub visitor ...").
 - Files or artifacts updated: `pipeline/*`, `.github/workflows/*`, `site/src/*`, `site/fonts/*`, `skills/*`, `GLOSSARY.md`, `feature_list.json`, `docs/PERSONA.md`, `docs/DESIGN.md`, `docs/FRONTEND.md`, `docs/adr/*`, `docs/harness/*`, `NOTICE.md`. `site/template.html` is gone.
-- Known risk or unresolved issue: the new GitHub query (forks, language, topics, description, node id, issue events) could not be run from the workspace, only tested with made-up answers. If GitHub rejects it, the updater falls back to git mode and keeps the old facts. No real visitor note and no YouTube run seen yet. Not looked at on a real phone.
-- Next best step: read `data/live.json` on the public site after the first automatic run and confirm `mode` is `api` and entries carry `forks` and `lang`.
+- Confirmed after the push: the first automatic run at 18:08 UTC used the new GitHub query (`mode: api`; 546 with forks, 510 with a language; 546 ids stored). The live site was looked at in a wide and a 500-pixel window.
+- Known risk or unresolved issue: the query for approved notes ran without error but there is no approved note yet, so its event-time rule is tested only with made-up issues. No YouTube run seen yet. Not looked at on a real phone or with a screen reader.
+- Next best step: after 03:17 UTC, check `data/content.json` for entries with `auto: true` and that they are absent from `api/p/*.md`.

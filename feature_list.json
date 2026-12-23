@@ -45,9 +45,10 @@
     "Type in search from another tab"
    ],
    "evidence": [
-    "Emulator pictures of rows and cards, 23 Dec"
+    "Emulator pictures of rows and cards, 23 Dec",
+    "Live site picture 23 Dec: real owner pictures, language column filled"
    ],
-   "notes": "Language and licence lists fill after the updater's first run with the new query."
+   "notes": ""
   },
   {
    "id": "repo-001",
@@ -91,15 +92,16 @@
    "area": "updates",
    "title": "Facts refreshed every few minutes without AI",
    "user_visible_behavior": "The status line shows when facts were last read from GitHub. A failed API call never wipes or falsifies facts.",
-   "status": "in_progress",
+   "status": "passing",
    "verification": [
     "python3 tests/test_update.py",
     "After a push, fetch data/live.json from the site: mode is api and entries carry forks and lang"
    ],
    "evidence": [
-    "13 offline tests pass"
+    "13 offline tests pass",
+    "Real run 23 Dec 18:08 UTC: data/live.json mode api, 546 with forks, 510 with lang, data/ids.json holds 546 ids"
    ],
-   "notes": "The new GitHub query could not be run from the workspace; confirm on the first automatic run."
+   "notes": ""
   },
   {
    "id": "note-001",
@@ -164,7 +166,8 @@
    ],
    "evidence": [
     "21 pairs measured, all pass",
-    "Independent review, round 2"
+    "Independent review, round 2",
+    "Narrow window (500 px) on the live site: five-tab bar, short status line"
    ],
    "notes": "Not tested with a real screen reader."
   },

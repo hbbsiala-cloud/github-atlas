@@ -48,7 +48,7 @@ const liveOf = p => (Object.hasOwn(live.repos, p.slug) && live.repos[p.slug]) ||
 const starsOf = p => { const l = liveOf(p); return Number.isFinite(l.stars) ? l.stars : p.stars; };
 const gainOf = p => { const n = liveOf(p).stars; return Number.isFinite(n) ? n - p.stars : 0; };
 const langOf = p => liveOf(p).lang || p.lang || "";
-const licOf = p => liveOf(p).licence || "";
+const licOf = p => { const l = liveOf(p).licence || ""; return l == "NOASSERTION" ? "Custom or unclear" : l; };
 const pushedOf = p => { const d = liveOf(p).pushed; return isDate(d) ? d : ""; };
 const vLevel = p => p.v ? p.v.level : 0;
 const vids = p => p.links.filter(x => x.kind == "video").length;
@@ -476,6 +476,7 @@ addEventListener("keydown", e => {
 });
 
 addEventListener("claude:export", e => e.detail.setRows("#list", projects.map(p => ({ Repository: p.repo, Link: "https://github.com/" + p.repo, Category: cats[p.cat].name, Stars: starsOf(p), Language: langOf(p), Licence: licOf(p), Created: p.created, "What it does": p.what, "What people say": p.v ? cap(p.v.label) : "Not searched", Security: secState(p).label, "Version checked": p.s ? p.s.sha.slice(0, 7) : "" }))));
-if (matchMedia("(max-width:960px)").matches) $("filters").open = false;
+const narrow = matchMedia("(max-width:960px)"), foldFilters = () => { $("filters").open = !narrow.matches; };
+foldFilters(); narrow.addEventListener("change", foldFilters);
 paintTheme(); drawStatic(); status(); showTab(); route(); connect();
 try { const h = window.claude && window.claude.hot; if (h) { h.snapshot(() => ({ q: state.q, job: state.job, cats: state.cats, need: $("need").value })); h.ready(d => { if (!d) return; state.q = String(d.q || ""); state.job = String(d.job || ""); state.cats = Array.isArray(d.cats) ? d.cats.filter(i => Number.isInteger(i) && cats[i]) : []; $("q").value = state.q; if (d.need) $("need").value = String(d.need); render(); }); } } catch (e) {}
