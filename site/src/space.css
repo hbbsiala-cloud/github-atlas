@@ -16,12 +16,9 @@
 .core b{font-size:clamp(12px,2.5cqw,18px);font-weight:600;overflow-wrap:anywhere}
 .core span{font-size:clamp(12px,1.9cqw,13px)}
 .core .ic{width:3.4cqw;height:3.4cqw}
-.at-cat .core,.at-repo .core{--c:var(--cd);background:var(--surface);color:var(--text);border:.9cqw solid var(--c)}
-:root[data-theme=light] .at-cat .core,:root[data-theme=light] .at-repo .core{--c:var(--cl)}
+.at-cat .core,.at-repo .core{background:var(--surface);color:var(--text);border:.9cqw solid var(--c)}
 .at-repo .core span{color:var(--mute)}
 
-.cz{--c:var(--cd)}
-:root[data-theme=light] .cz{--c:var(--cl)}
 .b{position:absolute;translate:-50% -50%;display:grid;justify-items:center;gap:.8cqw;width:17cqw;text-decoration:none;text-align:center;line-height:1.2}
 .b .d{display:grid;place-items:center;width:calc(var(--z) * 1cqw);height:calc(var(--z) * 1cqw);border-radius:50%}
 .b .l{font-size:clamp(12px,2.05cqw,13.5px);font-weight:500;overflow-wrap:anywhere;max-width:15cqw}
@@ -72,8 +69,8 @@
 .prow .pm{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
 .prow .pm:empty{display:none}
 .prow .pc{font-size:14px;color:var(--mute)}
-.dot.cz{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--c);flex:none}
-.guide h2 .dot.cz{width:18px;height:18px}
+.dot.big{width:14px;height:14px;border-radius:50%}
+.guide h2 .dot.big{width:18px;height:18px}
 
 /* the record of one repository, shown in the panel instead of a window */
 .guide .sheet{padding:0}

@@ -44,6 +44,25 @@ check(len(re.findall(r"!important", css)) <= 5, "the stylesheet does not lean on
 js = open(os.path.join(src, "app.js"), encoding="utf-8").read() + open(os.path.join(src, "space.js"), encoding="utf-8").read()
 check(not re.search(r"\b20\d\d\b", js), "the page code holds no hard-coded year")
 dist = os.path.join(ROOT, "site", "dist", "index.html")
+# the records, checked the way claude-obsidian's wiki-lint checks notes: a title, no empty section, no dead link, no orphan
+api = os.path.join(ROOT, "site", "dist", "api")
+if os.path.isdir(os.path.join(api, "p")):
+    recs = {s: open(os.path.join(api, "p", s + ".md"), encoding="utf-8").read() if os.path.exists(os.path.join(api, "p", s + ".md")) else "" for s in slugs}
+    check(all(recs[s].startswith("# " + n + "\n") for s, n in zip(slugs, names)), "every repository has a record that starts with its name")
+    check(all(all(h in r for h in ("What it does: ", "## What people say", "## Security", "## Collected links")) for r in recs.values()), "every record has its four parts")
+    check(not any(re.search(r"^## [^\n]*\n+(## |\Z)", r, re.M) for r in recs.values()), "no record has an empty section")
+    full = open(os.path.join(ROOT, "site", "dist", "llms-full.txt"), encoding="utf-8").read()
+    check(all("(https://github.com/%s)" % n in full for n in names), "no orphan: every repository is in llms-full.txt")
+    jobfiles = [open(os.path.join(api, "j", f), encoding="utf-8").read() for f in sorted(os.listdir(os.path.join(api, "j")))]
+    linked = [m for t in jobfiles for m in re.findall(r"api/p/([a-z0-9-]+)\.md", t)]
+    check(len(jobfiles) == len(jobs) and all(l in recs for l in linked), "no dead link: every record linked from a job file exists (%d links)" % len(linked))
+    short = open(os.path.join(ROOT, "site", "dist", "llms.txt"), encoding="utf-8").read().split("\n")
+    entries = [l for l in short if l.startswith("- [")]
+    check(short[0].startswith("# ") and short[2].startswith("> ") and len(short[2]) < 200 and 10 <= len(entries) <= 30 and all(10 <= len(e.split("): ", 1)[1].split()) <= 30 for e in entries),
+          "llms.txt has a title, one quoted line under 200 characters, and 10 to 30 entries of 10 to 30 words")
+main_of = [i for j in jobs for i in j["main"]]
+check(len(main_of) == len(set(main_of)) == len(cats) - 1 and all(set(j["main"]) <= set(j["cats"]) for j in jobs), "every category but one has exactly one main job")
+check(all(j.get("family") and j.get("about") and j.get("icon") for j in jobs) and all(c["blurb"] for c in cats), "every job has a family, a sentence and an icon; every category has a description")
 if os.path.exists(dist):
     html = open(dist, encoding="utf-8").read()
     m = re.search(r'<script type="application/json" id="data">(.*?)</script>', html, re.S)

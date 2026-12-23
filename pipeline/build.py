@@ -9,7 +9,9 @@ D = lambda n: json.load(open(os.path.join(ROOT, "data", n + ".json"), encoding="
 def main():
     data = {k: D(k) for k in ("projects", "verdicts", "security", "jobs", "live", "changelog", "content", "test_sheets")}
     cats = D("categories")
-    for c, shades in zip(cats, category_shades(cats)): c.update(shades)   # each colour as shown on the dark page and on the light page
+    shades = category_shades(cats)   # each category colour as shown on the dark page and on the light page
+    kcss = ":root{%s}\n:root[data-theme=light]{%s}\n" % (";".join("--k%d:%s" % (c["id"], s["dk"]) for c, s in zip(cats, shades)), ";".join("--k%d:%s" % (c["id"], s["lt"]) for c, s in zip(cats, shades)))
+    assert all(c["id"] == i for i, c in enumerate(cats)), "category ids must match their position"
     page = {"cats": cats, "jobs": data["jobs"], "projects": data["projects"], "say": data["verdicts"],
             "sec": data["security"], "live": data["live"], "changelog": data["changelog"],
             "content": data["content"], "sheets": data["test_sheets"],
@@ -21,7 +23,7 @@ def main():
     html = src("index.html")
     app = src("app.js")
     assert app.count("/*SPACE*/") == 1, "app.js must contain the place for the map code exactly once"
-    parts = (("/*CSS*/", src("styles.css") + "\n" + src("space.css")), ("<!--ICONS-->", src("icons.svg")), ("/*JS*/", app.replace("/*SPACE*/", src("space.js"))))
+    parts = (("/*CSS*/", src("styles.css") + "\n" + src("space.css") + "\n" + kcss), ("<!--ICONS-->", src("icons.svg")), ("/*JS*/", app.replace("/*SPACE*/", src("space.js"))))
     for marker, part in parts:
         assert html.count(marker) == 1, "index.html must contain %s exactly once" % marker
         assert "</script" not in part.lower() and "</style" not in part.lower() and "/*DATA*/" not in part, marker + " part must not close a tag or hold the data marker"
@@ -32,7 +34,7 @@ def main():
     for j in data["jobs"]:
         static.append('<h3>%s (%d repositories)</h3><p>%s</p><ul>%s</ul>' % (e(j["name"]), count(j["cats"]), e(j["about"]),
                       "".join("<li>%s: %s (%d)</li>" % (e(cats[i]["name"]), e(cats[i]["blurb"]), count([i])) for i in j["main"])))
-    static.append('<p>Every repository as plain text: <a href="llms.txt">llms.txt</a>.</p>')
+    static.append('<p>Every repository as plain text: <a href="llms-full.txt">llms-full.txt</a>. A short guide for AI tools: <a href="llms.txt">llms.txt</a>.</p>')
     assert html.count("<!--STATIC-->") == 1 and html.count("{N}") == 1
     html = html.replace("<!--STATIC-->", "\n".join(static)).replace("{N}", str(len(data["projects"])))
     desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1); title = re.search(r"<title>(.*?)</title>", html).group(1)
@@ -60,7 +62,27 @@ def main():
         v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"])
         extra = "; ".join(x for x in (v and "people say: " + v["label"], s and "security: " + ("passed light check" if s["result"] == "passed" else "on hold")) if x)
         lines.append("- [%s](https://github.com/%s): %s (%s)%s" % (p["repo"], p["repo"], p["what"], cats[p["cat"]]["name"], " [" + extra + "]" if extra else ""))
-    open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    open(os.path.join(dist, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    # llms.txt itself stays short (geo-seo-claude: a title, one quoted line, then sections of "- [Title](full address): 10 to 30 words")
+    base = site["url"]; jslug = lambda n: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", n.lower()))
+    inside = lambda ids: [p for p in data["projects"] if p["cat"] in ids]
+    short = ["# Center of Gravity", "", "> %d AI repositories from GitHub, sorted by job and by category, each with a plain description, what people say and a light security check." % len(data["projects"]), "",
+             "A pass in the security check means no obvious warning signs in one version. It is not proof of safety.", "", "## Jobs", ""]
+    os.makedirs(os.path.join(dist, "api", "j"), exist_ok=True)
+    for j in data["jobs"]:
+        short.append("- [%s](%sapi/j/%s.md): %s Lists the %d repositories in its %d main categories, with a link to each record." % (j["name"], base, jslug(j["name"]), j["about"], len(inside(j["main"])), len(j["main"])))
+        page_md = ["# " + j["name"], "", j["about"], "", "Part of Center of Gravity (%s). Each repository below links to its record." % base]
+        for i in j["main"]:
+            page_md += ["", "## %s (%d)" % (cats[i]["name"], len(inside([i]))), cats[i]["blurb"] + ".", ""]
+            page_md += ["- [%s](%sapi/p/%s.md): %s" % (p["repo"], base, jslug(p["repo"]), p["what"]) for p in sorted(inside([i]), key=lambda p: -p["stars"])]
+        also = [cats[i]["name"] for i in j["cats"] if i not in j["main"]]
+        if also: page_md += ["", "## Also useful for this job", ", ".join(also) + ". These categories are listed under their own main job."]
+        open(os.path.join(dist, "api", "j", jslug(j["name"]) + ".md"), "w", encoding="utf-8").write("\n".join(page_md) + "\n")
+    short += ["", "## Everything", "",
+              "- [All repositories in one file](%sllms-full.txt): every repository with its category, a one-line description, what people say and the result of the light security check." % base,
+              "- [All repositories as data](%sapi/projects.json): the same list as JSON, with stars, creation date and the address of each repository's own record file." % base,
+              "- [The map](%s): the page for people, where you enter a job, then a category, then a repository." % base]
+    open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write("\n".join(short) + "\n")
     feed = {"version": "https://jsonfeed.org/version/1.1", "title": "Center of Gravity: what changed",
             "items": [{"id": hashlib.sha1((c["date"] + c["text"]).encode()).hexdigest()[:16], "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for c in data["changelog"]]}
     json.dump(feed, open(os.path.join(dist, "feed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -89,7 +111,7 @@ def main():
         md += ["", "## Security (a light check of one version, not proof of safety)", state.capitalize() + "."]
         if s: md.append("Version checked: %s (%s). %s%s Outside packages: %s" % (s["sha"], s["date"], s["note"], " Not read: " + s["unread"] if s["unread"] else "", s["packages"]))
         md += ["", "## Collected links"] + (["- [%s] %s: %s%s" % (x["kind"], x["about"] or x["where"], x["url"], " (" + x["depth"] + ")" if x["depth"] else "") for x in links] or ["None yet."])
-        md += ["", "Source: GitHub Atlas. Live facts checked %s." % data["live"]["checked"]]
+        md += ["", "Source: Center of Gravity. Live facts checked %s." % data["live"]["checked"]]
         open(os.path.join(api, slug(p["repo"]) + ".md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
         index.append({k: rec[k] for k in ("repo", "url", "category", "what", "stars", "created")} | {"people_say": v and v["label"], "security": state, "links": len(links), "brief": "api/p/%s.md" % slug(p["repo"])})
     json.dump({"facts_checked": data["live"]["checked"], "note": "A passed security check is a light check of one version, not proof of safety.", "projects": index},

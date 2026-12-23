@@ -70,7 +70,7 @@
 <div id="askout" aria-live="polite"></div></details>
 <div class="toolbar"><span class="count" id="count" aria-live="polite"></span>
 <select id="f-sort" aria-label="Sort by" style="width:auto"><option value="best">Best evidence first</option><option value="stars">Most stars</option><option value="pushed">Recently pushed</option><option value="new">Newest repositories</option><option value="rise">Most stars gained since listed</option></select>
-<button class="btn" id="onlyfollow" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><span>Following</span></button>
+<button class="btn" id="onlyfollow" aria-pressed="false" hidden><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><span>Following</span></button>
 <button class="iconbtn" id="v-rows" aria-pressed="true" aria-label="Show as rows"><svg class="ic" aria-hidden="true"><use href="#i-rows-3"/></svg></button>
 <button class="iconbtn" id="v-cards" aria-pressed="false" aria-label="Show as cards"><svg class="ic" aria-hidden="true"><use href="#i-layout-grid"/></svg></button>
 <button class="btn" id="reset">Clear filters</button></div>
@@ -91,7 +91,7 @@
 <section id="view-ai" hidden aria-labelledby="h-ai"><div class="prose">
 <h2 id="h-ai">Give this catalogue to your AI</h2>
 <p>Everything here is also plain data, so an AI assistant can read it without scraping pages.</p>
-<p class="actions"><button class="btn primary" id="cp-md"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy the catalogue as text</button><button class="btn" id="cp-json">Copy as JSON</button><button class="btn" id="cp-follow">Copy briefs of repositories I follow</button></p>
+<p class="actions"><button class="btn primary" id="cp-md"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Copy the catalogue as text</button><button class="btn" id="cp-json">Copy as JSON</button><button class="btn" id="cp-follow" hidden>Copy briefs of repositories I follow</button></p>
 <div class="small" id="cp-msg" aria-live="polite"></div>
 <h2>One repository at a time</h2>
 <p>Open any repository and press Copy brief. The brief holds the description, what people say with sources, the security result and the links we collected and read ourselves.</p>
@@ -105,9 +105,9 @@
 <section id="view-built" hidden aria-labelledby="h-built"><div id="built"></div></section>
 
 <section id="view-about" hidden aria-labelledby="h-about"><div class="prose">
-<p class="small" style="margin-bottom:14px">More: <a href="#for-ai">For your AI</a> · <a href="#built-with">Built with</a></p>
+<p class="small" style="margin-bottom:14px">More: <a href="#for-ai">For your AI</a> and <a href="#built-with">Built with</a></p>
 <h2 id="h-about">Why this exists</h2>
-<p>GitHub and social media hold a mountain of projects. This atlas collects useful ones, explains them in plain words, and puts the evidence next to each: how popular it is, what people who tried it say, and what a light security check found. We give the facts. You choose.</p>
+<p>GitHub holds a mountain of AI projects. This site puts them in one place, sorts them by job and by category, explains each in plain words, and puts the evidence next to it: how popular it is, what people who tried it say, and what a light security check found. We give the facts. You choose.</p>
 <h2>The path every repository follows</h2>
 <ol class="steps" id="steps"></ol>
 <h2>What the labels mean</h2>
@@ -117,8 +117,8 @@
 <p>We tested our own scanner with 30 harmless files that imitate known attack styles. It caught 15, gave a weak signal on 4, missed 10 and skipped 1 large file. So a pass means no obvious warning signs. It is not proof of safety. Files over 1 MB, ready-made downloads and AI models were not checked.</p>
 <h2>How it stays fresh</h2>
 <p>Every few minutes a small script asks GitHub for each repository's stars, forks, language, licence, last push and latest release. It needs no AI, so it costs almost nothing. Judgement work, such as reading what people say or checking security, is done less often and is dated on each repository.</p>
-<h2>Share your experience</h2>
-<p id="about-share"></p>
+<h2 hidden>Share your experience</h2>
+<p id="about-share" hidden></p>
 <h2>Videos, articles and discussions</h2>
 <p>For each researched repository we list what we found and say how far we read each one. Videos found automatically by a daily YouTube search are marked as such: nobody here has watched them. We link and describe in our own words. We do not copy other people's work.</p>
 <h2>What this page loads</h2>

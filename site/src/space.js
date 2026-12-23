@@ -14,7 +14,7 @@ const best = (a, b) => praised(a) - praised(b) || starsOf(b) - starsOf(a);
 const short = (p, set) => set.filter(o => o.name == p.name).length > 1 ? p.repo : p.name;   // two repositories can share a name
 const FAMILIES = [...new Set(jobs.map(j => j.family))];
 const DEPTH = { home: 0, job: 1, cat: 2, repo: 3 };
-const tint = c => `--cd:${hex(c.dk)};--cl:${hex(c.lt)}`;
+const tint = c => `--c:var(--k${c.id})`;                 // the category's colour in the current theme (written by the build)
 const many = (n, one, more) => n + " " + (n == 1 ? one : more || one + "s");
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 let here = null, lastPointer = -1e9, catFilter = { say: false, sec: false, fresh: false };
@@ -53,7 +53,7 @@ function homeNodes() {
       out.push({ k: "j-" + sl(j.name), href: "#j-" + sl(j.name), name: j.name, sub: many(jobCount(j), "repository", "repositories"), cls: "job", size: 9.4, icon: j.icon, label: esc(j.name), deg: mid, r: 33.5, xy: at(mid, 33.5) });
       j.main.forEach((id, n) => {                         // the job's own categories sit on the outer orbit, right beside it
         const c = cats[id], m = mid + (n - (j.main.length - 1) / 2) * Math.min(4.4, (slot - 3) / j.main.length);
-        out.push({ k: "c-" + sl(c.name), href: "#c-" + sl(c.name), name: c.name, sub: many(catCount.get(id), "repository", "repositories"), cls: "moon cz", tint: tint(c), size: (1.6 + Math.sqrt(catCount.get(id)) * .17).toFixed(2), deg: m, r: 46.5, xy: at(m, 46.5) });
+        out.push({ k: "c-" + sl(c.name), href: "#c-" + sl(c.name), name: c.name, sub: many(catCount.get(id), "repository", "repositories"), cls: "moon", tint: tint(c), size: (1.6 + Math.sqrt(catCount.get(id)) * .17).toFixed(2), deg: m, r: 46.5, xy: at(m, 46.5) });
       });
       deg += slot;
     }
@@ -77,7 +77,7 @@ const trail = pl => {
   return steps.length < 2 ? "" : `<nav class="trail" aria-label="Where you are"><ol>${steps.map((x, i) => i < steps.length - 1 ? `<li><a href="${hrefOf(x)}">${esc(name(x))}</a></li>` : `<li aria-current="page">${esc(name(x))}</li>`).join("")}</ol></nav>`;
 };
 const jobRow = j => `<li><a class="prow" href="#j-${sl(j.name)}" data-k="j-${sl(j.name)}"><span class="pi">${ic(j.icon)}</span><span class="pt"><b>${esc(j.name)}</b><span>${esc(j.about)}</span></span><span class="pc mono">${jobCount(j)}</span></a></li>`;
-const catRow = c => `<li><a class="prow" href="#c-${sl(c.name)}" data-k="c-${sl(c.name)}"><span class="pi"><i class="dot cz" style="${tint(c)}"></i></span><span class="pt"><b>${esc(c.name)}</b><span>${esc(c.blurb)}</span></span><span class="pc mono">${catCount.get(c.id)}</span></a></li>`;
+const catRow = c => `<li><a class="prow" href="#c-${sl(c.name)}" data-k="c-${sl(c.name)}"><span class="pi"><i class="dot big" style="${tint(c)}"></i></span><span class="pt"><b>${esc(c.name)}</b><span>${esc(c.blurb)}</span></span><span class="pc mono">${catCount.get(c.id)}</span></a></li>`;
 const repoRow = p => `<li><a class="prow" href="#p-${p.slug}" data-k="p-${p.slug}"><span class="pt"><b class="mono">${esc(p.name)}</b><span>${esc(p.what)}</span><span class="pm">${vTag(p)}${secTag(p)}</span></span><span class="pc mono" title="Stars on GitHub">${fmt(starsOf(p))}</span></a></li>`;
 const pgroup = (title, rows) => rows.length ? `<h3>${esc(title)}</h3><ul class="plist">${rows.join("")}</ul>` : "";
 
@@ -102,7 +102,7 @@ function catList(c) {
 }
 function panelCat(c) {
   const chip = (k, text) => `<button class="btn" data-flt="${k}" aria-pressed="${catFilter[k]}">${text}</button>`;
-  return `<h2 id="h-space" tabindex="-1"><i class="dot cz" style="${tint(c)}"></i>${esc(c.name)}</h2><p class="lead">${esc(c.blurb)}. ${many(catCount.get(c.id), "repository", "repositories")}: best reviewed first, then by stars on GitHub.</p>
+  return `<h2 id="h-space" tabindex="-1"><i class="dot big" style="${tint(c)}"></i>${esc(c.name)}</h2><p class="lead">${esc(c.blurb)}. ${many(catCount.get(c.id), "repository", "repositories")}: best reviewed first, then by stars on GitHub.</p>
 <p class="seg" id="catfilters">${chip("say", "People have reviewed it")}${chip("sec", "Passed the light security check")}${chip("fresh", "Created this year")}</p><div id="catlist">${catList(c)}</div>`;
 }
 
@@ -122,7 +122,7 @@ function drawSpace(pl) {
     nodes.fams = h.fams;
   } else if (pl.kind == "job") {
     const j = pl.job, spots = ring(j.main.length, 30, j.main.length == 2 ? 90 : 0);
-    nodes = j.main.map((id, i) => { const c = cats[id]; return { ...spots[i], k: "c-" + sl(c.name), href: "#c-" + sl(c.name), name: c.name, sub: many(catCount.get(id), "repository", "repositories"), cls: "planet cz", tint: tint(c), size: (6 + Math.sqrt(catCount.get(id)) * .95).toFixed(2), label: `${esc(c.name)}<span class="mono">${catCount.get(id)}</span>` }; });
+    nodes = j.main.map((id, i) => { const c = cats[id]; return { ...spots[i], k: "c-" + sl(c.name), href: "#c-" + sl(c.name), name: c.name, sub: many(catCount.get(id), "repository", "repositories"), cls: "planet", tint: tint(c), size: (6 + Math.sqrt(catCount.get(id)) * .95).toFixed(2), label: `${esc(c.name)}<span class="mono">${catCount.get(id)}</span>` }; });
     extra = `<circle cx="50" cy="50" r="30"/>`;
     core = `${ic(j.icon)}<b>${esc(j.name)}</b><span>${many(jobCount(j), "repository", "repositories")}</span>`;
     label = `${j.name} in the centre with its ${many(j.main.length, "main category", "main categories")} around it.`; say = `${j.name}. ${many(j.main.length, "main category", "main categories")}.`;

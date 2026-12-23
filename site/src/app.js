@@ -149,7 +149,7 @@ function order(a, b) {
   if (state.sort == "rise") return gainOf(b) - gainOf(a) || starsOf(b) - starsOf(a);
   return (vLevel(a) || 6) - (vLevel(b) || 6) || secRank[secState(a).k] - secRank[secState(b).k] || b.stars - a.stars;
 }
-const catCell = p => { const c = cats[p.cat]; return `<i class="dot" style="--c:${hex(c.color)}"></i><span>${esc(c.name)}</span>`; };
+const catCell = p => { const c = cats[p.cat]; return `<i class="dot" style="--c:var(--k${c.id})"></i><span>${esc(c.name)}</span>`; };
 const extra = p => (p.caution ? `<span class="tag warn">${esc(p.caution)}</span>` : "") + (liveOf(p).archived ? `<span class="tag">Archived</span>` : "");
 function row(p) {
   const d = pushedOf(p);
@@ -385,15 +385,15 @@ function fillSelects() {
 function drawStatic() {
   $("jobs").innerHTML = jobs.map(j => `<button class="chip" data-j="${esc(j.name)}" aria-pressed="false">${esc(j.name)}</button>`).join("");
   const n = cats.map((c, i) => projects.filter(p => p.cat == i).length);
-  $("cats").innerHTML = cats.map((c, i) => n[i] ? `<button data-c="${i}" aria-pressed="false"><i class="dot" style="--c:${hex(c.color)}"></i>${esc(c.name)}<span>${n[i]}</span></button>` : "").join("");
+  $("cats").innerHTML = cats.map((c, i) => n[i] ? `<button data-c="${i}" aria-pressed="false"><i class="dot" style="--c:var(--k${c.id})"></i>${esc(c.name)}<span>${n[i]}</span></button>` : "").join("");
   const groups = [["Software and apps", [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 30, 31, 32, 33]], ["Marketing and data", [10, 11, 12, 13, 14, 15, 16]], ["AI building blocks", [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]]];
-  $("mapblocks").innerHTML = groups.map(([t, ids]) => `<h3 style="margin:16px 0 8px">${t}</h3><div class="blocks">${ids.filter(i => cats[i] && n[i]).map(i => `<button class="block" data-c="${i}" style="--c:${hex(cats[i].color)}"><b>${esc(cats[i].name)}</b><span>${n[i]} repositories${cats[i].blurb || cats[i].for ? " · " + esc(cats[i].blurb || cats[i].for) : ""}</span><i style="width:${(100 * n[i] / Math.max(...n)).toFixed(1)}%"></i></button>`).join("")}</div>`).join("");
+  $("mapblocks").innerHTML = groups.map(([t, ids]) => `<h3 style="margin:16px 0 8px">${t}</h3><div class="blocks">${ids.filter(i => cats[i] && n[i]).map(i => `<button class="block" data-c="${i}" style="--c:var(--k${cats[i].id})"><b>${esc(cats[i].name)}</b><span>${n[i]} repositories${cats[i].blurb || cats[i].for ? " · " + esc(cats[i].blurb || cats[i].for) : ""}</span><i style="width:${(100 * n[i] / Math.max(...n)).toFixed(1)}%"></i></button>`).join("")}</div>`).join("");
   const count = k => { const m = new Map(); projects.forEach(p => { if (p[k]) m.set(p[k], (m.get(p[k]) || 0) + 1); }); return [...m].sort((a, b) => b[1] - a[1]); };
   $("makers").innerHTML = count("owner").filter(x => x[1] >= 3).map(([o, c]) => `<button class="chip" data-m="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
   $("companies").innerHTML = count("company").map(([o, c]) => `<button class="chip" data-g="company" data-n="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
   $("labs").innerHTML = count("lab").map(([o, c]) => `<button class="chip" data-g="lab" data-n="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
-  const files = [["llms.txt", "a short map of the site"], ["api/projects.json", "every repository with its status"], ["api/p/OWNER-NAME.md", "one brief per repository, also as .json"], ["feed.json", "what changed"]];
-  $("endpoints").innerHTML = files.map(([f, t]) => `<li>${HOSTED && !f.includes("OWNER") ? `<a href="${f}"><code>${f}</code></a>` : `<code>${f}</code>`} ${t}</li>`).join("");
+  const files = [["llms.txt", "a short guide to the site"], ["llms-full.txt", "every repository in one text file"], ["api/j/JOB.md", "one file per job, with its categories and repositories"], ["api/projects.json", "every repository with its status"], ["api/p/OWNER-NAME.md", "one brief per repository, also as .json"], ["feed.json", "what changed"]];
+  $("endpoints").innerHTML = files.map(([f, t]) => `<li>${HOSTED && !/OWNER|JOB/.test(f) ? `<a href="${f}"><code>${f}</code></a>` : `<code>${f}</code>`} ${t}</li>`).join("");
   $("about-share").textContent = HOSTED ? "Open a repository, try the small test on its page, and share the result through a GitHub issue. A note appears on the site only after the owner approves it, shows as text only with links removed, and disappears if it is edited after approval." : "Open a repository, try the small test on its page, and say whether it beat your old way. Notes are short, shown to everyone who can open this page, and marked as not verified.";
   $("about-privacy").textContent = HOSTED ? "Fonts, icons and data come from this site. Owner pictures load from github.com and video thumbnails from i.ytimg.com, so those two companies see that your browser asked for them. Check now on a repository page asks api.github.com directly. Follows are kept in your browser only. There are no trackers and no cookies." : "This view loads nothing from other sites. Follows are kept in your browser only.";
   fillSelects(); followCount(); drawFeed(); drawBuilt();
