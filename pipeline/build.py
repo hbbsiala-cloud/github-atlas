@@ -10,13 +10,22 @@ def main():
     page = {"cats": cats, "jobs": data["jobs"], "projects": data["projects"], "say": data["verdicts"],
             "sec": data["security"], "live": data["live"], "changelog": data["changelog"],
             "content": data["content"], "sheets": data["test_sheets"],
+            "site": D("site"), "quality": D("quality"), "studied": D("studied_repos"), "pub": D("experiences"),
             "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     blob = json.dumps(page, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     html = open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8").read()
     assert html.count("/*DATA*/") == 1, "template must contain the data marker exactly once"
     dist = os.path.join(ROOT, "site", "dist")
     os.makedirs(os.path.join(dist, "data"), exist_ok=True)
+    site = D("site")
+    head = ('<link rel="canonical" href="%s">\n<meta property="og:title" content="GitHub Atlas">\n<meta property="og:type" content="website">\n<meta property="og:url" content="%s">\n'
+            '<meta property="og:description" content="GitHub projects in plain words, with what people say, videos and articles, and light security-check results.">\n<meta name="description"') % (site["url"], site["url"])
+    html = html.replace('<meta name="description"', head, 1)
     open(os.path.join(dist, "index.html"), "w", encoding="utf-8").write(html.replace("/*DATA*/", blob))
+    open(os.path.join(dist, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>%s</loc><lastmod>%s</lastmod></url></urlset>\n' % (site["url"], time.strftime("%Y-%m-%d", time.gmtime())))
+    img = os.path.join(ROOT, "site", "img")
+    if os.path.isdir(img):
+        shutil.copytree(img, os.path.join(dist, "img"), dirs_exist_ok=True)
     shutil.copy(os.path.join(ROOT, "data", "live.json"), os.path.join(dist, "data", "live.json"))
     # llms.txt: a plain map of the site for AI search tools (idea from geo-seo-claude)
     lines = ["# GitHub Atlas", "", "> GitHub projects in plain words, with what people say and light security-check results.", "",
@@ -29,7 +38,7 @@ def main():
     feed = {"version": "https://jsonfeed.org/version/1.1", "title": "GitHub Atlas: what changed",
             "items": [{"id": "%s-%d" % (c["date"], i), "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for i, c in enumerate(data["changelog"])]}
     json.dump(feed, open(os.path.join(dist, "feed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\n")
+    open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % D("site")["url"])
     # Data for AI tools: one file for everything, and one brief per project (JSON and plain text)
     api = os.path.join(dist, "api", "p"); os.makedirs(api, exist_ok=True)
     slug = lambda r: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", r.lower()))

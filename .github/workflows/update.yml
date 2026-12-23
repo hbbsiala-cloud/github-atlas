@@ -7,6 +7,7 @@ on:
     branches: [main]
 permissions:
   contents: write
+  issues: read
   pages: write
   id-token: write
 concurrency:
@@ -31,7 +32,7 @@ jobs:
           git config user.name "atlas-updater"
           git config user.email "atlas-updater@users.noreply.github.com"
           python3 pipeline/changed.py || git checkout -- data/live.json
-          git add data/live.json data/changelog.json
+          git add data/live.json data/changelog.json data/experiences.json
           git diff --cached --quiet || git commit -m "Refresh live facts"
           git pull --rebase
           git push

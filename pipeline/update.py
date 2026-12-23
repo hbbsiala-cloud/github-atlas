@@ -9,7 +9,7 @@ It only rewrites data/live.json and appends plain facts to data/changelog.json.
 It never changes verdicts or security results: those need judgement (see skills/).
 Usage: python3 pipeline/update.py [--limit N]
 """
-import json, os, subprocess, sys, time, urllib.request
+import json, os, re, subprocess, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda n: os.path.join(ROOT, "data", n + ".json")
@@ -60,6 +60,38 @@ def via_api(repos, token):
             out[repo] = e
     return out
 
+def experiences(token, known):
+    """Visitor notes from the public site: issues titled "Experience: owner/name" that the owner labelled "approved".
+    Text only, links removed, 280 characters at most."""
+    ours = os.environ.get("GITHUB_REPOSITORY")
+    if not ours:
+        return None
+    owner, name = ours.split("/", 1)
+    q = 'query { repository(owner: %s, name: %s) { issues(first: 100, labels: ["approved"], orderBy: {field: CREATED_AT, direction: DESC}) { nodes { title body createdAt } } } }' % (json.dumps(owner), json.dumps(name))
+    req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps({"query": q}).encode(),
+                                 headers={"Authorization": "bearer " + token, "User-Agent": "github-atlas-updater"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        nodes = (((json.load(resp).get("data") or {}).get("repository") or {}).get("issues") or {}).get("nodes") or []
+    slug = lambda s: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", s.lower()))
+    def one(line, options):
+        hit = [o for o in options if re.search(r"\b%s\b" % o, line, re.I)]
+        return hit[0] if len(hit) == 1 else ""
+    out = {}
+    for n in nodes:
+        m = re.match(r"\s*Experience:\s*([\w.-]+/[\w.-]+)\s*$", n.get("title") or "")
+        if not m or m.group(1) not in known:
+            continue
+        body = n.get("body") or ""
+        res = re.search(r"^Result[^\n:]*:(.*)$", body, re.M); cmp_ = re.search(r"^Compared[^\n:]*:(.*)$", body, re.M)
+        text = body.split("characters):", 1)[1] if "characters):" in body else ""
+        text = " ".join(re.sub(r"https?://\S+", "", text).split())[:280]
+        e = {"r": one(res.group(1), ["worked", "partly", "failed"]) if res else "", "t": text, "at": n.get("createdAt") or "", "via": "github"}
+        c = one(cmp_.group(1), ["better", "same", "worse"]) if cmp_ else ""
+        if c: e["cmp"] = c
+        if e["r"] or e["t"]:
+            out.setdefault(slug(m.group(1)), []).append(e)
+    return out
+
 def main():
     repos = [p["repo"] for p in load("projects")]
     if "--limit" in sys.argv:
@@ -103,6 +135,13 @@ def main():
     merged = dict(old["repos"]); merged.update(new)
     json.dump({"checked": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "mode": mode, "repos": merged}, open(P("live"), "w", encoding="utf-8"), indent=1)
     json.dump(log[:200], open(P("changelog"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if token and mode == "api":
+        try:
+            notes = experiences(token, set(repos))
+            if notes is not None:
+                json.dump(notes, open(P("experiences"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except Exception as e:
+            print("could not read visitor notes: %s" % e)
     print("updated %d projects by %s; unreachable: %s" % (len(new), mode, gone))
 
 if __name__ == "__main__":

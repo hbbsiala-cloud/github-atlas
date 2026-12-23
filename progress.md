@@ -1,5 +1,15 @@
 # Progress log (newest first)
 
+## 2026-12-23, session 6: colour back, repos used with visible effect
+- Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
+- Colours and corners now come from open-design's "colorful" system (tokens copied, Apache-2.0). Category colour is back on cards.
+- Feed groups a project's items and mixes kinds (AIHOT idea). "Growing fastest since listed" added (new-term-radar idea).
+- Project pages open with a line of key facts (eCommerce-Skills idea).
+- Public sharing: visitors open a GitHub issue; it shows on the site after the owner adds the label `approved`. Parser tested offline only.
+- New tab "Built with": status of all 42 studied repos, pictures of each stage, three logo ideas, measured contrast.
+- Sharing tags, canonical link and sitemap added.
+- Rule kept: no program from an unchecked repo is run.
+
 ## 2026-12-23, session 5: social design
 - Owner asked for a 2027 social-media feel, quality over quantity.
 - Replaced the dark header with a sticky app bar: logo, one search box that works from every tab, quiet tabs. On phones the tabs sit at the bottom.

@@ -4,293 +4,335 @@
   "licence": "MIT",
   "use": "Copied and adapted",
   "took": "The starter layout for agent work: AGENTS.md, init.sh, feature_list.json and a progress log, plus the AGENTS.md sections (startup steps, routing map, working contract, definition of done, end of session).",
-  "where": "Our files use that layout, rewritten for this project. This is what lets any AI pick the work up without getting lost."
+  "where": "Our files use that layout, rewritten for this project. This is what lets any AI pick the work up without getting lost.",
+  "status": "Used"
  },
  {
   "repo": "addyosmani/agent-skills",
   "licence": "MIT",
   "use": "Copied and adapted",
-  "took": "The standard shape of a skill file, and its accessibility checks (keyboard reach, visible focus, Escape closes dialogs).",
-  "where": "The six skills in skills/ follow that shape. The page uses plain links, buttons and a standard dialog, so keyboard reach, visible focus and Escape work by design. Its audit tools were not run and no screen reader was tried."
+  "took": "The shape of a skill file, and its accessibility checks.",
+  "where": "The six guides in skills/. Contrast is measured for ten colour pairs and shown on this page. Its automatic audit tool was not run.",
+  "status": "Used"
  },
  {
   "repo": "Forward-Future/loopy",
   "licence": "MIT",
   "use": "Copied and adapted",
   "took": "The loop format: a goal, one measured change at a time, keep it only if it helps, and a stop rule.",
-  "where": "skills/update-loop is written as such a loop."
- },
- {
-  "repo": "mattpocock/skills",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "A shared glossary so people and agents use the same short words, and asking hard questions before building.",
-  "where": "GLOSSARY.md defines our labels once. docs/OPEN-QUESTIONS.md lists what I would have asked you. Its coding skills were not needed."
- },
- {
-  "repo": "tigerless-labs/agent-memory",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "Plain files are the truth and every index can be rebuilt from them.",
-  "where": "data/*.json is the single source. The website in site/dist is rebuilt from it and never edited by hand."
- },
- {
-  "repo": "alibaba/open-code-review",
-  "licence": "Apache-2.0",
-  "use": "Inspired",
-  "took": "Scripts do the steps that must not go wrong; AI does only the judgement.",
-  "where": "Updating, building and verifying are plain scripts with no AI. Verdicts and security reading stay with an AI or a person."
- },
- {
-  "repo": "JuliusBrussee/caveman",
-  "licence": "Apache-2.0",
-  "use": "Inspired",
-  "took": "Spend fewer tokens: say less and read less.",
-  "where": "The frequent update uses no AI at all, and AGENTS.md is one short page that points to the other files."
- },
- {
-  "repo": "cloudflare/security-audit-skill",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "The checker of a finding is never its finder; a lead that cannot be confirmed stays open; one run finds about half.",
-  "where": "This matches our audit step and the On hold label. Their half matches our own test: 15 of 30 planted cases caught."
+  "where": "skills/update-loop is written as such a loop.",
+  "status": "Used"
  },
  {
   "repo": "abdiraimov-otabek/dashboard-design-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
   "took": "Its everywhere rules: say a number once, calm until something is wrong, design the stale state, width grows with the screen.",
-  "where": "One freshness line; the dot turns amber when live facts are older than 30 minutes; the page now uses up to 1,440 pixels of width."
+  "where": "One freshness line; the dot turns amber when live facts are older than 30 minutes; the page now uses up to 1,440 pixels of width.",
+  "status": "Used"
  },
  {
   "repo": "heydamir/unslop",
   "licence": "CC BY 4.0",
   "use": "Used directly (rules applied)",
-  "took": "Its rule file was followed pass by pass: spacing on a 4-pixel grid, neutral colours with one accent, no emoji icons, short labels, two font weights, sentence case, quiet counts, a simple logo, one signature detail.",
-  "where": "Padding and gaps changed to the grid; headings went from weight 700 to 600; the capital-letter side labels became sentence case; coloured card edges became small dots; the freshness dot is the signature detail. Credit is on the About page."
- },
- {
-  "repo": "blader/humanizer",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "A list of 26 habits that make text sound machine-written.",
-  "where": "Site text was written to avoid them: no staged reveals, no forced groups of three, no inflated words."
- },
- {
-  "repo": "mvanhorn/last30days-skill",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "Opinions should be gathered per source (Hacker News, YouTube, Reddit and others) and each source named.",
-  "where": "Every verdict names its sources. Running this research for the 483 unsearched projects is the next step."
- },
- {
-  "repo": "Graphify-Labs/graphify",
-  "licence": "Apache-2.0",
-  "use": "Inspired",
-  "took": "Show what is most connected, so people can explore by links instead of by search.",
-  "where": "The Connections block and the Map. Ours links by maker, category and shared words; it is not a real knowledge graph yet."
- },
- {
-  "repo": "zubair-trabzada/geo-seo-claude",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "A llms.txt file and short factual passages help AI search tools read a site.",
-  "where": "The build writes llms.txt listing every project with its verdict and security status."
- },
- {
-  "repo": "AgriciDaniel/claude-seo",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "Structured data (schema markup) tells search engines what a page is.",
-  "where": "The page carries a small Dataset description."
- },
- {
-  "repo": "zhuyansen/new-term-radar",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "Go back later and score your own predictions.",
-  "where": "Backlog item: re-check every PROMISING verdict after 30 days and record hit or miss."
- },
- {
-  "repo": "KKKKhazix/AIHOT",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "A news pipeline in fixed steps: collect, pre-filter, score twice, write, group, publish.",
-  "where": "Our path for each project follows the same idea. Scoring twice independently is on the backlog for verdicts."
- },
- {
-  "repo": "google/elephant-goldfish-model",
-  "licence": "Apache-2.0",
-  "use": "Inspired",
-  "took": "Have a design reviewed before any code is written.",
-  "where": "Decisions and their reasons are recorded in docs/DECISIONS.md, and the earlier security work was audited before this build."
- },
- {
-  "repo": "KKKKhazix/agent-autoloop",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "An agent works alone and asks a person only when unsure.",
-  "where": "Open points are collected in docs/OPEN-QUESTIONS.md instead of stopping the work. I read only its headings; the text is in Chinese."
- },
- {
-  "repo": "mikehasa/golive-skill",
-  "licence": "MIT",
-  "use": "Inspired",
-  "took": "A go-live checklist: hosting, domain, then monitoring.",
-  "where": "docs/UPDATE-SYSTEM.md has the short deploy checklist. The tool itself was not run: it is an early version that creates real hosting accounts."
- },
- {
-  "repo": "affaan-m/ECC",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "A very large agent setup (5,268 files).",
-  "where": "Too big to adopt safely in one pass. Nothing taken."
+  "took": "Its spacing, weight and label rules. Its advice to remove colour was dropped at the owner's request.",
+  "where": "Spacing on a 4-pixel grid, calm headings, sentence-case labels. Credit: Damir Sokolovsky, CC BY 4.0.",
+  "status": "Used"
  },
  {
   "repo": "Leonxlnx/taste-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
   "took": "Its dashboard rules: start inside the task, pair every answer with its evidence, restore the reader's choices and position.",
-  "where": "Each card pairs the verdict and the security status; closing a project returns you to where you were in the list."
+  "where": "Each card pairs the verdict and the security status; closing a project returns you to where you were in the list.",
+  "status": "Used"
  },
  {
   "repo": "nexu-io/open-design",
   "licence": "Apache-2.0",
-  "use": "Studied, not used",
-  "took": "A full AI design workspace.",
-  "where": "It is an app to install and run, which this build did not do."
- },
- {
-  "repo": "tt-a1i/archify",
-  "licence": "Apache-2.0",
-  "use": "Studied, not used",
-  "took": "Turns code or ideas into diagrams.",
-  "where": "Not run. The architecture is described in words."
- },
- {
-  "repo": "microsoft/flint-chart",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Lets agents make clean charts.",
-  "where": "The site has no charts yet, so nothing was needed."
- },
- {
-  "repo": "Manavarya09/design-extract",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Reads the colours and fonts of an existing website.",
-  "where": "We designed our own look, so nothing was needed."
+  "use": "Copied and adapted",
+  "took": "Its \"colorful\" design system: page yellow, white cards, warm highlight, orange accent, rounder corners.",
+  "where": "Every colour and corner on the site. We kept our own fonts and changed the button text to dark, because white on its orange measures only 2.9 for contrast.",
+  "status": "Used"
  },
  {
   "repo": "kaankiziltug/logo-design-skill",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
-  "took": "Its logo process in short form: list the category's tired symbols (pins, globes, octocats), write concepts, build in plain shapes, check it survives at 16 pixels.",
-  "where": "The new mark: a ring, a centre point and one orbiting dot, for a centre of gravity. Only one concept was built, not the three the skill asks for."
+  "took": "Its process: list the tired symbols, write concepts, build in plain shapes, test at 16 pixels.",
+  "where": "Three logo ideas on this page; the first is in the top bar.",
+  "status": "Used"
  },
  {
   "repo": "coreyhaines31/marketingskills",
   "licence": "MIT",
   "use": "Used directly (rules applied)",
   "took": "Its page-conversion checklist (say what this is in 5 seconds, one clear main action) and its community rules (value to members first, recruit 20 to 50 founding members by hand before opening).",
-  "where": "The headline now says what the site does for the visitor; the feed has one main button. The founding-member rule is in the launch plan, not yet carried out."
+  "where": "The headline now says what the site does for the visitor; the feed has one main button. The founding-member rule is in the launch plan, not yet carried out.",
+  "status": "Used"
  },
  {
-  "repo": "zarazhangrui/youtube-digest",
+  "repo": "mattpocock/skills",
   "licence": "MIT",
   "use": "Inspired",
-  "took": "A video becomes useful when it has an overview, chapters with timestamps and key points.",
-  "where": "skills/content-digest asks for exactly these per video. No video has been digested yet: videos are listed with how far we watched them."
+  "took": "A shared glossary so people and agents use the same short words, and asking hard questions before building.",
+  "where": "GLOSSARY.md defines our labels once. docs/OPEN-QUESTIONS.md lists what I would have asked you. Its coding skills were not needed.",
+  "status": "Idea used"
  },
  {
-  "repo": "ScrapeCreators/social-media-research-skills",
+  "repo": "tigerless-labs/agent-memory",
   "licence": "MIT",
   "use": "Inspired",
-  "took": "Its transcript workflow: collect links, get the transcript, split it, analyse, combine across videos.",
-  "where": "The steps of skills/content-digest. Its paid data service was not used."
+  "took": "Plain files are the truth and every index can be rebuilt from them.",
+  "where": "data/*.json is the single source. The website in site/dist is rebuilt from it and never edited by hand.",
+  "status": "Idea used"
  },
  {
-  "repo": "ZeroPointRepo/youtube-skills",
+  "repo": "alibaba/open-code-review",
+  "licence": "Apache-2.0",
+  "use": "Inspired",
+  "took": "Scripts do the steps that must not go wrong; AI does only the judgement.",
+  "where": "Updating, building and verifying are plain scripts with no AI. Verdicts and security reading stay with an AI or a person.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "licence": "Apache-2.0",
+  "use": "Inspired",
+  "took": "Spend fewer tokens: say less and read less.",
+  "where": "The frequent update uses no AI at all, and AGENTS.md is one short page that points to the other files.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "cloudflare/security-audit-skill",
   "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Skills that fetch YouTube transcripts through a paid service.",
-  "where": "Needs an account and key that we do not have."
+  "use": "Inspired",
+  "took": "The checker of a finding is never its finder; a lead that cannot be confirmed stays open; one run finds about half.",
+  "where": "This matches our audit step and the On hold label. Their half matches our own test: 15 of 30 planted cases caught.",
+  "status": "Idea used"
  },
  {
-  "repo": "clipy-recorder/video-to-markdown",
-  "licence": "none found",
-  "use": "Studied, not used",
-  "took": "Turns videos into text.",
-  "where": "No licence file, so nothing was reused."
+  "repo": "blader/humanizer",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "A list of 26 habits that make text sound machine-written.",
+  "where": "New site text was written with its list in mind. A full pass over all text is not done.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "zubair-trabzada/geo-seo-claude",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "A llms.txt file and short factual passages help AI search tools read a site.",
+  "where": "The build writes llms.txt, a sitemap, sharing tags and one brief per project for AI tools.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "AgriciDaniel/claude-seo",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "Structured data (schema markup) tells search engines what a page is.",
+  "where": "The page carries a small Dataset description.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "zhuyansen/new-term-radar",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "Watch what is rising, then check later whether it held.",
+  "where": "\"Growing fastest since listed\" beside the feed, from the stars at listing and the stars now.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "KKKKhazix/AIHOT",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "Its pipeline order: score items, then group the ones about the same thing.",
+  "where": "The feed groups a project's videos into one post and mixes videos, releases, discussions and articles, so releases no longer bury everything else.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "google/elephant-goldfish-model",
+  "licence": "Apache-2.0",
+  "use": "Inspired",
+  "took": "Have a design reviewed before any code is written.",
+  "where": "Decisions and their reasons are recorded in docs/DECISIONS.md, and the earlier security work was audited before this build.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "KKKKhazix/agent-autoloop",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "An agent works alone and asks a person only when unsure.",
+  "where": "Open points are collected in docs/OPEN-QUESTIONS.md instead of stopping the work. I read only its headings; the text is in Chinese.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "mikehasa/golive-skill",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "A go-live checklist: hosting, domain, then monitoring.",
+  "where": "docs/UPDATE-SYSTEM.md has the short deploy checklist. The tool itself was not run: it is an early version that creates real hosting accounts.",
+  "status": "Idea used"
  },
  {
   "repo": "nashsu/llm_wiki",
   "licence": "custom licence, not checked in detail",
   "use": "Inspired",
   "took": "Every statement stays traceable to its source.",
-  "where": "Each collected link shows where it is from and how far we read it."
+  "where": "Each collected link shows where it is from and how far we read it.",
+  "status": "Idea used"
  },
  {
   "repo": "nexscope-ai/eCommerce-Skills",
   "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "162 skills for online sellers.",
-  "where": "They help sellers run shops; they do not apply to building this site. They are listed in the catalogue for sellers."
- },
- {
-  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Product image and sales text guidance.",
-  "where": "Same reason: useful to sellers, not to this site."
+  "use": "Inspired",
+  "took": "A product page puts the key facts and the proof above the fold.",
+  "where": "Each project page opens with one line of facts: what people say, security status, videos, experiences.",
+  "status": "Idea used"
  },
  {
   "repo": "social-media-skills/skills",
   "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "106 skills for running social accounts.",
-  "where": "Will matter when the Atlas has its own social accounts."
- },
- {
-  "repo": "AgriciDaniel/claude-blog",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Writes and scores blog posts.",
-  "where": "The site has no blog yet."
- },
- {
-  "repo": "nateherkai/scroll-craft",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Scroll-driven animated sites.",
-  "where": "Animation would slow a reference tool; the design skills above advise against decoration."
- },
- {
-  "repo": "scrolltide/ai-studio-skill",
-  "licence": "two licences",
-  "use": "Studied, not used",
-  "took": "Animated site templates.",
-  "where": "Its templates may not be reused freely."
- },
- {
-  "repo": "Appllama/appllama-skills",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "Mobile app screen design.",
-  "where": "No mobile app yet."
- },
- {
-  "repo": "CoreBunch/Instatic",
-  "licence": "MIT",
-  "use": "Studied, not used",
-  "took": "A self-hosted website editor.",
-  "where": "It is a program to install and run."
+  "use": "Inspired",
+  "took": "A community needs moderation before it opens.",
+  "where": "On the public site a visitor shares an experience through GitHub, and it appears only after the owner approves it.",
+  "status": "Idea used"
  },
  {
   "repo": "vakra-dev/reader",
   "licence": "Apache-2.0",
   "use": "Inspired",
   "took": "Give AI tools clean text instead of web pages.",
-  "where": "The api/ files and the Copy brief button."
+  "where": "The api/ files and the Copy brief button.",
+  "status": "Idea used"
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "Opinions should be gathered per source (Hacker News, YouTube, Reddit and others) and each source named.",
+  "where": "Planned: opinions for the 480 projects not searched. Sources are already named on every verdict.",
+  "status": "Not yet"
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "licence": "Apache-2.0",
+  "use": "Inspired",
+  "took": "Show what is most connected, so people can explore by links instead of by search.",
+  "where": "Planned: a real connections graph. It needs an AI key to run, which we do not have.",
+  "status": "Not yet"
+ },
+ {
+  "repo": "zarazhangrui/youtube-digest",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "A video becomes useful when it has an overview, chapters with timestamps and key points.",
+  "where": "Planned: overview and chapters for each key video. The guide is written; no video is digested yet.",
+  "status": "Not yet"
+ },
+ {
+  "repo": "ScrapeCreators/social-media-research-skills",
+  "licence": "MIT",
+  "use": "Inspired",
+  "took": "Its transcript workflow: collect links, get the transcript, split it, analyse, combine across videos.",
+  "where": "Planned with the one above. Its paid data service was not used.",
+  "status": "Not yet"
+ },
+ {
+  "repo": "affaan-m/ECC",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "A very large agent setup (5,268 files).",
+  "where": "Too big to adopt safely in one pass. Nothing taken.",
+  "status": "Not used"
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "licence": "Apache-2.0",
+  "use": "Studied, not used",
+  "took": "Turns code or ideas into diagrams.",
+  "where": "Not run. The architecture is described in words.",
+  "status": "Not used"
+ },
+ {
+  "repo": "microsoft/flint-chart",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Lets agents make clean charts.",
+  "where": "It needs the React framework, and this site uses none. Charts would be drawn by hand instead.",
+  "status": "Not used"
+ },
+ {
+  "repo": "Manavarya09/design-extract",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Reads the colours and fonts of an existing website.",
+  "where": "We designed our own look, so nothing was needed.",
+  "status": "Not used"
+ },
+ {
+  "repo": "ZeroPointRepo/youtube-skills",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Skills that fetch YouTube transcripts through a paid service.",
+  "where": "Needs an account and key that we do not have.",
+  "status": "Not used"
+ },
+ {
+  "repo": "clipy-recorder/video-to-markdown",
+  "licence": "none found",
+  "use": "Studied, not used",
+  "took": "Turns videos into text.",
+  "where": "No licence file, so nothing was reused.",
+  "status": "Not used"
+ },
+ {
+  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Product image and sales text guidance.",
+  "where": "Same reason: useful to sellers, not to this site.",
+  "status": "Not used"
+ },
+ {
+  "repo": "AgriciDaniel/claude-blog",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Writes and scores blog posts.",
+  "where": "The site has no blog yet.",
+  "status": "Not used"
+ },
+ {
+  "repo": "nateherkai/scroll-craft",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Scroll-driven animated sites.",
+  "where": "Animation would slow a reference tool; the design skills above advise against decoration.",
+  "status": "Not used"
+ },
+ {
+  "repo": "scrolltide/ai-studio-skill",
+  "licence": "two licences",
+  "use": "Studied, not used",
+  "took": "Animated site templates.",
+  "where": "Its templates may not be reused freely.",
+  "status": "Not used"
+ },
+ {
+  "repo": "Appllama/appllama-skills",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "Mobile app screen design.",
+  "where": "No mobile app yet.",
+  "status": "Not used"
+ },
+ {
+  "repo": "CoreBunch/Instatic",
+  "licence": "MIT",
+  "use": "Studied, not used",
+  "took": "A self-hosted website editor.",
+  "where": "It is a program to install and run.",
+  "status": "Not used"
  }
 ]

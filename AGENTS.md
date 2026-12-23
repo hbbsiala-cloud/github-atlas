@@ -15,6 +15,7 @@ Keep this file short. It routes you to the real documents.
 - `site/template.html` the whole website (one file, no framework). `site/dist/` is generated.
 - `skills/` step-by-step guides for judgement work: add a project, read what people say, collect content, security check, field test, update loop.
 - `mcp/atlas_mcp.py` a read-only connector so AI assistants can search the catalogue. `site/dist/api/` is the same data as files.
+- `docs/BRIEF.md` what the owner wants, in his words. Read it before any design work.
 - `docs/DECISIONS.md` why things are the way they are. `docs/METHOD.md` the scientific steps. `docs/SECURITY.md` hard rules.
 - `docs/BACKLOG.md` improvements to do AFTER the current version works. Put new ideas there; do not start them mid-task.
 - `docs/OPEN-QUESTIONS.md` things only the owner can decide.

@@ -11,11 +11,11 @@
 <style>
 /* Plan: a field atlas. Ink-blue paper index, one amber signal colour, category colours only as small keys.
    Layout: sticky filter rail on the left, index of project cards on the right, one detail sheet per project. */
-:root{--paper:#f4f5f1;--card:#ffffff;--ink:#14203a;--mute:#56607a;--line:#dcdfd6;--accent:#1d4ed8;--signal:#b45309;--hero:#14203a;--hero-ink:#f4f5f1;
---good:#1f7a3a;--info:#1d4ed8;--warn:#a16207;--bad:#c2410c;--none:#6b7280;
+:root{--paper:#fff8d7;--card:#ffffff;--warm:#ffef9f;--ink:#14203a;--mute:#5a5644;--line:#eadfba;--accent:#ff6b00;--on-accent:#14203a;--signal:#c24e00;--hero:#14203a;--hero-ink:#fff8d7;
+--good:#1f7a3a;--info:#1d4ed8;--warn:#8a5a00;--bad:#c2410c;--none:#6b6858;
 --display:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0e1422;--card:#161d2e;--ink:#e9ecf3;--mute:#9aa4ba;--line:#283248;--accent:#8ab0ff;--signal:#f0a94b;--hero:#0a0f1b;--hero-ink:#e9ecf3;--good:#5fc27e;--info:#8ab0ff;--warn:#e0b252;--bad:#f08a5a;--none:#9aa4ba}}
-:root[data-theme="dark"]{color-scheme:dark;--paper:#0e1422;--card:#161d2e;--ink:#e9ecf3;--mute:#9aa4ba;--line:#283248;--accent:#8ab0ff;--signal:#f0a94b;--hero:#0a0f1b;--hero-ink:#e9ecf3;--good:#5fc27e;--info:#8ab0ff;--warn:#e0b252;--bad:#f08a5a;--none:#9aa4ba}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#15120a;--card:#211c12;--warm:#3b3013;--ink:#f6f0dc;--mute:#b5ad95;--line:#3d3524;--accent:#ff8a3d;--on-accent:#15120a;--signal:#ff8a3d;--hero:#0a0f1b;--hero-ink:#f6f0dc;--good:#5fc27e;--info:#8ab0ff;--warn:#e0b252;--bad:#f08a5a;--none:#b5ad95}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#15120a;--card:#211c12;--warm:#3b3013;--ink:#f6f0dc;--mute:#b5ad95;--line:#3d3524;--accent:#ff8a3d;--on-accent:#15120a;--signal:#ff8a3d;--hero:#0a0f1b;--hero-ink:#f6f0dc;--good:#5fc27e;--info:#8ab0ff;--warn:#e0b252;--bad:#f08a5a;--none:#b5ad95}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 var(--body)}
@@ -138,6 +138,25 @@ code{font-family:var(--mono);font-size:13px}
 footer{color:var(--mute);font-size:13px;padding:0 0 32px}
 .rail summary{display:none}
 @media (max-width:860px){.layout{grid-template-columns:1fr}.rail{position:static;max-height:none}.rail summary{display:block;cursor:pointer;font-weight:600;padding:6px 0}}
+/* v5 layer: colours and radii from open-design's "colorful" system (Apache-2.0); category colour back on cards */
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)!important;font-weight:600}
+.card{border-top:4px solid var(--c);border-radius:16px}
+.cat{background:color-mix(in srgb,var(--c) 24%,var(--card));border-radius:99px;padding:2px 10px 2px 8px;color:var(--ink)}
+.block{background:color-mix(in srgb,var(--c) 18%,var(--card));border-radius:16px}
+.feed2{border-radius:24px}
+.post .av{box-shadow:0 0 0 2px var(--card),0 0 0 4px color-mix(in srgb,var(--c,var(--line)) 75%,transparent)}
+.rrow:hover{background:var(--warm)}
+.catlist button[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 28%,var(--card))}
+.lede em{font-style:normal;background:var(--warm);border-radius:8px;padding:0 8px}
+.glance{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+dialog{border-radius:24px}
+nav.tabs a[aria-current="page"]{border-color:var(--accent)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:12px 0 24px;padding:0;list-style:none}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.logos{display:flex;gap:32px;flex-wrap:wrap;margin:12px 0 24px}.logos figure{margin:0;text-align:center;font-size:13px;color:var(--mute)}
+.logos svg{width:56px;height:56px;display:block;margin:0 auto 4px;color:var(--ink)}
+.qa{border-collapse:collapse;font-size:14px;margin:8px 0 24px}.qa td,.qa th{text-align:left;padding:4px 16px 4px 0;border-bottom:1px solid var(--line)}
+#built h2{font-size:22px;margin:24px 0 8px}#built h2:first-child{margin-top:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"GitHub Atlas","description":"A plain-language catalogue of GitHub projects with community verdicts and light security-check results.","keywords":["GitHub","open source","AI tools","security check"]}</script>
 </head>
@@ -146,10 +165,10 @@ footer{color:var(--mute);font-size:13px;padding:0 0 32px}
 <a class="brand" href="#feed"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="18.4" cy="5.6" r="2.4" fill="var(--signal)"/></svg><h1>GitHub Atlas</h1></a>
 <input id="q" type="search" placeholder="Search projects" aria-label="Search all projects">
 <nav class="tabs" aria-label="Sections">
-<a href="#feed">Feed</a><a href="#explore">Explore</a><a href="#top-picks">Top picks</a><a href="#map">Map</a><a href="#for-ai">For your AI</a><a href="#about">About</a>
+<a href="#feed">Feed</a><a href="#explore">Explore</a><a href="#top-picks">Top picks</a><a href="#map">Map</a><a href="#for-ai">For your AI</a><a href="#built-with">Built with</a><a href="#about">About</a>
 </nav>
 </div></header>
-<div class="wrap status"><p class="lede">Find a GitHub project for your work, with the evidence beside it</p><div class="fresh" id="fresh"></div></div>
+<div class="wrap status"><p class="lede">Find a GitHub project for your work, with the <em>evidence</em> beside it</p><div class="fresh" id="fresh"></div></div>
 <main class="wrap">
 
 <section id="view-feed">
@@ -213,6 +232,8 @@ footer{color:var(--mute);font-size:13px;padding:0 0 32px}
 <h2 style="margin-top:26px">Universities and labs</h2><div class="chips" id="labs"></div>
 </section>
 
+<section id="view-built" hidden><div id="built"></div></section>
+
 <section id="view-about" hidden><div class="prose">
 <h2>Why this exists</h2>
 <p>GitHub and social media hold a mountain of projects. This atlas collects useful ones, explains them in plain words, and puts the evidence next to each: how popular it is, what people who tried it say, and what a light security check found. We give the facts. You choose.</p>
@@ -247,7 +268,7 @@ footer{color:var(--mute);font-size:13px;padding:0 0 32px}
 "use strict";
 const DATA=JSON.parse(document.getElementById("data").textContent);
 const {cats,jobs,projects,say,sec,changelog,content,sheets}=DATA;
-const PUBLIC=!(window.claude&&window.claude.use);
+const PUBLIC=!(window.claude&&window.claude.use),SITE=DATA.site||{};
 const av=(p,cls="")=>`<span class="av ${cls}" style="--c:${cats[p.cat].color}" aria-hidden="true">${esc((p.name.replace(/[^A-Za-z0-9]/g,"")[0]||"?").toUpperCase())}${PUBLIC?`<img src="https://github.com/${encodeURIComponent(p.owner)}.png?size=96" alt="" loading="lazy" onerror="this.remove()">`:""}</span>`;
 const ago=d=>{const n=Math.floor((Date.now()-Date.parse(d+"T00:00:00Z"))/864e5),m=Math.round(n/30),y=Math.round(n/365);return isNaN(n)?"":n<=0?"today":n==1?"yesterday":n<30?n+" days ago":n<365?(m==1?"1 month ago":m+" months ago"):(y==1?"1 year ago":y+" years ago")};
 const ytId=u=>{const m=/(?:[?&]v=|\/shorts\/|youtu\.be\/)([\w-]{11})/.exec(u||"");return m?m[1]:""};
@@ -276,7 +297,7 @@ const vLevel=p=>p.v?p.v.level:0;
 const starsOf=p=>{const l=liveOf(p);return Number.isFinite(l.stars)?l.stars:p.stars};
 const state={tab:"feed",feedKind:"all",feedFollow:false,feedLimit:40,onlyFollow:false,q:"",job:"",cats:[],verdict:"",sec:"",era:"",sort:"best",maker:"",group:"",dense:false,limit:60};
 try{state.dense=localStorage.getItem("atlas-dense")=="1"}catch(e){}
-const TABS={"feed":"view-feed","explore":"view-list","top-picks":"view-list","map":"view-map","for-ai":"view-ai","about":"view-about"};
+const TABS={"feed":"view-feed","explore":"view-list","top-picks":"view-list","map":"view-map","for-ai":"view-ai","built-with":"view-built","about":"view-about"};
 
 function matches(p){
   if(state.tab=="top-picks"&&!p.pick)return false;
@@ -328,7 +349,8 @@ function sheet(p){const c=cats[p.cat],st=secState(p),v=p.v,s=p.s,l=liveOf(p);
   return `<button class="btn x" id="dlg-x" aria-label="Close">Close</button>
 <div class="small" style="--c:${c.color}">${esc(c.name)}${p.field?" · "+esc(p.field):""} · for: ${esc(c.for)}</div>
 <div class="who">${av(p,"lg")}<div><h2 id="dlg-title">${esc(p.name)}</h2><div class="small">by ${esc(p.owner)}${p.company?" · "+esc(p.company):""}${p.lab?" · "+esc(p.lab)+(p.country?", "+esc(p.country):""):""}</div></div></div>
-<p class="lead">${esc(p.what)}</p>${p.example?`<p class="small">Imagined example: ${esc(p.example)}</p>`:""}
+<p class="lead">${esc(p.what)}</p>
+<div class="glance"><span class="pill v${v?v.level:0}">People: ${esc(v?v.label:"not searched")}</span><span class="pill s-${st.k}">${esc(st.label)}</span>${vids(p)?`<span class="pill v0">${vids(p)} video${vids(p)>1?"s":""}</span>`:""}${allExp(p.slug).length?`<span class="pill v0">${allExp(p.slug).length} experience${allExp(p.slug).length>1?"s":""}</span>`:""}</div>${p.example?`<p class="small">Imagined example: ${esc(p.example)}</p>`:""}
 <div class="actions"><a class="btn primary" href="${url}" target="_blank" rel="noopener">Open on GitHub</a><button class="btn" id="followbtn" aria-pressed="${follow.has(p.slug)}">${follow.has(p.slug)?"Following":"Follow"}</button><button class="btn" id="briefbtn">Copy brief for my AI</button><span class="small" id="briefmsg" aria-live="polite"></span></div>
 <div class="facts"><div class="fact"><small>${Number.isFinite(l.stars)?"Stars at last update":"Stars when listed"}</small><span class="mono">${full(starsOf(p))}</span></div><div class="fact"><small>Created</small><span class="mono">${day(p.created)}</span></div><div class="fact"><small>Reachable on GitHub</small>${l.gone||l.g?"No, at last check":"Yes, at last check"}</div>${l.pushed?`<div class="fact"><small>Last code change</small><span class="mono">${day(l.pushed)}</span></div>`:""}${l.release&&l.release.tag?`<div class="fact"><small>Latest release</small><span class="mono">${esc(l.release.tag)}${l.release.date?" · "+day(l.release.date):""}</span></div>`:""}${l.licence?`<div class="fact"><small>Licence, as GitHub reports it</small><span class="mono">${esc(l.licence)}</span></div>`:""}${l.archived?`<div class="fact"><small>Status</small>Archived by its maker</div>`:""}${p.lang?`<div class="fact"><small>Main language</small>${esc(p.lang)}</div>`:""}<div class="fact" id="livebox" hidden></div></div>
 ${p.caution?`<div class="box v4"><b>Be careful:</b> ${esc(p.caution)}. Check that your use is legal where you live.</div>`:""}
@@ -363,13 +385,16 @@ $("dlg").addEventListener("click",e=>{if(e.target.id=="dlg-x"||e.target===$("dlg
 
 /* ---------- community (only where the page has a shared store) ---------- */
 let db=null,uid=null,exp={},mine={};
-const expCount=p=>(exp[p.slug]||[]).length;
+const pubExp=DATA.pub||{},allExp=s=>[...(exp[s]||[]),...(pubExp[s]||[])];
+const expCount=p=>allExp(p.slug).length;
+const issueUrl=p=>"https://github.com/"+SITE.repo+"/issues/new?title="+encodeURIComponent("Experience: "+p.repo)+"&body="+encodeURIComponent("Result (keep one): worked / partly / failed\nCompared with my old way (keep one): better / same / worse\n\nWhat I tried and what happened (up to 280 characters):\n");
 const okLink=u=>typeof u=="string"&&u.startsWith("https://")&&u.length<=300&&!/[\s<>"']/.test(u);
 const RATE={worked:["It worked for me","v1"],partly:["It partly worked","v3"],failed:["It did not work for me","v4"]};
-function drawExp(){const box=$("expbox");if(!box||!openP)return;const p=openP,list=exp[p.slug]||[];
-  let h=list.length?list.map(e=>`<div class="exp"><span class="pill ${RATE[e.r]?RATE[e.r][1]:"v0"}">${esc(RATE[e.r]?RATE[e.r][0]:"Note")}</span> <span class="small mono">${esc(String(e.at||"").slice(0,10))}</span>${e.mine?' <span class="small">(yours)</span>':""}${CMP[e.cmp]?` <span class="small">${CMP[e.cmp]}</span>`:""}<div>${esc(e.t||"")}</div>${okLink(e.link)?`<div class="small"><a href="${esc(e.link)}" target="_blank" rel="noopener nofollow">What they made</a></div>`:""}</div>`).join(""):`<div class="small">Nobody has shared an experience with this project yet.</div>`;
+function drawExp(){const box=$("expbox");if(!box||!openP)return;const p=openP,list=allExp(p.slug);
+  let h=list.length?list.map(e=>`<div class="exp"><span class="pill ${RATE[e.r]?RATE[e.r][1]:"v0"}">${esc(RATE[e.r]?RATE[e.r][0]:"Note")}</span> <span class="small mono">${esc(String(e.at||"").slice(0,10))}</span>${e.mine?' <span class="small">(yours)</span>':""}${e.via?' <span class="small">approved by the site owner</span>':""}${CMP[e.cmp]?` <span class="small">${CMP[e.cmp]}</span>`:""}<div>${esc(e.t||"")}</div>${okLink(e.link)?`<div class="small"><a href="${esc(e.link)}" target="_blank" rel="noopener nofollow">What they made</a></div>`:""}</div>`).join(""):`<div class="small">Nobody has shared an experience with this project yet.</div>`;
   if(db&&uid){const m=mine[p.slug];h+=`<form class="expform" id="expform"><div class="chips">${Object.entries(RATE).map(([k,[t]])=>`<label class="chip"><input type="radio" name="r" value="${k}" ${m&&m.r==k?"checked":""} required> ${t}</label>`).join("")}</div><select id="exp-cmp" aria-label="Compared with your old way"><option value="">Compared with my old way: not compared</option>${Object.entries(CMP).map(([k,t])=>`<option value="${k}" ${m&&m.cmp==k?"selected":""}>${t}</option>`).join("")}</select><textarea id="exp-text" maxlength="280" placeholder="What did you try, and what happened? (up to 280 characters)">${esc(m?m.t:"")}</textarea><input type="url" id="exp-link" maxlength="300" placeholder="Link to what you made (optional, https only)" value="${esc(m&&okLink(m.link)?m.link:"")}"><div><button class="btn primary">${m?"Update my note":"Share my experience"}</button> ${m?'<button class="btn" type="button" id="exp-del">Remove my note</button>':""}</div><div class="small">Everyone who can open this page sees your note. It is not verified. The page owner can see when it was written. Do not include personal details.</div><div class="small" id="exp-msg" aria-live="polite"></div></form>`}
-  else h+=`<div class="small">${db?"Sign in to share your own experience.":"Sharing an experience works when this page is opened on Claude, or on the public site through its discussion board."}</div>`;
+  else if(PUBLIC&&SITE.repo)h+=`<p><a class="btn primary" href="${esc(issueUrl(p))}" target="_blank" rel="noopener">Share your experience on GitHub</a></p><div class="small">You need a GitHub account. Your note appears here after the site owner approves it. Do not include personal details</div>`;
+  else h+=`<div class="small">${db?"Sign in to share your own experience.":"Sharing is not available in this view."}</div>`;
   box.innerHTML=h;
   const f=$("expform");if(f){f.onsubmit=async e=>{e.preventDefault();const r=new FormData(f).get("r"),t=$("exp-text").value.trim().slice(0,280);const cmp=$("exp-cmp").value,link=$("exp-link").value.trim(),val={r,t,at:new Date().toISOString()};if(CMP[cmp])val.cmp=cmp;if(okLink(link))val.link=link;await saveMine(p.slug,val)};const del=$("exp-del");if(del)del.onclick=()=>saveMine(p.slug,null)}}
 async function saveMine(slug,val){const msg=$("exp-msg");try{const items={...mine};if(val)items[slug]=val;else delete items[slug];await db.doc("exp/"+uid).set({u:uid,items});mine=items;if(msg)msg.textContent=val?"Saved. Thank you.":"Removed."}catch(e){if(msg)msg.textContent="Could not save. You may only be allowed to view this page."}}
@@ -405,7 +430,7 @@ function drawStatic(){
   $("makers").innerHTML=count("owner").filter(x=>x[1]>=3).map(([o,c])=>`<button class="chip" data-m="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
   $("companies").innerHTML=count("company").map(([o,c])=>`<button class="chip" data-g="company" data-n="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
   $("labs").innerHTML=count("lab").map(([o,c])=>`<button class="chip" data-g="lab" data-n="${esc(o)}">${esc(o)} <span class="mono">${c}</span></button>`).join("");
-  drawFeed()}
+  drawFeed();drawBuilt()}
 const FEEDK=[["all","Everything"],["video","Videos"],["release","Releases"],["discussion","Discussions"],["article","Articles"],["post","Posts"],["community","From people here"],["change","Atlas updates"],["new","New projects"]];
 const FLABEL={video:"Video",release:"Release",discussion:"Discussion",article:"Article",post:"Post",community:"From someone here",change:"Atlas update",new:"New project"};
 function feedItems(){const it=[],from=new Date(Date.parse(live.checked)-45*864e5).toISOString().slice(0,10);
@@ -413,19 +438,28 @@ function feedItems(){const it=[],from=new Date(Date.parse(live.checked)-45*864e5
     const r=liveOf(p).release;if(r&&r.tag&&r.date&&r.date>=from)it.push({k:"release",p,title:"Released "+r.tag,where:"GitHub",url:okLink(r.url)?r.url:"https://github.com/"+p.repo+"/releases",date:r.date,sort:r.date});
     if(p.created.length==10&&p.created>="2026-11")it.push({k:"new",p,title:p.what,where:cats[p.cat].name,date:p.created,sort:p.created})}
   for(const c of changelog)if(!/ released /.test(c.text))it.push({k:"change",title:c.text,where:"",date:c.date,sort:c.date});
-  for(const[slug,list]of Object.entries(exp)){const p=bySlug[slug];if(!p)continue;for(const e of list){const d=String(e.at||"").slice(0,10);it.push({k:"community",p,title:e.t||(RATE[e.r]?RATE[e.r][0]:"Note"),where:(RATE[e.r]?RATE[e.r][0]:"Note")+(CMP[e.cmp]?" · "+CMP[e.cmp]:""),note:"Not verified",url:okLink(e.link)?e.link:"",date:d,sort:d})}}
+  for(const slug of new Set([...Object.keys(exp),...Object.keys(pubExp)])){const p=bySlug[slug],list=allExp(slug);if(!p)continue;for(const e of list){const d=String(e.at||"").slice(0,10);it.push({k:"community",p,title:e.t||(RATE[e.r]?RATE[e.r][0]:"Note"),where:(RATE[e.r]?RATE[e.r][0]:"Note")+(CMP[e.cmp]?" · "+CMP[e.cmp]:""),note:"Not verified",url:okLink(e.link)?e.link:"",date:d,sort:d})}}
   return it.sort((a,b)=>b.sort.localeCompare(a.sort)||(a.p&&b.p?b.p.stars-a.p.stars:0))}
-function post(x){const p=x.p,meta=[FLABEL[x.k],x.where,x.date?ago(x.date):""].filter(Boolean).join(" · "),id=PUBLIC&&x.k=="video"?ytId(x.url):"";
+function group(items){const seen=new Map(),out=[];for(const x of items){const key=x.p&&["video","article","discussion","post"].includes(x.k)?x.p.repo+"|"+x.k:null;if(key&&seen.has(key)){const g=seen.get(key);g.more=(g.more||0)+1;if(!g.thumb&&x.k=="video"&&ytId(x.url))g.thumb=x.url;continue}if(key)seen.set(key,x);out.push(x)}return out}
+function mix(items){const q={},order=["video","release","discussion","community","article","new","video","release","post","change"],out=[];for(const x of items)(q[x.k]??=[]).push(x);for(let i=0,idle=0;out.length<items.length&&idle<order.length;i++){const k=order[i%order.length];if(q[k]&&q[k].length){out.push(q[k].shift());idle=0}else idle++}return out}
+function post(x){const p=x.p,meta=[FLABEL[x.k],x.where,x.date?ago(x.date):""].filter(Boolean).join(" · "),id=PUBLIC&&x.k=="video"?(ytId(x.url)||ytId(x.thumb||"")):"";
   const title=x.url?`<a class="ptitle" href="${esc(x.url)}" target="_blank" rel="noopener nofollow">${esc(x.title)}</a>`:p&&x.k=="new"?`<a class="ptitle" href="#p-${p.slug}">${esc(x.title)}</a>`:`<div class="ptitle">${esc(x.title)}</div>`;
-  return `<article class="post k-${x.k}">${p?`<a href="#p-${p.slug}" tabindex="-1">${av(p)}</a>`:`<span class="av sys" aria-hidden="true">A</span>`}<div><div class="phead">${p?`<a class="pname" href="#p-${p.slug}">${esc(p.name)}</a>`:`<span class="pname">GitHub Atlas</span>`}<span class="small">${esc(meta)}</span>${p?`<button class="fbtn" data-f="${p.slug}" aria-pressed="${follow.has(p.slug)}">${follow.has(p.slug)?"Following":"Follow"}</button>`:""}</div>${title}${id?`<a class="thumb" href="${esc(x.url)}" target="_blank" rel="noopener nofollow"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}${x.note?`<div class="small">${esc(x.note)}</div>`:""}</div></article>`}
-function drawRail(){const rel=projects.map(p=>[p,liveOf(p).release]).filter(x=>x[1]&&x[1].tag&&x[1].date).sort((a,b)=>b[1].date.localeCompare(a[1].date)).slice(0,6),top=[...projects].sort((a,b)=>starsOf(b)-starsOf(a)).slice(0,6),fol=projects.filter(p=>follow.has(p.slug)).slice(0,8);
+  return `<article class="post k-${x.k}">${p?`<a href="#p-${p.slug}" tabindex="-1">${av(p)}</a>`:`<span class="av sys" aria-hidden="true">A</span>`}<div><div class="phead">${p?`<a class="pname" href="#p-${p.slug}">${esc(p.name)}</a>`:`<span class="pname">GitHub Atlas</span>`}<span class="small">${esc(meta)}</span>${p?`<button class="fbtn" data-f="${p.slug}" aria-pressed="${follow.has(p.slug)}">${follow.has(p.slug)?"Following":"Follow"}</button>`:""}</div>${title}${id?`<a class="thumb" href="${esc(x.url)}" target="_blank" rel="noopener nofollow"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" width="320" height="180" alt="" loading="lazy" onerror="this.parentNode.remove()"></a>`:""}${x.note?`<div class="small">${esc(x.note)}</div>`:""}${x.more&&p?`<a class="small" href="#p-${p.slug}">and ${x.more} more on ${esc(p.name)}'s page</a>`:""}</div></article>`}
+function drawRail(){const rel=projects.map(p=>[p,liveOf(p).release]).filter(x=>x[1]&&x[1].tag&&x[1].date).sort((a,b)=>b[1].date.localeCompare(a[1].date)).slice(0,6),top=[...projects].sort((a,b)=>starsOf(b)-starsOf(a)).slice(0,6),fol=projects.filter(p=>follow.has(p.slug)).slice(0,8),rise=projects.map(p=>{const n=liveOf(p).stars;return Number.isFinite(n)&&p.stars>=1000&&n>p.stars?[p,(n-p.stars)/p.stars,n]:null}).filter(Boolean).sort((a,b)=>b[1]-a[1]).slice(0,6);
   const row=(p,sub)=>`<a class="rrow" href="#p-${p.slug}">${av(p,"sm")}<span><b>${esc(p.name)}</b><span class="small">${esc(sub)}</span></span></a>`;
-  $("rail2").innerHTML=(rel.length?`<h3>Just released</h3>${rel.map(([p,r])=>row(p,r.tag+" · "+ago(r.date))).join("")}`:"")+`<h3>Most starred</h3>${top.map(p=>row(p,"★ "+fmt(starsOf(p))+" · "+cats[p.cat].name)).join("")}<h3>You follow</h3>${fol.length?fol.map(p=>row(p,cats[p.cat].name)).join(""):`<p class="small">Nothing yet. Press Follow on any post to build your own feed</p>`}`}
-function drawFeed(){const all=feedItems(),l=all.filter(x=>(state.feedKind=="all"||x.k==state.feedKind)&&(!state.feedFollow||(x.p&&follow.has(x.p.slug))));
+  $("rail2").innerHTML=(rel.length?`<h3>Just released</h3>${rel.map(([p,r])=>row(p,r.tag+" · "+ago(r.date))).join("")}`:"")+(rise.length?`<h3>Growing fastest since listed</h3>${rise.map(([p,g,n])=>row(p,"+"+(g*100).toFixed(1)+"% · ★ "+fmt(n))).join("")}`:"")+`<h3>Most starred</h3>${top.map(p=>row(p,"★ "+fmt(starsOf(p))+" · "+cats[p.cat].name)).join("")}<h3>You follow</h3>${fol.length?fol.map(p=>row(p,cats[p.cat].name)).join(""):`<p class="small">Nothing yet. Press Follow on any post to build your own feed</p>`}`}
+function drawFeed(){const all=group(feedItems()),f=all.filter(x=>(state.feedKind=="all"||x.k==state.feedKind)&&(!state.feedFollow||(x.p&&follow.has(x.p.slug)))),l=state.feedKind=="all"?mix(f):f;
   $("feedkinds").innerHTML=FEEDK.map(([k,t])=>{const n=k=="all"?all.length:all.filter(x=>x.k==k).length;return n||k=="community"?`<button class="chip" data-k="${k}" aria-pressed="${state.feedKind==k}">${t} <span class="mono">${n}</span></button>`:""}).join("")+`<button class="chip" data-k="follow" aria-pressed="${state.feedFollow}">Only projects I follow</button>`;
   $("feednote").textContent="Releases come straight from GitHub. Videos, articles and discussions cover "+Object.keys(content).length+" projects so far. We link to them and do not copy them";
   $("feed").innerHTML=l.length?l.slice(0,state.feedLimit).map(post).join(""):`<p style="padding:16px;margin:0">${state.feedFollow?"Nothing yet for the projects you follow. Press Follow on any post":"Nothing of this kind yet"}</p>`;
   $("feedmore").hidden=l.length<=state.feedLimit;$("feedmore").textContent="Show more ("+(l.length-state.feedLimit)+" left)";drawRail()}
+function drawBuilt(){const B=DATA.studied||[],Q=DATA.quality||{},cls={"Used":"v1","Idea used":"v2","Not yet":"v3","Not used":"v0"},n=k=>B.filter(r=>r.status==k).length;
+  const mark=(inner)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${inner}</svg>`;
+  $("built").innerHTML=`<h2>Built with ${n("Used")+n("Idea used")} open projects from this catalogue</h2><p class="small">Used means its rules or code were applied here and you can see the result. Idea used means we rebuilt the idea in our own code. No program from an unchecked project was run.</p>`+
+  (PUBLIC&&SITE.shots?`<h2>How the site changed</h2><ul class="shots">${SITE.shots.map(x=>`<li><img src="${esc(x.file)}" alt="" loading="lazy"><div class="small"><b>${esc(x.label)}</b><br>${esc(x.by)}</div></li>`).join("")}</ul>`:"")+
+  `<h2>Three logo ideas</h2><p class="small">Made with logo-design-skill's process: avoid pins, globes and cats; build from plain shapes; test at 16 pixels. The first is in use.</p><div class="logos"><figure>${mark('<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="18.4" cy="5.6" r="2.4" fill="var(--accent)"/>')}Centre of gravity</figure><figure>${mark('<rect x="3" y="5" width="13" height="3.5" rx="1.75" fill="currentColor"/><rect x="5.5" y="10.25" width="13" height="3.5" rx="1.75" fill="var(--accent)"/><rect x="8" y="15.5" width="13" height="3.5" rx="1.75" fill="currentColor"/>')}Index cards</figure><figure>${mark('<path d="M12 12 5 6M12 12l8-3M12 12l-2 8" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="3.2" fill="var(--accent)"/><circle cx="5" cy="6" r="2" fill="currentColor"/><circle cx="20" cy="9" r="2" fill="currentColor"/><circle cx="10" cy="20" r="2" fill="currentColor"/>')}Hub</figure></div>`+
+  (Q.contrast?`<h2>Can everyone read it</h2><p class="small">Contrast of the new colours, measured. 4.5 or more passes the usual standard for text.</p><table class="qa"><tr><th>Pair</th><th>Light</th><th>Dark</th></tr>${Q.contrast.map(r=>`<tr><td>${esc(r.pair)}</td><td class="mono">${r.light}</td><td class="mono">${r.dark}</td></tr>`).join("")}</table>`:"")+
+  `<h2>Every project we studied</h2><div class="grid">${B.map(r=>`<div class="card" style="--c:var(--accent)"><div class="top"><span class="pill ${cls[r.status]||"v0"}">${esc(r.status)}</span><span>${esc(r.licence)}</span></div><div class="name"><a href="https://github.com/${esc(r.repo)}" target="_blank" rel="noopener">${esc(r.repo)}</a></div><div class="what">${esc(r.took)}</div><div class="small">On this site: ${esc(r.where)}</div></div>`).join("")}</div>`}
 function clearFilters(){Object.assign(state,{q:"",job:"",cats:[],verdict:"",sec:"",era:"",maker:"",group:"",groupName:"",limit:60});$("q").value="";$("f-verdict").value="";$("f-sec").value="";$("f-era").value=""}
 function go(tab){if(location.hash=="#"+tab)route();else location.hash="#"+tab}
 function route(){const h=location.hash.slice(1);
