@@ -1,5 +1,5 @@
 {
- "passed": 25,
+ "passed": 26,
  "failed": [],
  "checks": {
   "home: 11 jobs and 33 category dots in the sky": {
@@ -67,6 +67,10 @@
    "detail": ""
   },
   "a visitor whose system asks for light gets the light page": {
+   "pass": true,
+   "detail": ""
+  },
+  "a visitor whose system asks for dark gets the dark page": {
    "pass": true,
    "detail": ""
   },

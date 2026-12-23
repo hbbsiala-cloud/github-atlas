@@ -16,7 +16,7 @@ def check(name, ok, detail=""):
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path="/usr/bin/google-chrome", args=["--no-sandbox", "--disable-background-networking", "--disable-component-update", "--no-first-run", "--disable-sync"])
     def page(w=1280, h=720, **kw):
-        ctx = b.new_context(viewport={"width": w, "height": h}, **kw); pg = ctx.new_page(); pg.errs = []
+        kw.setdefault("color_scheme", "dark"); ctx = b.new_context(viewport={"width": w, "height": h}, **kw); pg = ctx.new_page(); pg.errs = []
         pg.on("pageerror", lambda e: pg.errs.append(str(e)[:200]))
         pg.route("**/*", lambda r: r.continue_() if r.request.url.startswith("http://127.0.0.1:") else r.abort())
         return pg
@@ -51,6 +51,9 @@ with sync_playwright() as pw:
     check("no script error on any view", not pg.errs, "; ".join(pg.errs))
     pg = page(color_scheme="light"); pg.goto(BASE); pg.wait_for_timeout(300)
     check("a visitor whose system asks for light gets the light page", pg.get_attribute("html", "data-theme") == "light"); snap(pg, "home-light-1280")
+    pg.goto(BASE + "#j-developer"); pg.wait_for_timeout(300); snap(pg, "job-light-1280")
+    pg = page(); pg.goto(BASE); pg.wait_for_timeout(300)
+    check("a visitor whose system asks for dark gets the dark page", pg.get_attribute("html", "data-theme") == "dark")
     pg = page(reduced_motion="reduce"); pg.goto(BASE); pg.wait_for_timeout(300)
     check("reduced motion: the sky does not turn and the stop button is not needed", pg.evaluate("getComputedStyle(document.getElementById('dust')).animationName") == "none" and not pg.is_visible("#pausebtn"))
     pg = page(); pg.goto(BASE); pg.wait_for_timeout(300); pg.click("#pausebtn")

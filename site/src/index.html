@@ -8,6 +8,7 @@
 <meta name="color-scheme" content="dark light">
 <script>try{var t=localStorage.getItem("atlas-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>/*CSS*/</style>
+<noscript><style>.skywrap{display:none}.space{grid-template-columns:minmax(0,1fr)}</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Center of Gravity","description":"AI repositories from GitHub sorted by job and by category, with what people say and light security-check results.","keywords":["GitHub","open source","AI tools","security check"]}</script>
 </head>
 <body>
@@ -145,7 +146,7 @@
 <h2 id="keys-title">Keyboard shortcuts</h2>
 <dl><dt><kbd>/</kbd></dt><dd>Search all repositories</dd><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Move down and up the list</dd><dt><kbd>Enter</kbd></dt><dd>Open the highlighted repository</dd><dt><kbd>t</kbd></dt><dd>Switch light and dark</dd><dt><kbd>?</kbd></dt><dd>Show this list</dd><dt><kbd>Esc</kbd></dt><dd>On the map: go back one step</dd></dl>
 <p><button class="btn" id="keys-x">Close</button></p></div></dialog>
-<noscript><div class="crash">This page needs JavaScript to show the catalogue. The same data is in plain files: <a href="llms.txt">llms.txt</a> and <a href="api/projects.json">api/projects.json</a>.</div></noscript>
+<noscript><div class="crash">The map needs JavaScript. The jobs and categories are listed on this page as text, and every repository is in <a href="llms-full.txt">llms-full.txt</a> and <a href="api/projects.json">api/projects.json</a>.</div></noscript>
 <script type="application/json" id="data">/*DATA*/</script>
 <script>
 /*JS*/

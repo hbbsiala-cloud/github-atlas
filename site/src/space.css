@@ -83,9 +83,14 @@
   .b .l{max-width:24cqw}
   .core{width:28cqw;height:28cqw}
 }
+@container (max-width:359px){
+  .b .l,.core span{display:none}
+}
 @media (max-width:899px){
   .space{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:8px}
   .skywrap{position:static}
+  .skywrap{padding-bottom:44px}
+  #pausebtn{top:100%;bottom:auto}
   .sky{width:min(100%,440px)}
   .guide h2{font-size:22px}
 }

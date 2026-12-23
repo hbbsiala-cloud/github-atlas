@@ -11,3 +11,5 @@ Working methods were borrowed from other open projects; `docs/REPO-USAGE.md` lis
 This project has no licence of its own yet. That is the owner's decision (see docs/OPEN-QUESTIONS.md).
 
 Independent project. Not affiliated with, sponsored by or endorsed by GitHub.
+- **Format of docs/DESIGN.md.** The section order follows `design-md/github/DESIGN.md` in VoltAgent/awesome-design-md (MIT). Only the order of sections was copied; the content is ours.
+- **Lucide icons, second batch** (site/src/icons.svg, 12 icons). Copied from lucide-icons/lucide at commit 92e9f31. ISC licence. Fingerprints: docs/evidence/lucide-fingerprints-2026-12-23.txt.
