@@ -3,10 +3,10 @@
 ## Current verified state
 - Repository root: this folder (`hbbsiala-cloud/github-atlas`, branch `main`).
 - Standard startup path: read `AGENTS.md`, then `sh init.sh`.
-- Standard verification path: `sh init.sh` (contrast, 20 updater tests, build, 27 checks), then look at `site/dist/index.html` in dark, light and a narrow window.
-- Current highest-priority unfinished feature: `note-001` in `feature_list.json` (a real visitor note through the approval path), then `vid-001` (first YouTube run).
-- Current blocker: none for building. `sec-001` waits on the owner.
-
+- Standard verification path: `sh init.sh`, then look at `site/dist/index.html` in dark, light and a narrow window.
+- Current highest-priority work: the centre-of-gravity redesign. Read the refocus at the end of `docs/BRIEF.md`, then `docs/USE-PLAN.md`. Next step is number 1 of that plan (ECC), which waits for the owner's go.
+- Set aside by the owner: social features (`note-001`, feed work). Do not extend them.
+- Current blocker: steps of the use plan marked 'Run' wait for the owner's yes.
 
 ## 2026-12-23, session 6: colour back, repos used with visible effect
 - Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
@@ -61,3 +61,12 @@
 - Confirmed after the push: the first automatic run at 18:08 UTC used the new GitHub query (`mode: api`; 546 with forks, 510 with a language; 546 ids stored). The live site was looked at in a wide and a 500-pixel window.
 - Known risk or unresolved issue: the query for approved notes ran without error but there is no approved note yet, so its event-time rule is tested only with made-up issues. No YouTube run seen yet. Not looked at on a real phone or with a screen reader.
 - Next best step: after 03:17 UTC, check `data/content.json` for entries with `auto: true` and that they are absent from `api/p/*.md`.
+
+## Session 8 (23 December 2026, late evening)
+- Goal: the owner refocused on the first goal (one clear place, centre of gravity, a window with everything related) and asked which repos will really be used, in which order, and how.
+- Completed: read the documentation of 251 more repositories (324 of 575 now read); found 27 well-known repositories missing from the catalogue through three current best-of lists and added them (impeccable, claude-mem, planning-with-files and others); studied ECC's agents, skills and commands; wrote the use plan with 29 ordered steps.
+- Verification run: `sh init.sh` passes with 575 repositories.
+- Evidence captured: `docs/USE-PLAN.md`, `data/use_plan.json`, `docs/research/digests-2026-12-23.json`.
+- Known risk or unresolved issue: the 27 added repositories have no creation date yet and their stars come from the lists until the updater refreshes them. `calesthio/OpenMontage` was not added: the catalogue already lists `OpenMontageInc/OpenMontage`, possibly the same project.
+- Not done: no step of the use plan has been executed. 251 repositories are still unread; they are content for the site, not building tools.
+- Next best step: step 1 of `docs/USE-PLAN.md` once the owner agrees to the order.

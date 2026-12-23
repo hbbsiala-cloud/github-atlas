@@ -9,3 +9,5 @@
 - Which licence should this project's own code and data carry? Until one is chosen, others may read it but not reuse it.
 - The name holds "GitHub". GitHub asks projects not to use its name in a way that suggests it is theirs. The footer now says the site is independent. Keep the name, or change it?
 - The chrome is now quiet graphite for the GitHub visitor. You like colour. Should colour be raised (map, category dots, feed), or is this right?
+
+- May programs from catalogued repositories be run in the assistant's own cloud workspace (never on the owner's computer), one at a time, after a light check of that version? Needed for: ECC's installer and scorecard, last30days-skill, geo-optimizer-skill.
