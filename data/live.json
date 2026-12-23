@@ -1,0 +1,1650 @@
+{
+ "checked": "2026-12-23T12:21:57Z",
+ "mode": "git",
+ "repos": {
+  "anthropics/rattle": {
+   "head": "3237c1496b"
+  },
+  "Niko1221/Strata": {
+   "head": "715c2c3b1d"
+  },
+  "NandhaKishorM/laya": {
+   "head": "94d7f2cbff"
+  },
+  "deepseek-ai/DeepInfer": {
+   "head": "cdd32f0ce5"
+  },
+  "Edge0-AI/Edge0": {
+   "head": "4d83fa7af3"
+  },
+  "jaredpalmer/kev": {
+   "head": "c81e69a959"
+  },
+  "alesha-pro/llm.asm": {
+   "head": "bef7bf02b4"
+  },
+  "jesdga95/basalt": {
+   "head": "9fdf5aa9d8"
+  },
+  "huggingface/pybot": {
+   "head": "7d63c7fbeb"
+  },
+  "ccch1mneyyy/dsh-Go": {
+   "gone": true
+  },
+  "yetone/magpie": {
+   "head": "ce91a29fda"
+  },
+  "walidboulanouar/freefall": {
+   "head": "9c4912dd4a"
+  },
+  "deepseek-ai/dsh-superagent-prototype": {
+   "head": "8c32a9dc5d"
+  },
+  "browser-use/jev-ultrafast": {
+   "head": "86e0096bf0"
+  },
+  "microsoft/FreeHand": {
+   "head": "1c8c647b2e"
+  },
+  "wangzan101/Mika": {
+   "head": "cf4a1eecc6"
+  },
+  "Fei-Craft/DS-Bot": {
+   "head": "e818174f1d"
+  },
+  "mdiri-ai/SoduWork": {
+   "head": "88d14fb713"
+  },
+  "microsoft/TokenEconomizer": {
+   "head": "7cdeb26438"
+  },
+  "heydamir/unslop": {
+   "head": "7b01aa91a3"
+  },
+  "janestreet/agent_skills": {
+   "head": "45a7e47ad1"
+  },
+  "kajisho5/ffmpeg-skill": {
+   "head": "6e452fe4f3"
+  },
+  "Jakeschincariol/instagram-agent-skill": {
+   "head": "d03c56bb59"
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+   "head": "a2feb21049"
+  },
+  "kaankiziltug/logo-design-skill": {
+   "head": "9e92d677c1"
+  },
+  "github/lever": {
+   "head": "cdee04ac3d"
+  },
+  "NVlabs/Skill2Env": {
+   "head": "8cef4aeeb1"
+  },
+  "storytold/craft-anything": {
+   "head": "1b08a293b8"
+  },
+  "google/elephant-goldfish-model": {
+   "head": "b60338cdfb"
+  },
+  "libracoder/kiri": {
+   "head": "f9c62f2755"
+  },
+  "erkamyaman/rust-anything": {
+   "head": "4794121998"
+  },
+  "l0ng-ai/openidea": {
+   "head": "bbdde22335"
+  },
+  "rokartur/rscode": {
+   "head": "336994f327"
+  },
+  "anomalyco/rune": {
+   "head": "6e57ad774e"
+  },
+  "aws/aws-emulator": {
+   "head": "dc9cc800f0"
+  },
+  "zai-org/ZCode": {
+   "head": "82a618d439"
+  },
+  "indexable-inc/blaze": {
+   "head": "25dc7f0a1c"
+  },
+  "Gathin23/cleanyourtv": {
+   "head": "2e51b2920d"
+  },
+  "KnifeLemon/Filee": {
+   "head": "4d070840fc"
+  },
+  "Ray-lea/Argus": {
+   "head": "6fb011937c"
+  },
+  "anefzaoui/misterdownloadmanager": {
+   "head": "c5dd9cf947"
+  },
+  "storytold/pdfcraft": {
+   "head": "edc23bddb6"
+  },
+  "Koimsurai/Arke": {
+   "head": "a272bf9bec"
+  },
+  "storytold/wordcraft": {
+   "head": "971dbbeb8b"
+  },
+  "ersinkoc/phonebox": {
+   "head": "47f4a5093c"
+  },
+  "gelenmedya/rustyfiles": {
+   "head": "df196c8f97"
+  },
+  "pengchujin/aerial-tv": {
+   "head": "311b19bfc0"
+  },
+  "storytold/photocraft": {
+   "head": "2c3091609b"
+  },
+  "lemomo-ai/lemo-opuscar": {
+   "head": "439b98af08"
+  },
+  "JuneYaooo/rea-video": {
+   "head": "80deb2b46c"
+  },
+  "storytold/filmcraft": {
+   "head": "323d3456cd"
+  },
+  "robbietilton/Compositor": {
+   "head": "56447ac7a2"
+  },
+  "storytold/lightcraft": {
+   "head": "08e5ca39d0"
+  },
+  "storytold/vectorcraft": {
+   "head": "a655aa73fd"
+  },
+  "lnkiai/m3e-canvas": {
+   "head": "05619efc47"
+  },
+  "openfilm/openfilm": {
+   "head": "36d086b18d"
+  },
+  "Leonxlnx/cinetic": {
+   "head": "3f7836b6b7"
+  },
+  "wrong-nebula/sculta": {
+   "head": "3fbe916523"
+  },
+  "Droid-Deck/DroidDeck": {
+   "head": "9c8dfc0dc4"
+  },
+  "tangency-labs/solidcraft": {
+   "head": "eac23bc95d"
+  },
+  "patch-gg/pixelfx": {
+   "head": "5294518ce7"
+  },
+  "rehan-remade/universal-modder": {
+   "head": "a34eae7573"
+  },
+  "storytold/cadcraft": {
+   "head": "5e9f0a0fea"
+  },
+  "nexu-io/opengame": {
+   "head": "5040131040"
+  },
+  "EL4CTEO/blender-skills": {
+   "head": "04fbfe6f4e"
+  },
+  "azakhary/humanoit": {
+   "head": "ab8ca9cfab"
+  },
+  "shinyobjectz/raea": {
+   "head": "731edb8a0b"
+  },
+  "openai/math": {
+   "head": "25d68c071b"
+  },
+  "xiaoyang111222/cn-math-taxonomy": {
+   "head": "a95ffbaf2f"
+  },
+  "elvarofficial/teardown": {
+   "head": "a91262ac11"
+  },
+  "google/anneal": {
+   "head": "67c96c46aa"
+  },
+  "ashemag/human-atlas": {
+   "head": "1c38bf35c2"
+  },
+  "academa-labs/manimgx": {
+   "head": "1fb4dd7327"
+  },
+  "openai/NavierStokesAndEuler": {
+   "head": "f9e8bc5b38"
+  },
+  "anthropics/fermats-last-theorem": {
+   "head": "6e837e7535"
+  },
+  "RosettaCommons/RFD4-Proteina": {
+   "head": "f9c7483ecd"
+  },
+  "PacesaLab/BindCraft2": {
+   "head": "6725b08be7"
+  },
+  "Lee-xeo/Claude-Cage": {
+   "head": "49c675c8a0"
+  },
+  "gary23w/f-ck_data_brokers": {
+   "head": "0a14e8a792"
+  },
+  "Eynnzerr/TelemetryCleaner": {
+   "head": "c057ec15de"
+  },
+  "anthropics/oss-scanner": {
+   "head": "2a4d38ff36"
+  },
+  "huggingface/safeagents": {
+   "head": "56950508b6"
+  },
+  "aws/credential-daemon": {
+   "head": "f499ab1408"
+  },
+  "aws/policy-visualizer": {
+   "head": "be4efdd42d"
+  },
+  "eternity4719/HowToLiveBetter": {
+   "head": "c19aac97cb"
+  },
+  "amosblomqvist/learnharness": {
+   "head": "0f4252e283"
+  },
+  "cdyforever/how-to-live-better": {
+   "head": "243d6dcc9c"
+  },
+  "github/copilot-app-for-beginners": {
+   "head": "933a5cd4be"
+  },
+  "KKKKhazix/AIHOT": {
+   "head": "3a1e048e88"
+  },
+  "ScrapeCreators/social-media-research-skills": {
+   "head": "20905eda7c"
+  },
+  "ZJU-REAL/Easel": {
+   "head": "93bf975c46"
+  },
+  "cporter202/social-media-scraping-apis": {
+   "head": "210352cfef"
+  },
+  "brightbeanxyz/brightbean-studio": {
+   "head": "24eebade40"
+  },
+  "trypostit/trypost": {
+   "head": "c28b7e1791"
+  },
+  "blacktwist/social-media-skills": {
+   "head": "4f85b07069"
+  },
+  "social-media-skills/skills": {
+   "head": "f28cef2b70"
+  },
+  "gitroomhq/postiz-agent": {
+   "head": "b6e9573bae"
+  },
+  "Anakin-Inc/anakin": {
+   "head": "a842fc2f1f"
+  },
+  "Mahanaicoach/google-maps-scraper-kit": {
+   "head": "afd698eb24"
+  },
+  "fastcrw/crw": {
+   "head": "005f621359"
+  },
+  "ScrapingBee/ai-web-scraper": {
+   "head": "4003126495"
+  },
+  "ythx-101/x-tweet-fetcher": {
+   "head": "e1a668d2ae"
+  },
+  "gee-fox/geefox": {
+   "head": "39d63527d9"
+  },
+  "ScrapingBee/google-reviews-scraper": {
+   "head": "4dfb870e40"
+  },
+  "coreyhaines31/marketingskills": {
+   "head": "52e78c716a"
+  },
+  "Ryze-AI-Adgent/marketing-engineering-skills": {
+   "head": "07b47516f7"
+  },
+  "ParthJadhav/app-store-screenshots": {
+   "head": "6c45ef6368"
+  },
+  "Jakeschincariol/founder-skill": {
+   "head": "fd9385b0cf"
+  },
+  "nowork-studio/notfair-plugin": {
+   "head": "9a489f5120"
+  },
+  "ericosiu/ai-marketing-skills": {
+   "head": "def96745ae"
+  },
+  "AgriciDaniel/claude-blog": {
+   "head": "c513e548d0"
+  },
+  "zubair-trabzada/ai-marketing-claude": {
+   "head": "e5aa0ea4c5"
+  },
+  "appeeky/aso-skills": {
+   "head": "ed3ede48e2"
+  },
+  "elvisun/newsjack": {
+   "head": "48e6e82083"
+  },
+  "dansugc/reverse-engineer-marketing": {
+   "head": "d7b2d97f6d"
+  },
+  "warmbly/warmbly": {
+   "head": "348c0aef50"
+  },
+  "boringmarketer/boring-marketing-skills": {
+   "head": "bd5aaedab4"
+  },
+  "liyupi/ai-promo-video-maker": {
+   "head": "279ba5178c"
+  },
+  "feichanggege/ecommerce-visual-copywriting-skill": {
+   "head": "002b9f0f8e"
+  },
+  "nexscope-ai/eCommerce-Skills": {
+   "head": "55c38c0fcc"
+  },
+  "xixihhhh/clipforge": {
+   "head": "5f4634c25b"
+  },
+  "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit": {
+   "head": "cec98a9cab"
+  },
+  "filtalgo/Filtmall-Shopping-Skill": {
+   "head": "387fe83112"
+  },
+  "nexscope-ai/Amazon-Skills": {
+   "head": "2bcb8cb019"
+  },
+  "Shopify/Shopify-AI-Toolkit": {
+   "head": "edc77e4378"
+  },
+  "wzj177/ecommerce-image-suite": {
+   "head": "2d508bd990"
+  },
+  "xjli360/sealeap-amazon-skills": {
+   "head": "9b84c9dbcb"
+  },
+  "bighadj22/Wocart": {
+   "head": "93a3ee017e"
+  },
+  "Ryze-AI-Adgent/shopify-mcp": {
+   "head": "3262e634f5"
+  },
+  "xianyu110/ecommerce-image-skills": {
+   "head": "f4566fdc81"
+  },
+  "mvanhorn/last30days-skill": {
+   "head": "d95277f2d6"
+  },
+  "everyinfra/everyinfra-agent-plugins": {
+   "head": "09eb64365a"
+  },
+  "zarazhangrui/youtube-digest": {
+   "head": "bb2f7b1aed"
+  },
+  "ZeroPointRepo/youtube-skills": {
+   "head": "4f7994b94e"
+  },
+  "clipy-recorder/video-to-markdown": {
+   "head": "a775820042"
+  },
+  "JimmySadek/video-fetcher-to-markdown": {
+   "head": "b21f70557c"
+  },
+  "ScrapingBee/youtube-scraper-api": {
+   "head": "cbe76b610c"
+  },
+  "guimatheus92/mcp-video-analyzer": {
+   "head": "f753ec511e"
+  },
+  "cv-cat/catbus": {
+   "head": "bb994501c4"
+  },
+  "pbeenigg/LittleCrawler": {
+   "head": "7e27bb6f8c"
+  },
+  "vakra-dev/reader": {
+   "head": "2e535374cf"
+  },
+  "irinabuht12-oss/google-ads-meta-ads-mcp": {
+   "head": "a4911a848c"
+  },
+  "mathiaschu/meta-ads-analyzer": {
+   "head": "9088472dda"
+  },
+  "TheMattBerman/meta-ads-kit": {
+   "head": "c2349395fb"
+  },
+  "Ryze-AI-Adgent/meta-ads-skills": {
+   "head": "d0584d5f42"
+  },
+  "dgtldept/claude-marketing": {
+   "head": "eda04b5b19"
+  },
+  "langchain-ai/paid-media-agent": {
+   "head": "7cc391c452"
+  },
+  "promisingcoder/MetaAdsCollector": {
+   "head": "4af8c8c17e"
+  },
+  "Ryze-AI-Adgent/meta-ad-library-mcp": {
+   "head": "8d2b2ebe9e"
+  },
+  "ScrapeAtlas/social-media-agent-skills": {
+   "head": "025861c135"
+  },
+  "athm793/meta-ads-scraper": {
+   "head": "737feeed5e"
+  },
+  "mrpaidsocial/Meta-Ads-Spy-Claude-Code-Airtable": {
+   "head": "3b63997e8a"
+  },
+  "AgriciDaniel/claude-seo": {
+   "head": "f599db7b1f"
+  },
+  "every-app/open-seo": {
+   "head": "0c8af8d291"
+  },
+  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
+   "head": "8a417253da"
+  },
+  "zubair-trabzada/geo-seo-claude": {
+   "head": "989cae01e8"
+  },
+  "yaojingang/GEOFlow": {
+   "head": "0742bbfca6"
+  },
+  "Illyism/seo-skills": {
+   "head": "2a9cbc690e"
+  },
+  "everyinfra/seo-skills": {
+   "head": "8002f7e238"
+  },
+  "tsingyuai/growth-lab": {
+   "head": "dea8b1121b"
+  },
+  "Auriti-Labs/geo-optimizer-skill": {
+   "head": "a7db2bc7d1"
+  },
+  "tigerless-labs/seo-ops": {
+   "head": "e3b898d301"
+  },
+  "crawlseo/crawlseo": {
+   "head": "7f06948973"
+  },
+  "Affitor/affiliate-skills": {
+   "head": "f4cb063a0e"
+  },
+  "superjack2050/1688-cli": {
+   "head": "5585466a2e"
+  },
+  "bhottu/cultiv-tiktok-ai-affiliate-platform": {
+   "head": "967efab9b0"
+  },
+  "southernspark-nfxh/aliexpress-auto-listing-skill": {
+   "head": "76dc734472"
+  },
+  "Jakeschincariol/ecom-skill": {
+   "head": "464775ec58"
+  },
+  "malikad778/nexus-inventory": {
+   "head": "60f44c1e69"
+  },
+  "TommySun630/awesome-tiktok-shop": {
+   "head": "1e2b12f4b6"
+  },
+  "dsers/dsers-mcp-server": {
+   "head": "b570e9f882"
+  },
+  "crevideo/crevideo-reach": {
+   "head": "399a7323b3"
+  },
+  "zach22-1999/amazon-skills": {
+   "head": "db1f7d108e"
+  },
+  "Umair706/amazon-omniscient": {
+   "head": "6154250f85"
+  },
+  "mattpocock/skills": {
+   "head": "9ea1c1c10c"
+  },
+  "Leonxlnx/taste-skill": {
+   "head": "bada7b70eb"
+  },
+  "JuliusBrussee/caveman": {
+   "head": "95227c7c98"
+  },
+  "addyosmani/agent-skills": {
+   "head": "702dac3bb2"
+  },
+  "tt-a1i/archify": {
+   "head": "bca5338f3e"
+  },
+  "blader/humanizer": {
+   "head": "772ddef05e"
+  },
+  "obsidianmd/obsidian-skills": {
+   "head": "43d0e1faa2"
+  },
+  "affaan-m/ECC": {
+   "head": "c2b761e6b5"
+  },
+  "tinyhumansai/openhuman": {
+   "head": "737e798ed9"
+  },
+  "nanocoai/nanoclaw": {
+   "head": "b0137b4633"
+  },
+  "xai-org/grok-build": {
+   "head": "2bdd1d6a63"
+  },
+  "walkinglabs/learn-harness-engineering": {
+   "head": "fe2c4ebd20"
+  },
+  "1jehuang/jcode": {
+   "head": "a3071040be"
+  },
+  "dataelement/dsh-desktop": {
+   "head": "8f5c53ca1c"
+  },
+  "multica-ai/multica": {
+   "head": "5c2e70b646"
+  },
+  "HKUDS/nanobot": {
+   "head": "c6bbf0cd56"
+  },
+  "DeusData/codebase-memory-mcp": {
+   "head": "48e8877b3a"
+  },
+  "rohitg00/agentmemory": {
+   "head": "dd6dcb96de"
+  },
+  "TencentCloud/TencentDB-Agent-Memory": {
+   "head": "8dd01fedd2"
+  },
+  "akitaonrails/ai-memory": {
+   "head": "0bf9525424"
+  },
+  "AgriciDaniel/claude-obsidian": {
+   "head": "fa71569952"
+  },
+  "volcengine/OpenViking": {
+   "head": "c27d74143b"
+  },
+  "t8y2/dbx": {
+   "head": "f72df0ab40"
+  },
+  "xerj-org/xerj": {
+   "head": "4206aa7764"
+  },
+  "hydra-db/hydradb": {
+   "head": "a3fe61a4bb"
+  },
+  "malisper/pgrust": {
+   "head": "df8a9bb44e"
+  },
+  "Graphify-Labs/graphify": {
+   "head": "2229fd5871"
+  },
+  "KnowifyLab/Understand-Anything": {
+   "head": "92b209661b"
+  },
+  "RyanCodrai/turbovec": {
+   "head": "c3b043b992"
+  },
+  "nashsu/llm_wiki": {
+   "head": "e08cfce65a"
+  },
+  "vercel-labs/agent-browser": {
+   "head": "4afc37cda8"
+  },
+  "jackwener/OpenCLI": {
+   "head": "58cef04302"
+  },
+  "Tencent/BrowserSkill": {
+   "head": "575f42cfee"
+  },
+  "KKKKhazix/agent-autoloop": {
+   "head": "33df7dc0c2"
+  },
+  "Forward-Future/loopy": {
+   "head": "75966cbd57"
+  },
+  "n8n-io/nod": {
+   "head": "e108577988"
+  },
+  "TencentCloud/CubeSandbox": {
+   "head": "2fc1ba0cd7"
+  },
+  "mattpocock/sandcastle": {
+   "head": "0ac728e799"
+  },
+  "nolabs-ai/nono": {
+   "head": "d51bd46bab"
+  },
+  "microsoft/agent-governance-toolkit": {
+   "head": "fff735d1c5"
+  },
+  "Dicklesworthstone/destructive_command_guard": {
+   "head": "657e9a8baf"
+  },
+  "cloudflare/security-audit-skill": {
+   "head": "ff8913ca90"
+  },
+  "QwenLM/Qwen3-TTS": {
+   "head": "022e286b98"
+  },
+  "OpenMOSS/MOSS-TTS": {
+   "head": "6d24d68d3c"
+  },
+  "matthartman/ghost-pepper": {
+   "head": "5a5b53aadb"
+  },
+  "wquguru/cicada": {
+   "head": "dbf1b4f474"
+  },
+  "wxyhgk/retain-pdf": {
+   "head": "f358e60618"
+  },
+  "nexu-io/open-design": {
+   "head": "7971011f71"
+  },
+  "CoreBunch/Instatic": {
+   "head": "337b8c59e6"
+  },
+  "nateherkai/scroll-craft": {
+   "head": "75d81f74e8"
+  },
+  "Manavarya09/design-extract": {
+   "head": "a6e4414607"
+  },
+  "mikehasa/golive-skill": {
+   "head": "8fd3d8e968"
+  },
+  "a7s-AI/a7s-builder": {
+   "head": "6c9b0008a5"
+  },
+  "xiaodou-official/xiaodou-open-platform": {
+   "head": "5da4fe214f"
+  },
+  "youpi-pg/YouPI-PG": {
+   "head": "405327c27d"
+  },
+  "EL4CTEO/fast-anything": {
+   "head": "c598c37406"
+  },
+  "pierridotite/mobile-agent-testers": {
+   "head": "77c3888ff1"
+  },
+  "alibaba/open-code-review": {
+   "head": "a5f10efa14"
+  },
+  "Tracer-Cloud/opensre": {
+   "head": "edca09fb8d"
+  },
+  "getagentseal/codeburn": {
+   "head": "d355902ac2"
+  },
+  "FailproofAI/failproofai": {
+   "head": "268f715aed"
+  },
+  "Pouzor/homelable": {
+   "head": "aa67ef0296"
+  },
+  "kingcharleslzy-ai/dsh-purge": {
+   "head": "1ef536a6df"
+  },
+  "ovexro/dockpanel": {
+   "head": "b01a9de056"
+  },
+  "Appllama/appllama-skills": {
+   "head": "7682d2c382"
+  },
+  "callstack/agent-device": {
+   "head": "64732244f8"
+  },
+  "obsidianmd/pele": {
+   "head": "3a2f075ee0"
+  },
+  "larashero3-dotcom/lieflat-charts": {
+   "head": "4b4e75bde1"
+  },
+  "microsoft/flint-chart": {
+   "head": "9d795c4aa9"
+  },
+  "tiann/iDroid": {
+   "head": "4ea48d7cc0"
+  },
+  "LewisOrton/tailremote": {
+   "head": "f35f2523b9"
+  },
+  "HKUDS/Game-Anything": {
+   "head": "e77034eb7a"
+  },
+  "ACE-Music/ACE-Music-V1-Flash": {
+   "head": "afebd8e1a4"
+  },
+  "saadkamal/opensky": {
+   "head": "74d5ffc89b"
+  },
+  "lymvista/DeskDive": {
+   "head": "b92c296f8a"
+  },
+  "doorlessai/explainer-video": {
+   "head": "54a75ec737"
+  },
+  "openai/mcpfs": {
+   "head": "48b359f59f"
+  },
+  "mrnote-ai/MRNote": {
+   "head": "1118114454"
+  },
+  "Misakago/langcore-live2d-studio": {
+   "head": "159cac39fd"
+  },
+  "anshpay/simbox": {
+   "head": "ea7872a39a"
+  },
+  "xikhar/pixelcore": {
+   "head": "8c77ab403d"
+  },
+  "RitOnchain/awesome-free-ai-apis": {
+   "head": "be44c5d654"
+  },
+  "Bndrwe/bob": {
+   "head": "fa751c5804"
+  },
+  "wheresryan22/anatomy": {
+   "head": "1482e8469b"
+  },
+  "tigerless-labs/agent-memory": {
+   "head": "fedeb53f95"
+  },
+  "kividbio/kividb": {
+   "head": "f4103719e8"
+  },
+  "relatedb/relate": {
+   "head": "c60e3faf55"
+  },
+  "perplexityai/SPACE": {
+   "head": "0a7e859626"
+  },
+  "davidondrej/cloudroom": {
+   "head": "21a2bdc5df"
+  },
+  "replit/datacat": {
+   "head": "3091882287"
+  },
+  "CopilotKit/openfuse": {
+   "head": "40b772eea1"
+  },
+  "goodnight000/api-anything": {
+   "head": "2915e11b9e"
+  },
+  "scrolltide/ai-studio-skill": {
+   "head": "c8c10b236c"
+  },
+  "tarpetos/mimvox": {
+   "head": "8d9246be5f"
+  },
+  "bilibili/Index-Translate": {
+   "head": "6fcf0b8ade"
+  },
+  "brianlee0113/hire-your-mck": {
+   "head": "a246c09152"
+  },
+  "abdiraimov-otabek/dashboard-design-skill": {
+   "head": "16253ae8fd"
+  },
+  "margelo/nitro-ui": {
+   "head": "0d38db59a5"
+  },
+  "zhuyansen/new-term-radar": {
+   "head": "370ef41d97"
+  },
+  "morluto/rea": {
+   "head": "e85fbfe854"
+  },
+  "deepseek-ai/deepseek-harness": {
+   "head": "c6539ebc89"
+  },
+  "multica-ai/andrej-karpathy-skills": {
+   "head": "2c60614193"
+  },
+  "DietrichGebert/ponytail": {
+   "head": "c01848810e"
+  },
+  "stablyai/orca": {
+   "head": "6d3f50647b"
+  },
+  "ultraworkers/claw-code": {
+   "head": "9d38a34e3e"
+  },
+  "garrytan/gstack": {
+   "head": "3f81f414b7"
+  },
+  "VoltAgent/awesome-design-md": {
+   "head": "990a5dcc99"
+  },
+  "debpalash/VoiceStudio": {
+   "head": "373e97a3ff"
+  },
+  "paperclipai/paperclip": {
+   "head": "043c3bdde5"
+  },
+  "Panniantong/Agent-Reach": {
+   "head": "1571cbd75e"
+  },
+  "heygen-com/hyperframes": {
+   "head": "cb0ab1baae"
+  },
+  "pingdotgg/t3code": {
+   "head": "e97c1c7da0"
+  },
+  "karpathy/autoresearch": {
+   "head": "228791fb49"
+  },
+  "Ebony-Vinyl/dsh-our-free-model": {
+   "head": "90ab08e226"
+  },
+  "odysseus-dev/odysseus": {
+   "head": "a529df6304"
+  },
+  "koala73/worldmonitor": {
+   "head": "a182b71542"
+  },
+  "cheaper-inference/OmniRoute": {
+   "head": "b665a9e786"
+  },
+  "rtk-ai/rtk": {
+   "head": "a73d9bb754"
+  },
+  "OpenMontageInc/OpenMontage": {
+   "head": "4daa056605"
+  },
+  "career-ops-hq/career-ops": {
+   "head": "bbbdcc62eb"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+   "head": "33726353c8"
+  },
+  "cathrynlavery/diagram-design": {
+   "head": "aadb0331b3"
+  },
+  "headroomlabs-ai/headroom": {
+   "head": "28b03933ce"
+  },
+  "Alishahryar1/free-claude-code": {
+   "head": "7ac42fb426"
+  },
+  "colbymchenry/codegraph": {
+   "head": "6b9839fe13"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+   "head": "4a1263372d"
+  },
+  "ai-job-search-dev/ai-job-search": {
+   "head": "4ca04e7957"
+  },
+  "HKUDS/CLI-Anything": {
+   "head": "34f519533b"
+  },
+  "Nutlope/hallmark": {
+   "head": "04977e15f3"
+  },
+  "bilawalsidhu/gods-eye-view": {
+   "head": "7152400317"
+  },
+  "tashfeenahmed/freellmapi": {
+   "head": "db63fad4af"
+  },
+  "ayghri/i-have-adhd": {
+   "head": "658a9d0ff5"
+  },
+  "emilkowalski/skills": {
+   "head": "82d613b20a"
+  },
+  "boykopovar/AnyPS5": {
+   "head": "faac8f1eb8"
+  },
+  "jamiepine/voicebox": {
+   "head": "3448b18eb7"
+  },
+  "Imbad0202/academic-research-skills": {
+   "head": "0d9b09564f"
+  },
+  "MemPalace/mempalace": {
+   "head": "cf4cbcad04"
+  },
+  "Yuan1z0825/nature-skills": {
+   "head": "cf5e7ec8c2"
+  },
+  "JustVugg/colibri": {
+   "head": "3f367b9bd0"
+  },
+  "herdrdev/herdr": {
+   "head": "fc0f99a5c5"
+  },
+  "VoltAgent/awesome-openclaw-skills": {
+   "head": "a818ed6453"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "head": "d81fa016d2"
+  },
+  "chenglou/pretext": {
+   "head": "6ed1edd294"
+  },
+  "BaaRai/ARTEX": {
+   "head": "c3f4b554be"
+  },
+  "THU-MAIC/OpenMAIC": {
+   "head": "591b34128a"
+  },
+  "ifixai-ai/iFixAi": {
+   "head": "9efa3e8367"
+  },
+  "zhaoxuya520/reverse-skill": {
+   "head": "b972ad0e90"
+  },
+  "vercel-labs/skills": {
+   "head": "cf40f6eb93"
+  },
+  "Donchitos/Claude-Code-Game-Studios": {
+   "head": "abc0de79d6"
+  },
+  "mksglu/context-mode": {
+   "head": "a5ad4c507c"
+  },
+  "h4ckf0r0day/obscura": {
+   "head": "0f93485912"
+  },
+  "HKUDS/Vibe-Trading": {
+   "head": "1164e30fa3"
+  },
+  "anthropics/financial-services": {
+   "head": "18162e3e89"
+  },
+  "AlexsJones/llmfit": {
+   "head": "e9ca496724"
+  },
+  "JCodesMore/ai-website-cloner-template": {
+   "head": "d0aa509f43"
+  },
+  "Yeachan-Heo/oh-my-claudecode": {
+   "head": "6c8b573ac5"
+  },
+  "codewhale-hq/Codewhale": {
+   "head": "4f134c53cc"
+  },
+  "alchaincyf/nuwa-skill": {
+   "head": "c012a1adc6"
+  },
+  "virgiliojr94/book-to-skill": {
+   "head": "9baabdea8d"
+  },
+  "elementalsouls/Claude-BugHunter": {
+   "head": "bffea524ab"
+  },
+  "vorssaint/vorssaint-utils": {
+   "head": "21781eed37"
+  },
+  "webadderallorg/Recordly": {
+   "head": "d6efddf035"
+  },
+  "agentscope-ai/QwenPaw": {
+   "head": "5d034e93ae"
+  },
+  "anthropics/knowledge-work-plugins": {
+   "head": "cda82fc853"
+  },
+  "block/buzz": {
+   "head": "bd8eacf3e3"
+  },
+  "anywhere-labs/dsh-desktop": {
+   "head": "9e403ebfb4"
+  },
+  "mukul975/Anthropic-Cybersecurity-Skills": {
+   "head": "87435c9b13"
+  },
+  "meta/astryx": {
+   "head": "54be0bbc62"
+  },
+  "Leey21/awesome-ai-research-writing": {
+   "head": "df0af726a7"
+  },
+  "google-research/harness2": {
+   "head": "6868817518"
+  },
+  "Zagitta/gpu-unlock": {
+   "head": "7eb51bccae"
+  },
+  "the-shop/mitnc": {
+   "head": "c60939f0d3"
+  },
+  "yihui-dev/awesome-opus5-5-videos": {
+   "head": "e6b86de9ec"
+  },
+  "seedds/nxnative": {
+   "head": "8f31c8421c"
+  },
+  "horizon-rust/horizon": {
+   "head": "8772e88c9c"
+  },
+  "Minireel/HGhub": {
+   "head": "c8e001cc43"
+  },
+  "shihabal3amri/DiPlay": {
+   "head": "1586afea15"
+  },
+  "RoutineMiku/apkstart": {
+   "head": "4d3dba4dae"
+  },
+  "Jakeschincariol/day-trader-skill": {
+   "head": "3d0f4ef698"
+  },
+  "Jakeschincariol/replica-skill": {
+   "head": "77c9436fb3"
+  },
+  "havenicec/google-qr-sms-helper": {
+   "head": "5ea1fd6d14"
+  },
+  "HeyPuter/everything": {
+   "head": "29453aee8c"
+  },
+  "Albert-Weasker/niubigeo": {
+   "head": "f9655e2eaa"
+  },
+  "zortos293/Lichii": {
+   "head": "daf72d1d6f"
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "head": "70ca565a4d"
+  },
+  "LNPANDY/NX2Apple": {
+   "head": "af4c03ae5a"
+  },
+  "thtbee/nectarlink": {
+   "head": "71657d62d6"
+  },
+  "jonathanmuller/NoModem": {
+   "head": "961c3ac1c0"
+  },
+  "tidain/YunX-Desktop": {
+   "head": "8ee549507f"
+  },
+  "huami1314/GestaltX": {
+   "head": "c0869e00b2"
+  },
+  "storytold/effectcraft": {
+   "head": "0d9938cb32"
+  },
+  "nvdriver/nvdriver": {
+   "head": "34f1b87a73"
+  },
+  "rddmwmddr/android-ad-cleaner": {
+   "head": "730f8df696"
+  },
+  "unclebob/ub-mode": {
+   "head": "3da62bf3fc"
+  },
+  "valentderah/totk-pc-recomp": {
+   "head": "386de51979"
+  },
+  "QwenLM/Qwen-SVG": {
+   "head": "bb976b0b69"
+  },
+  "NVlabs/SoL-Pi": {
+   "head": "d3a1fab9d1"
+  },
+  "anthropics/commerce-agents": {
+   "head": "fdb88e34c4"
+  },
+  "MiniMax-AI/MFlashKV": {
+   "head": "839b452168"
+  },
+  "google-research/rrsi": {
+   "head": "59cfe486ba"
+  },
+  "facebookresearch/universal-brain": {
+   "head": "8bb91c7dfe"
+  },
+  "anthropics/claude-code-playground": {
+   "head": "569c5283d9"
+  },
+  "NVlabs/nanolize": {
+   "head": "b184db3dbd"
+  },
+  "google-deepmind/formal-papers": {
+   "head": "147a587fa6"
+  },
+  "openai/php2shell-checker": {
+   "head": "ffcd3fc82e"
+  },
+  "MiniMax-AI/MiniMax-M4": {
+   "head": "d9eb072ecc"
+  },
+  "anthropics/FlashProve": {
+   "head": "c0b9013294"
+  },
+  "openai/mcp-extensions": {
+   "head": "8ffe0f651c"
+  },
+  "NVIDIA/hyperflare-inference": {
+   "head": "11149c2cb2"
+  },
+  "facebookresearch/context-language-models": {
+   "head": "f38f6f7939"
+  },
+  "NVIDIA/AutoFA": {
+   "head": "d16baf19fc"
+  },
+  "vercel-labs/tui": {
+   "head": "a7e426a3d2"
+  },
+  "facebookresearch/loopmap": {
+   "head": "551a64e4ec"
+  },
+  "openai/jillclimb": {
+   "head": "e5474ac912"
+  },
+  "github/replica": {
+   "head": "ca74f47862"
+  },
+  "facebookresearch/DeFormer": {
+   "head": "4799017449"
+  },
+  "NVIDIA/kumo-engine": {
+   "head": "2a638a71c6"
+  },
+  "apple/xcode-project-format": {
+   "head": "0a7242a207"
+  },
+  "awslabs/ai-eval-studio": {
+   "head": "ccaaca3592"
+  },
+  "facebookresearch/code-proof": {
+   "head": "a985584161"
+  },
+  "awslabs/codekb": {
+   "head": "570085d664"
+  },
+  "NVlabs/USDCraft": {
+   "head": "8522224eb3"
+  },
+  "NVIDIA/GeoNeMo": {
+   "head": "d7d7f93cc6"
+  },
+  "apple/creator-studio-doc-format": {
+   "head": "995911cae6"
+  },
+  "facebookresearch/swe-sweep": {
+   "head": "3cd65a2d8d"
+  },
+  "huggingface/oppi": {
+   "head": "94b1db2213"
+  },
+  "facebookresearch/actionmeshv2": {
+   "head": "faa3d3c092"
+  },
+  "awslabs/uaef": {
+   "head": "ecd01ecddb"
+  },
+  "huggingface/legion": {
+   "head": "0a195b7c72"
+  },
+  "huggingface/msgboard": {
+   "head": "62381e02ff"
+  },
+  "huggingface/pi-swarm": {
+   "head": "1159f9b546"
+  },
+  "Tencent/TraceMetis": {
+   "head": "76f45ecf68"
+  },
+  "bytedance/Invariant-kernel": {
+   "head": "2849182d34"
+  },
+  "wy51ai/floorplan-3d": {
+   "head": "730ec0923a"
+  },
+  "51bodila/quant-trading-math": {
+   "head": "19e52378e8"
+  },
+  "pithings/unkernel": {
+   "head": "1239788810"
+  },
+  "BlueHeisenberg/SCSKiller": {
+   "head": "39e5a38bbb"
+  },
+  "anomalyco/blood": {
+   "head": "6e4a2f67e2"
+  },
+  "chenglou/handwired": {
+   "head": "ade1a75a6a"
+  },
+  "pingdotgg/ts-rust": {
+   "head": "d1892731fa"
+  },
+  "FeSens/openTPU": {
+   "head": "d84db55712"
+  },
+  "Garinmckayl/anima": {
+   "head": "688e6b6118"
+  },
+  "yahorbarkouski/bodylang": {
+   "head": "e9f2acd14e"
+  },
+  "RosettaCommons/chaperone": {
+   "head": "86f7aca63d"
+  },
+  "mbzuai-nlp/ChemLab-Assets": {
+   "head": "abee1cc5c3"
+  },
+  "InternLM/Intern-Decision": {
+   "head": "f75ea70b6c"
+  },
+  "InternLM/InternLumina-U2": {
+   "head": "70f21c1df8"
+  },
+  "InternLM/ResOPD": {
+   "head": "3bdf019daf"
+  },
+  "InternLM/Sage-Evolve": {
+   "head": "0a5c9e3b78"
+  },
+  "mbzuai-oryx/LoopedWSP": {
+   "head": "eaf9d7023e"
+  },
+  "mbzuai-oryx/Grounded-Self-Evolving-Curriculum": {
+   "head": "318c6f947b"
+  },
+  "allenai/dr-tulu2": {
+   "head": "9ef5fd0db8"
+  },
+  "allenai/novelty-eval": {
+   "head": "9b2e69f3df"
+  },
+  "zju3dv/SplatAnything": {
+   "head": "ca997c1768"
+  },
+  "zju3dv/PhysStudio": {
+   "head": "794b8024ac"
+  },
+  "zju3dv/RealMe": {
+   "head": "b2ef7f1be1"
+  },
+  "OpenBMB/MiniCPM-OCR": {
+   "head": "f8f866102c"
+  },
+  "mbzuai-oryx/WorldGuide": {
+   "head": "c147180a44"
+  },
+  "mit-han-lab/pear": {
+   "head": "341e00df0c"
+  },
+  "zju3dv/SuperNav": {
+   "head": "e44992ce11"
+  },
+  "zju3dv/RoboRecast": {
+   "head": "95677dfae5"
+  },
+  "allenai/RobotDLSS": {
+   "head": "09439f8c6d"
+  },
+  "FlagOpen/HumanCOIN": {
+   "head": "10a9c2aaa2"
+  },
+  "DLR-RM/drop-height-calculator": {
+   "head": "957d8a36a1"
+  },
+  "mit-han-lab/EvolvingInfra": {
+   "head": "5312a68096"
+  },
+  "mit-han-lab/DPD": {
+   "head": "66893677f0"
+  },
+  "allenai/kernel-fun": {
+   "head": "662db70bf9"
+  },
+  "ArcInstitute/pie": {
+   "head": "e6eae9f78a"
+  },
+  "broadinstitute/pysceptre": {
+   "head": "0934f21df1"
+  },
+  "broadinstitute/cleansweep": {
+   "head": "5b781512d7"
+  },
+  "nasa/BridgeRNA": {
+   "head": "99433bd41c"
+  },
+  "InternLM/Sage-SciPerception": {
+   "head": "9418ce98b5"
+  },
+  "allenai/Vernier": {
+   "head": "c1999f553f"
+  },
+  "mbzuai-oryx/EarthAlign": {
+   "head": "10579d484a"
+  },
+  "llnl/bu-nm-rom": {
+   "head": "edf0493232"
+  },
+  "lanl/sensoformer": {
+   "head": "13a9fbdd1a"
+  },
+  "lanl/DeepReservoir-Navajo": {
+   "head": "6ec76f8a65"
+  },
+  "lanl/kilonova-multimodal-emulator": {
+   "head": "bcd50759a9"
+  },
+  "epfl-lara/proof-reduction-competition": {
+   "head": "ea44eb27ee"
+  },
+  "epfl-lara/leanflow-web": {
+   "head": "e616693298"
+  },
+  "llnl/pyctos": {
+   "head": "5e02f8450d"
+  },
+  "InternLM/AdvancedMathBench": {
+   "head": "30e2e679ee"
+  },
+  "llm-jp/JFANToM": {
+   "head": "aec804d871"
+  },
+  "llm-jp/jasset": {
+   "head": "a25cfd691d"
+  },
+  "AI4Bharat/indic-llm-eval-suite": {
+   "head": "ab633054de"
+  },
+  "qcri/Child-ASR-Adaptation": {
+   "head": "88601da4a0"
+  },
+  "qcri/vex-ds": {
+   "head": "b464edcdac"
+  },
+  "ORNL/oscar": {
+   "head": "a3f3bd14dc"
+  },
+  "codecrafters-io/build-your-own-x": {
+   "head": "ada2bc460d"
+  },
+  "sindresorhus/awesome": {
+   "head": "bc98e517dd"
+  },
+  "public-apis/public-apis": {
+   "head": "48c3fcfbfc"
+  },
+  "freeCodeCamp/freeCodeCamp": {
+   "head": "6529c60acc"
+  },
+  "EbookFoundation/free-programming-books": {
+   "head": "00cc906a16"
+  },
+  "openclaw/openclaw": {
+   "head": "ff1f040336"
+  },
+  "donnemartin/system-design-primer": {
+   "head": "ae9bbd7b02"
+  },
+  "nilbuild/developer-roadmap": {
+   "head": "1bcd3b65ec"
+  },
+  "jwasham/coding-interview-university": {
+   "head": "2399df2f68"
+  },
+  "awesome-selfhosted/awesome-selfhosted": {
+   "head": "8a34cbd2d7"
+  },
+  "vinta/awesome-python": {
+   "head": "e569e40642"
+  },
+  "obra/superpowers": {
+   "head": "522986dabe"
+  },
+  "practical-tutorials/project-based-learning": {
+   "head": "c47954ad57"
+  },
+  "996icu/996.ICU": {
+   "head": "f5e35f48d7"
+  },
+  "NousResearch/hermes-agent": {
+   "head": "9d855622d5"
+  },
+  "trimstray/the-book-of-secret-knowledge": {
+   "head": "7d37069a36"
+  },
+  "torvalds/linux": {
+   "head": "204d9a6203"
+  },
+  "react/react": {
+   "head": "0572957be4"
+  },
+  "anomalyco/opencode": {
+   "head": "0ba8cb07ad"
+  },
+  "TheAlgorithms/Python": {
+   "head": "9059f70e80"
+  },
+  "firecrawl/firecrawl": {
+   "head": "25528c1c5e"
+  },
+  "yt-dlp/yt-dlp": {
+   "head": "525b8ebc63"
+  },
+  "n8n-io/n8n": {
+   "head": "da6aeae3b0"
+  },
+  "ossu/computer-science": {
+   "head": "17275e47f3"
+  },
+  "vuejs/vue": {
+   "head": "9e88707940"
+  },
+  "DigitalPlatDev/FreeDomain": {
+   "head": "9c7c541107"
+  },
+  "anthropics/skills": {
+   "head": "719bc4d770"
+  },
+  "massgravel/Microsoft-Activation-Scripts": {
+   "head": "6cfd6f455f"
+  },
+  "tensorflow/tensorflow": {
+   "head": "ed685dbaf2"
+  },
+  "microsoft/markitdown": {
+   "head": "3ad018d01c"
+  },
+  "avelino/awesome-go": {
+   "head": "629cefbc83"
+  },
+  "trekhleb/javascript-algorithms": {
+   "head": "85293e3e2b"
+  },
+  "microsoft/vscode": {
+   "head": "002aecd5bc"
+  },
+  "521xueweihan/HelloGitHub": {
+   "head": "10518f58df"
+  },
+  "ohmyzsh/ohmyzsh": {
+   "head": "85eb471f60"
+  },
+  "ollama/ollama": {
+   "head": "4594b8afa0"
+  },
+  "Significant-Gravitas/AutoGPT": {
+   "head": "47cd7142fe"
+  },
+  "jackfrued/Python-100-Days": {
+   "head": "44b2575bf4"
+  },
+  "CyC2018/CS-Notes": {
+   "head": "fee5d2f739"
+  },
+  "getify/You-Dont-Know-JS": {
+   "head": "7a83c851af"
+  },
+  "flutter/flutter": {
+   "head": "27559ca5d0"
+  },
+  "f/prompts.chat": {
+   "head": "0b5fb18b03"
+  },
+  "github/gitignore": {
+   "head": "2dd7806f98"
+  },
+  "twbs/bootstrap": {
+   "head": "ad6718ee1e"
+  },
+  "msitarzewski/agency-agents": {
+   "head": "b279797b8f"
+  },
+  "huggingface/transformers": {
+   "head": "fe275240f1"
+  },
+  "AUTOMATIC1111/stable-diffusion-webui": {
+   "head": "82a973c043"
+  },
+  "clash-verge-rev/clash-verge-rev": {
+   "head": "d10c15b1fc"
+  },
+  "jlevy/the-art-of-command-line": {
+   "head": "6b50745d2e"
+  },
+  "langgenius/dify": {
+   "head": "b91f3da6f8"
+  },
+  "open-webui/open-webui": {
+   "head": "8f8ff29b4c"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "head": "8b5fb8cac3"
+  },
+  "Snailclimb/JavaGuide": {
+   "head": "dc548312e2"
+  },
+  "farion1231/cc-switch": {
+   "head": "04d62a086c"
+  },
+  "anthropics/claude-code": {
+   "head": "c0b4966359"
+  },
+  "langflow-ai/langflow": {
+   "head": "b5ba8b0c21"
+  },
+  "Genymobile/scrcpy": {
+   "head": "ac19d5fc07"
+  },
+  "github/spec-kit": {
+   "head": "571736d35d"
+  },
+  "langchain-ai/langchain": {
+   "head": "eb1711ddbe"
+  },
+  "ComfyUI/ComfyUI": {
+   "gone": true
+  },
+  "harry0703/MoneyPrinterTurbo": {
+   "head": "22fff65cd2"
+  },
+  "airbnb/javascript": {
+   "head": "8ed19247be"
+  },
+  "Shubhamsaboo/awesome-llm-apps": {
+   "head": "87f68bd6e4"
+  },
+  "iptv-org/iptv": {
+   "head": "e9f4d36700"
+  },
+  "x1xhlol/system-prompts-and-models-of-ai-tools": {
+   "head": "162db92f54"
+  },
+  "ripienaar/free-for-dev": {
+   "head": "a8a18b8270"
+  },
+  "vercel/next.js": {
+   "head": "efa0677fd0"
+  },
+  "yangshun/tech-interview-handbook": {
+   "head": "54acdfaf40"
+  },
+  "microsoft/PowerToys": {
+   "head": "10bd9ffa7b"
+  },
+  "ytdl-org/youtube-dl": {
+   "head": "41b8560994"
+  },
+  "golang/go": {
+   "head": "e580d34573"
+  },
+  "ggml-org/llama.cpp": {
+   "head": "fb681a34c5"
+  },
+  "openai/codex": {
+   "head": "11be221f5a"
+  },
+  "excalidraw/excalidraw": {
+   "head": "c2afe49b0c"
+  },
+  "labuladong/fucking-algorithm": {
+   "head": "5e4d132592"
+  },
+  "rustdesk/rustdesk": {
+   "head": "024d2def16"
+  },
+  "krahets/hello-algo": {
+   "head": "6f3dbf84a5"
+  },
+  "shadcn-ui/ui": {
+   "head": "b37b8de86a"
+  },
+  "Chalarangelo/30-seconds-of-code": {
+   "head": "bd756f8b22"
+  },
+  "kubernetes/kubernetes": {
+   "head": "b15806e5a9"
+  },
+  "Hack-with-Github/Awesome-Hacking": {
+   "head": "440486fd08"
+  },
+  "facebook/react-native": {
+   "head": "c0ae58a02a"
+  },
+  "TauricResearch/TradingAgents": {
+   "head": "1d94c9c3a8"
+  },
+  "microsoft/generative-ai-for-beginners": {
+   "head": "899f0de456"
+  },
+  "electron/electron": {
+   "head": "54b8578b4d"
+  },
+  "browser-use/browser-use": {
+   "head": "68dd14f0b5"
+  }
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "Niko1221/Strata": {
+  "result": "hold",
+  "sha": "715c2c3b1d19d4b87b1a930e20a3286d25765d11",
+  "date": "23 Dec 2026",
+  "note": "Nothing harmful found in what I read. By default only your own computer can reach it, and it makes an access key when shared. It prints a suggested command that turns off a helper tool's safety prompts (--yolo).",
+  "unread": "Its main installer (terminal/setup.py), 3 engine files and 1 settings file. All are over 1 MB.",
+  "packages": "None known to be malicious. 11 have known security flaws.",
+  "stale": false
+ },
+ "walidboulanouar/freefall": {
+  "result": "passed",
+  "sha": "29eb69b4c4c58cfafed943e89b47bdf88d31c2ad",
+  "date": "23 Dec 2026",
+  "note": "It can see your screen, click and type. Your screen, voice and text from your apps go to the AI service you pick. Its logs stay on your computer.",
+  "unread": "2 test files over 1 MB.",
+  "packages": "No known flaws or harmful packages in its package list.",
+  "stale": true
+ },
+ "wrong-nebula/sculta": {
+  "result": "passed",
+  "sha": "e44db732f4246bb258c42c193c4c9a8431f3a1fc",
+  "date": "23 Dec 2026",
+  "note": "Its ready-made core file is loaded with no access to your files or the internet.",
+  "unread": "The ready-made core file (sculta.wasm) and a research database, both over 1 MB.",
+  "packages": "None known to be malicious. 1 has a known security flaw.",
+  "stale": true
+ },
+ "anthropics/rattle": {
+  "result": "passed",
+  "sha": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "date": "17 Dec 2026",
+  "note": "Research project. Its makers say it is not maintained or security-audited. Do not use it to check code you do not trust.",
+  "unread": "16 large test, profile and proof files. 3 tiny ready-made test programs.",
+  "packages": "None known to be malicious. 1 has a known security flaw.",
+  "stale": false
+ },
+ "tiann/iDroid": {
+  "result": "passed",
+  "sha": "ba0340b28173f221810d37ff50ab33ae35cde776",
+  "date": "23 Dec 2026",
+  "note": "Runs Apple's iOS on an Android phone, using firmware from Apple. Apple's licence may not allow this. It asks for many phone permissions.",
+  "unread": "6 ready-made library files. 1 large change to an outside graphics library. 5 outside projects it downloads when built.",
+  "packages": "No known flaws or harmful packages in its package list.",
+  "stale": true
+ },
+ "LewisOrton/tailremote": {
+  "result": "passed",
+  "sha": "f35f2523b973c085f096e1505306072e11428e99",
+  "date": "22 Dec 2026",
+  "note": "It gives full remote control of your computer. Use Direct mode only on networks you trust.",
+  "unread": "",
+  "packages": "No known flaws or harmful packages in its package list.",
+  "stale": false
+ },
+ "HKUDS/Game-Anything": {
+  "result": "passed",
+  "sha": "e77034eb7a71973204a062cdcc15d6c3e3f1adc4",
+  "date": "23 Dec 2026",
+  "note": "It can run AI agents with safety prompts turned off, but only if you add the --trusted-package option.",
+  "unread": "129 large files, including game code libraries made by others.",
+  "packages": "None known to be malicious. 1 has a known security flaw.",
+  "stale": false
+ },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "result": "passed",
+  "sha": "4426b602207c56c45d4b835dd30aca69444043dd",
+  "date": "23 Dec 2026",
+  "note": "It downloads large AI models from the internet.",
+  "unread": "The AI models. 4 large media or data files.",
+  "packages": "None known to be malicious. 8 have known security flaws.",
+  "stale": true
+ },
+ "saadkamal/opensky": {
+  "result": "passed",
+  "sha": "74d5ffc89b2e226566711c428eb3aff845706757",
+  "date": "23 Dec 2026",
+  "note": "In live mode your screen and voice go to the AI company you choose. There is also an on-device option.",
+  "unread": "The AI models. 5 large media or data files.",
+  "packages": "No known flaws or harmful packages in its package list.",
+  "stale": false
+ },
+ "openai/mcpfs": {
+  "result": "passed",
+  "sha": "48b359f59fb58b7d679594d42dadaa205fd2e62c",
+  "date": "1 Dec 2026",
+  "note": "It runs the AI tool add-ons (MCP servers) that you set up. Only add ones you trust.",
+  "unread": "",
+  "packages": "None known to be malicious. 3 have known security flaws.",
+  "stale": false
+ },
+ "Jakeschincariol/instagram-agent-skill": {
+  "result": "passed",
+  "sha": "d03c56bb598be770c60b201f94237e5d1a4268a6",
+  "date": "13 Sep 2026",
+  "note": "Instructions for an AI helper plus small scripts. The scripts do not use the internet.",
+  "unread": "",
+  "packages": "No package list to check.",
+  "stale": false
+ },
+ "KKKKhazix/AIHOT": {
+  "result": "passed",
+  "sha": "8008265c091d1301b3eac7d7f199addeb27fe908",
+  "date": "23 Dec 2026",
+  "note": "A website you run yourself. It needs your own AI key and opens port 3000. Follow the rules of the sites it collects from.",
+  "unread": "2 large font files.",
+  "packages": "None known to be malicious. 4 have known security flaws.",
+  "stale": true
+ },
+ "langchain-ai/paid-media-agent": {
+  "result": "passed",
+  "sha": "7cc391c452657e438d3d5f37f52845eefec120c0",
+  "date": "7 Dec 2026",
+  "note": "A person must approve changes to ad accounts. Your ad data goes through two outside services, Pipeboard and LangSmith.",
+  "unread": "1 large media or data file.",
+  "packages": "None known to be malicious. 3 have known security flaws.",
+  "stale": false
+ },
+ "tangency-labs/solidcraft": {
+  "result": "hold",
+  "sha": "1149f3b6b5d1b4c7f1faabefc3dbf5a6cdef3a2e",
+  "date": "23 Dec 2026",
+  "note": "Nothing harmful found in what I read. It tells you it will send anonymous usage statistics, and you can turn that off.",
+  "unread": "4 core program files over 1 MB. Also large test and media files.",
+  "packages": "None known to be malicious. 4 have known security flaws.",
+  "stale": true
+ },
+ "KnifeLemon/Filee": {
+  "result": "passed",
+  "sha": "4d070840fceffdd39fcbe91721d9784eec937e55",
+  "date": "23 Dec 2026",
+  "note": "Sharing files with a phone uses a code, but the connection is not encrypted. Use it only on networks you trust.",
+  "unread": "",
+  "packages": "No known flaws or harmful packages in its package list.",
+  "stale": false
+ },
+ "janestreet/agent_skills": {
+  "result": "passed",
+  "sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+  "date": "30 Nov 2026",
+  "note": "One text file of instructions for an AI helper.",
+  "unread": "",
+  "packages": "No package list to check.",
+  "stale": false
+ },
+ "google/elephant-goldfish-model": {
+  "result": "passed",
+  "sha": "b60338cdfbccfd2783ada25473513f3b2a20ac5f",
+  "date": "22 Dec 2026",
+  "note": "Mostly text instructions for AI helpers. One testing tool uses your Google Cloud sign-in, with Google's own service.",
+  "unread": "",
+  "packages": "None known to be malicious. 3 have known security flaws.",
+  "stale": false
+ },
+ "wheresryan22/anatomy": {
+  "result": "passed",
+  "sha": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+  "date": "18 Oct 2026",
+  "note": "It drives a hidden Chrome window to check its own pages. On Linux it turns Chrome's safety sandbox off.",
+  "unread": "9 large example pages.",
+  "packages": "No package list to check.",
+  "stale": false
+ },
+ "deepseek-ai/DeepInfer": {
+  "result": "passed",
+  "sha": "cdd32f0ce5827ccdb817745d961d27c5353ec61e",
+  "date": "16 Dec 2026",
+  "note": "Example settings let a downloaded AI model run its own code, so only use models you trust. An optional measuring web page has no password (off by default).",
+  "unread": "1 large file. 3 outside code libraries (NVIDIA CUTLASS, magic_enum, clangd-ascend). DeepSeek's own sub-projects were checked.",
+  "packages": "None known to be malicious. 4 have known security flaws.",
+  "stale": false
+ },
+ "academa-labs/manimgx": {
+  "result": "passed",
+  "sha": "1fb4dd7327bf5ed7d0c40d022c05cb816455ae1d",
+  "date": "23 Oct 2026",
+  "note": "Building it downloads outside code, fixed to set versions and checked by fingerprint. An optional AI voice needs your own key.",
+  "unread": "40 large media, data and test files.",
+  "packages": "None known to be malicious. 11 have known security flaws.",
+  "stale": false
+ },
+ "n8n-io/nod": {
+  "result": "passed",
+  "sha": "e108577988f55d35132d21b7143f62a67258e578",
+  "date": "23 Dec 2026",
+  "note": "It shares usage numbers with n8n unless you turn this off (Settings, Privacy & data). Connected apps such as email go through n8n's and Composio's services. It acts on websites and asks you first.",
+  "unread": "11 large media, data and test files.",
+  "packages": "None known to be malicious. 13 have known security flaws.",
+  "stale": false
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "result": "hold",
+  "sha": "3ceb5a92500a3d6f7888b100c023e9b7eacccabf",
+  "date": "23 Dec 2026",
+  "note": "It controls your phone and AI coding tools, and can be set to act without asking. Anonymous usage statistics are on unless you turn them off. It uses the maker's own relay servers.",
+  "unread": "A 1.2 MB block of program code that runs on your computer. Also other large files.",
+  "packages": "None known to be malicious. 21 have known security flaws.",
+  "stale": false
+ },
+ "perplexityai/SPACE": {
+  "result": "passed",
+  "sha": "547b78beaa200469424b9e2d8e7906ca32b77859",
+  "date": "23 Dec 2026",
+  "note": "A server platform for engineering teams. It is very large, so my read was light.",
+  "unread": "1 large build file.",
+  "packages": "None known to be malicious. 26 have known security flaws.",
+  "stale": true
+ },
+ "margelo/nitro-ui": {
+  "result": "passed",
+  "sha": "0d38db59a52984f8457a50ae11d25ec4778db632",
+  "date": "22 Dec 2026",
+  "note": "A toolkit for app developers. Its Gradle helper files match Gradle's official fingerprint.",
+  "unread": "7 outside code libraries (such as Hermes and mbedTLS) that are linked, not copied. 1 generated file.",
+  "packages": "None known to be malicious. 6 have known security flaws.",
+  "stale": false
+ },
+ "bilibili/Index-Translate": {
+  "result": "passed",
+  "sha": "6fcf0b8ade49d7e14e996160b6bd61ff99e1bf8a",
+  "date": "18 Dec 2026",
+  "note": "By default it sends your text to Bilibili's public service.",
+  "unread": "The AI models.",
+  "packages": "None known to be malicious. 5 have known security flaws.",
+  "stale": false
+ },
+ "tarpetos/mimvox": {
+  "result": "passed",
+  "sha": "8d9246be5f76c0ab25894cb4e729fabd36a2acb7",
+  "date": "23 Dec 2026",
+  "note": "Voice cloning: only copy a voice with that person's permission. Free for personal use. Work use needs a paid licence; its check sends a device ID to hevlich.com.",
+  "unread": "The AI models. 3 large files.",
+  "packages": "None known to be malicious. 14 have known security flaws.",
+  "stale": false
+ },
+ "EL4CTEO/fast-anything": {
+  "result": "passed",
+  "sha": "c598c374061fbbf64dfcf3e736ffc50bd4fdc002",
+  "date": "22 Dec 2026",
+  "note": "It runs your own code to time it, and lets AI helpers run it too. It leaves .env and key files out of its working copy.",
+  "unread": "",
+  "packages": "None known to be malicious. 1 has a known security flaw.",
+  "stale": false
+ }
+}

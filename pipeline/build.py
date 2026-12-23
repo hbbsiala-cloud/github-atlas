@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Build the website from the data files. No network, no AI. Usage: python3 pipeline/build.py"""
+import json, os, re, shutil, time
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = lambda n: json.load(open(os.path.join(ROOT, "data", n + ".json"), encoding="utf-8"))
+
+def main():
+    data = {k: D(k) for k in ("projects", "verdicts", "security", "jobs", "live", "changelog", "content", "test_sheets")}
+    cats = D("categories")
+    page = {"cats": cats, "jobs": data["jobs"], "projects": data["projects"], "say": data["verdicts"],
+            "sec": data["security"], "live": data["live"], "changelog": data["changelog"],
+            "content": data["content"], "sheets": data["test_sheets"],
+            "built": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
+    blob = json.dumps(page, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    html = open(os.path.join(ROOT, "site", "template.html"), encoding="utf-8").read()
+    assert html.count("/*DATA*/") == 1, "template must contain the data marker exactly once"
+    dist = os.path.join(ROOT, "site", "dist")
+    os.makedirs(os.path.join(dist, "data"), exist_ok=True)
+    open(os.path.join(dist, "index.html"), "w", encoding="utf-8").write(html.replace("/*DATA*/", blob))
+    shutil.copy(os.path.join(ROOT, "data", "live.json"), os.path.join(dist, "data", "live.json"))
+    # llms.txt: a plain map of the site for AI search tools (idea from geo-seo-claude)
+    lines = ["# GitHub Atlas", "", "> GitHub projects in plain words, with what people say and light security-check results.", "",
+             "A pass in the security check means no obvious warning signs in one version. It is not proof of safety.", "", "## Projects", ""]
+    for p in sorted(data["projects"], key=lambda p: -p["stars"]):
+        v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"])
+        extra = "; ".join(x for x in (v and "people say: " + v["label"], s and "security: " + ("passed light check" if s["result"] == "passed" else "on hold")) if x)
+        lines.append("- [%s](https://github.com/%s): %s (%s)%s" % (p["repo"], p["repo"], p["what"], cats[p["cat"]]["name"], " [" + extra + "]" if extra else ""))
+    open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
+    feed = {"version": "https://jsonfeed.org/version/1.1", "title": "GitHub Atlas: what changed",
+            "items": [{"id": "%s-%d" % (c["date"], i), "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for i, c in enumerate(data["changelog"])]}
+    json.dump(feed, open(os.path.join(dist, "feed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\n")
+    # Data for AI tools: one file for everything, and one brief per project (JSON and plain text)
+    api = os.path.join(dist, "api", "p"); os.makedirs(api, exist_ok=True)
+    slug = lambda r: re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", r.lower()))
+    index = []
+    for p in data["projects"]:
+        v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"]); l = data["live"]["repos"].get(p["repo"], {})
+        links = data["content"].get(p["repo"], [])
+        state = "not reachable" if l.get("gone") else "not checked" if not s else "on hold" if s["result"] == "hold" else \
+                "passed light check, newer code not checked" if l.get("head") and not s["sha"].startswith(l["head"]) else "passed light check"
+        rec = {"repo": p["repo"], "url": "https://github.com/" + p["repo"], "category": cats[p["cat"]]["name"], "what": p["what"],
+               "stars": l.get("stars", p["stars"]), "created": p["created"], "caution": p.get("caution"),
+               "people_say": v and {"label": v["label"], "text": v["text"], "sources": v["sources"]},
+               "security": {"state": state, "version_checked": s and s["sha"], "date": s and s["date"], "note": s and s["note"],
+                            "not_read": s and s["unread"], "packages": s and s["packages"],
+                            "meaning": "A light check of one version. Not proof of safety."},
+               "links": links, "live": l, "facts_checked": data["live"]["checked"]}
+        json.dump(rec, open(os.path.join(api, slug(p["repo"]) + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        md = ["# " + p["repo"], rec["url"], "", "What it does: " + p["what"], "Category: %s. Stars: %s. Created: %s." % (rec["category"], rec["stars"], p["created"] or "unknown")]
+        if p.get("caution"): md.append("Caution: %s." % p["caution"])
+        md += ["", "## What people say", (v["label"] + ": " + v["text"]) if v else "Not searched yet."] + ["- %s: %s" % (x["name"], x["url"]) for x in (v["sources"] if v else [])]
+        md += ["", "## Security (a light check of one version, not proof of safety)", state.capitalize() + "."]
+        if s: md.append("Version checked: %s (%s). %s%s Outside packages: %s" % (s["sha"], s["date"], s["note"], " Not read: " + s["unread"] if s["unread"] else "", s["packages"]))
+        md += ["", "## Collected links"] + (["- [%s] %s: %s%s" % (x["kind"], x["about"] or x["where"], x["url"], " (" + x["depth"] + ")" if x["depth"] else "") for x in links] or ["None yet."])
+        md += ["", "Source: GitHub Atlas. Live facts checked %s." % data["live"]["checked"]]
+        open(os.path.join(api, slug(p["repo"]) + ".md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+        index.append({k: rec[k] for k in ("repo", "url", "category", "what", "stars", "created")} | {"people_say": v and v["label"], "security": state, "links": len(links), "brief": "api/p/%s.md" % slug(p["repo"])})
+    json.dump({"facts_checked": data["live"]["checked"], "note": "A passed security check is a light check of one version, not proof of safety.", "projects": index},
+              open(os.path.join(dist, "api", "projects.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("built %d projects, page %d KB" % (len(data["projects"]), os.path.getsize(os.path.join(dist, "index.html")) // 1024))
+
+if __name__ == "__main__":
+    main()

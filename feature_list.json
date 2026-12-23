@@ -1,0 +1,102 @@
+[
+ {
+  "feature": "Catalogue of 548 projects with plain descriptions",
+  "done": true
+ },
+ {
+  "feature": "Search, job filter, category filter, verdict and security filters",
+  "done": true
+ },
+ {
+  "feature": "Project sheet with sources, security box and connections",
+  "done": true
+ },
+ {
+  "feature": "Map of categories, makers, companies and labs",
+  "done": true
+ },
+ {
+  "feature": "What's new feed and change log",
+  "done": true
+ },
+ {
+  "feature": "Token-free updater (git mode tested on all 548 projects)",
+  "done": true
+ },
+ {
+  "feature": "Updater API mode with stars, licence, last push (written, not yet run with a real token)",
+  "done": false
+ },
+ {
+  "feature": "Shared experiences from visitors (works on the Claude page; untested with real visitors)",
+  "done": false
+ },
+ {
+  "feature": "Ask Claude to suggest projects (works on the Claude page only)",
+  "done": false
+ },
+ {
+  "feature": "Public deployment with 15-minute updates (needs the owner's GitHub repository)",
+  "done": false
+ },
+ {
+  "feature": "Verdicts for the 483 projects not searched yet",
+  "done": false
+ },
+ {
+  "feature": "Security check for the 521 projects not checked yet",
+  "done": false
+ },
+ {
+  "feature": "Test each top pick on a real task",
+  "done": false
+ },
+ {
+  "feature": "Videos, podcasts and articles per project",
+  "done": false
+ },
+ {
+  "feature": "Feed with videos, discussions, articles, posts, community notes and changes",
+  "done": true
+ },
+ {
+  "feature": "Content wall on each project page (304 links for 69 projects)",
+  "done": true
+ },
+ {
+  "feature": "Follow projects and filter by followed",
+  "done": true
+ },
+ {
+  "feature": "Copy brief for my AI; catalogue as text or JSON",
+  "done": true
+ },
+ {
+  "feature": "AI-ready files: api/projects.json and one brief per project",
+  "done": true
+ },
+ {
+  "feature": "Connector for AI assistants (MCP server), tested locally",
+  "done": true
+ },
+ {
+  "feature": "Test sheets for 11 jobs; old way against new way in visitor notes",
+  "done": true
+ },
+ {
+  "feature": "Run the field tests ourselves",
+  "done": false
+ },
+ {
+  "feature": "Videos digested with overview and chapters",
+  "done": false
+ },
+ {
+  "feature": "Content for the other 479 projects",
+  "done": false
+ },
+ {
+  "feature": "Automatic content collection on the public site (Hacker News, releases, YouTube)",
+  "done": false
+ }
+]

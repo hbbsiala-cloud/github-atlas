@@ -1,0 +1,79 @@
+[
+ {
+  "job": "Developer",
+  "task": "Fix one real bug or add one small feature in a project you know",
+  "old": "Do it your usual way and note the time",
+  "new": "Do the same kind of task with the project",
+  "measure": "Time to a working result; number of corrections you had to make; did the tests pass"
+ },
+ {
+  "job": "Marketer",
+  "task": "Write one landing page section for a real product",
+  "old": "Write it yourself or with your usual tool",
+  "new": "Write it with the project",
+  "measure": "Time; how many edits before you would publish it; would you publish it as is"
+ },
+ {
+  "job": "Online seller",
+  "task": "Write one product page with title, five points and a description",
+  "old": "Your current method",
+  "new": "With the project",
+  "measure": "Time; edits needed; does it state only true facts about the product"
+ },
+ {
+  "job": "Designer or creator",
+  "task": "Make one screen or one short video from a brief",
+  "old": "Your current tool",
+  "new": "With the project",
+  "measure": "Time; rounds of fixes; would you show the result to a client"
+ },
+ {
+  "job": "Teacher or student",
+  "task": "Prepare a 10-minute lesson or study sheet on one topic",
+  "old": "By hand",
+  "new": "With the project",
+  "measure": "Time; errors you found when checking facts; was it clear to a learner"
+ },
+ {
+  "job": "Scientist or researcher",
+  "task": "Reproduce one small result or analysis you already trust",
+  "old": "Your current method",
+  "new": "With the project",
+  "measure": "Does the result match; time; steps you could not verify"
+ },
+ {
+  "job": "Founder",
+  "task": "Go from one idea to a page someone can visit",
+  "old": "Your current stack",
+  "new": "With the project",
+  "measure": "Hours to a live page; cost; what still needed a developer"
+ },
+ {
+  "job": "Social media manager",
+  "task": "Plan and draft one week of posts for one account",
+  "old": "Your current method",
+  "new": "With the project",
+  "measure": "Time; posts you would publish unchanged; posts you rejected"
+ },
+ {
+  "job": "Security-minded",
+  "task": "Run one safety task on a test machine, such as isolating an agent",
+  "old": "Your current setup",
+  "new": "With the project",
+  "measure": "Did it block what it should; anything it let through; setup time"
+ },
+ {
+  "job": "Data analyst",
+  "task": "Turn one data file into a chart and three findings",
+  "old": "Spreadsheet by hand",
+  "new": "With the project",
+  "measure": "Time; wrong numbers found on checking; is the chart readable"
+ },
+ {
+  "job": "Everyday user",
+  "task": "Do one daily task, such as converting or organising files",
+  "old": "The app you use now",
+  "new": "With the project",
+  "measure": "Time; did anything go wrong; would you switch"
+ }
+]

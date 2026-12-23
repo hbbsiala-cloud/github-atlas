@@ -1,0 +1,4676 @@
+[
+ {
+  "repo": "anthropics/rattle",
+  "cat": 3,
+  "stars": 31350,
+  "created": "2026-12-17",
+  "what": "New programming language for checked (verified) system code",
+  "pick": true,
+  "company": "Anthropic"
+ },
+ {
+  "repo": "Niko1221/Strata",
+  "cat": 0,
+  "stars": 67810,
+  "created": "2026-09-24",
+  "what": "Runs big AI models on a home PC with a graphics card",
+  "pick": true
+ },
+ {
+  "repo": "NandhaKishorM/laya",
+  "cat": 0,
+  "stars": 36477,
+  "created": "2026-09-18",
+  "what": "Fast choice decision engine"
+ },
+ {
+  "repo": "deepseek-ai/DeepInfer",
+  "cat": 0,
+  "stars": 28204,
+  "created": "2026-10-16",
+  "what": "Fast engine for DeepSeek models",
+  "pick": true
+ },
+ {
+  "repo": "Edge0-AI/Edge0",
+  "cat": 0,
+  "stars": 11610,
+  "created": "2026-09-08",
+  "what": "Models for laptops and phones"
+ },
+ {
+  "repo": "jaredpalmer/kev",
+  "cat": 0,
+  "stars": 10946,
+  "created": "2026-09-17",
+  "what": "Small decision models"
+ },
+ {
+  "repo": "alesha-pro/llm.asm",
+  "cat": 0,
+  "stars": 9392,
+  "created": "2026-11-25",
+  "what": "Model without an operating system"
+ },
+ {
+  "repo": "jesdga95/basalt",
+  "cat": 0,
+  "stars": 9369,
+  "created": "2026-10-06",
+  "what": "Local engine for NVIDIA GPUs"
+ },
+ {
+  "repo": "huggingface/pybot",
+  "cat": 0,
+  "stars": 1354,
+  "created": "2026-11-12",
+  "what": "Rule-based chatbot",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "ccch1mneyyy/dsh-Go",
+  "cat": 17,
+  "stars": 70264,
+  "created": "2026-10-25",
+  "what": "Run an AI agent from your phone (unofficial app)",
+  "pick": true
+ },
+ {
+  "repo": "yetone/magpie",
+  "cat": 1,
+  "stars": 51314,
+  "created": "2026-09-23",
+  "what": "Pools AI subscriptions"
+ },
+ {
+  "repo": "walidboulanouar/freefall",
+  "cat": 1,
+  "stars": 40001,
+  "created": "2026-12-15",
+  "what": "Voice and screen agent for macOS",
+  "pick": true
+ },
+ {
+  "repo": "deepseek-ai/dsh-superagent-prototype",
+  "cat": 1,
+  "stars": 25668,
+  "created": "2026-10-31",
+  "what": "More autonomous agent prototype"
+ },
+ {
+  "repo": "browser-use/jev-ultrafast",
+  "cat": 1,
+  "stars": 25116,
+  "created": "2026-09-16",
+  "what": "Fast web agent"
+ },
+ {
+  "repo": "microsoft/FreeHand",
+  "cat": 17,
+  "stars": 14189,
+  "created": "2026-11-17",
+  "what": "Very small coding agent from Microsoft Research",
+  "pick": true,
+  "company": "Microsoft"
+ },
+ {
+  "repo": "wangzan101/Mika",
+  "cat": 1,
+  "stars": 12011,
+  "created": "2026-10-29",
+  "what": "Operates Android apps"
+ },
+ {
+  "repo": "Fei-Craft/DS-Bot",
+  "cat": 1,
+  "stars": 10908,
+  "created": "2026-10-07",
+  "what": "Long-running bots"
+ },
+ {
+  "repo": "mdiri-ai/SoduWork",
+  "cat": 1,
+  "stars": 10435,
+  "created": "2026-10-29",
+  "what": "Workspace for teams and agents"
+ },
+ {
+  "repo": "microsoft/TokenEconomizer",
+  "cat": 1,
+  "stars": 9622,
+  "created": "2026-10-13",
+  "what": "Controls agent costs",
+  "company": "Microsoft"
+ },
+ {
+  "repo": "heydamir/unslop",
+  "cat": 2,
+  "stars": 32947,
+  "created": "2026-10-29",
+  "what": "Better interface design",
+  "pick": true
+ },
+ {
+  "repo": "janestreet/agent_skills",
+  "cat": 2,
+  "stars": 21272,
+  "created": "2026-11-03",
+  "what": "One skill: a strict tutor, from Jane Street",
+  "pick": true
+ },
+ {
+  "repo": "kajisho5/ffmpeg-skill",
+  "cat": 2,
+  "stars": 18503,
+  "created": "2026-09-03",
+  "what": "Video editing"
+ },
+ {
+  "repo": "Jakeschincariol/instagram-agent-skill",
+  "cat": 10,
+  "stars": 14077,
+  "created": "2026-09-13",
+  "what": "Writes content for an Instagram account",
+  "pick": true
+ },
+ {
+  "repo": "Jakeschincariol/youtube-agent-skill",
+  "cat": 2,
+  "stars": 11019,
+  "created": "2026-09-16",
+  "what": "Runs a YouTube channel"
+ },
+ {
+  "repo": "kaankiziltug/logo-design-skill",
+  "cat": 2,
+  "stars": 9837,
+  "created": "2026-09-26",
+  "what": "Logo design"
+ },
+ {
+  "repo": "github/lever",
+  "cat": 2,
+  "stars": 311,
+  "created": "2026-10-25",
+  "what": "Copilot automation skills",
+  "company": "GitHub"
+ },
+ {
+  "repo": "NVlabs/Skill2Env",
+  "cat": 2,
+  "stars": 238,
+  "created": "2026-09-16",
+  "what": "Trains agents with skills",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "storytold/craft-anything",
+  "cat": 3,
+  "stars": 54955,
+  "created": "2026-10-31",
+  "what": "Explains how software works"
+ },
+ {
+  "repo": "google/elephant-goldfish-model",
+  "cat": 3,
+  "stars": 27941,
+  "created": "2026-09-13",
+  "what": "Reviews a design before coding",
+  "pick": true,
+  "company": "Google"
+ },
+ {
+  "repo": "libracoder/kiri",
+  "cat": 3,
+  "stars": 18719,
+  "created": "2026-11-02",
+  "what": "Small fast containers"
+ },
+ {
+  "repo": "erkamyaman/rust-anything",
+  "cat": 3,
+  "stars": 18034,
+  "created": "2026-11-16",
+  "what": "Rewrites apps in Rust"
+ },
+ {
+  "repo": "l0ng-ai/openidea",
+  "cat": 3,
+  "stars": 16384,
+  "created": "2026-10-21",
+  "what": "Code editor in Rust"
+ },
+ {
+  "repo": "rokartur/rscode",
+  "cat": 3,
+  "stars": 14878,
+  "created": "2026-11-25",
+  "what": "VS Code rebuilt in Rust"
+ },
+ {
+  "repo": "anomalyco/rune",
+  "cat": 3,
+  "stars": 13968,
+  "created": "2026-10-22",
+  "what": "Native interface framework"
+ },
+ {
+  "repo": "aws/aws-emulator",
+  "cat": 3,
+  "stars": 11103,
+  "created": "2026-09-11",
+  "what": "Local copy of AWS services",
+  "example": "Test an app locally, without the real cloud",
+  "company": "Amazon"
+ },
+ {
+  "repo": "zai-org/ZCode",
+  "cat": 3,
+  "stars": 9264,
+  "created": "2026-09-20",
+  "what": "Coding agent",
+  "pick": true
+ },
+ {
+  "repo": "indexable-inc/blaze",
+  "cat": 3,
+  "stars": 3455,
+  "created": "2026-10-19",
+  "what": "Faster Rust builds"
+ },
+ {
+  "repo": "Gathin23/cleanyourtv",
+  "cat": 4,
+  "stars": 66044,
+  "created": "2026-10-17",
+  "what": "Cleans Android TV"
+ },
+ {
+  "repo": "KnifeLemon/Filee",
+  "cat": 4,
+  "stars": 38572,
+  "created": "2026-09-29",
+  "what": "Converts files offline",
+  "pick": true
+ },
+ {
+  "repo": "Ray-lea/Argus",
+  "cat": 4,
+  "stars": 32680,
+  "created": "2026-10-12",
+  "what": "Windows task manager"
+ },
+ {
+  "repo": "anefzaoui/misterdownloadmanager",
+  "cat": 4,
+  "stars": 26534,
+  "created": "2026-10-29",
+  "what": "Download manager"
+ },
+ {
+  "repo": "storytold/pdfcraft",
+  "cat": 4,
+  "stars": 24235,
+  "created": "2026-09-30",
+  "what": "PDF editor"
+ },
+ {
+  "repo": "Koimsurai/Arke",
+  "cat": 4,
+  "stars": 23964,
+  "created": "2026-11-08",
+  "what": "File explorer for Windows"
+ },
+ {
+  "repo": "storytold/wordcraft",
+  "cat": 4,
+  "stars": 19587,
+  "created": "2026-10-07",
+  "what": "Word processor"
+ },
+ {
+  "repo": "ersinkoc/phonebox",
+  "cat": 4,
+  "stars": 19181,
+  "created": "2026-11-07",
+  "what": "Old phone as desk panel"
+ },
+ {
+  "repo": "gelenmedya/rustyfiles",
+  "cat": 4,
+  "stars": 18749,
+  "created": "2026-11-07",
+  "what": "File manager"
+ },
+ {
+  "repo": "pengchujin/aerial-tv",
+  "cat": 4,
+  "stars": 15224,
+  "created": "2026-10-20",
+  "what": "TV home screen"
+ },
+ {
+  "repo": "storytold/photocraft",
+  "cat": 5,
+  "stars": 85545,
+  "created": "2026-09-30",
+  "what": "Photo editor like Photoshop",
+  "pick": true
+ },
+ {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "cat": 5,
+  "stars": 32029,
+  "created": "2026-09-26",
+  "what": "Film styles in code"
+ },
+ {
+  "repo": "JuneYaooo/rea-video",
+  "cat": 5,
+  "stars": 21076,
+  "created": "2026-10-29",
+  "what": "Analyzes videos"
+ },
+ {
+  "repo": "storytold/filmcraft",
+  "cat": 5,
+  "stars": 20223,
+  "created": "2026-09-30",
+  "what": "Video editor",
+  "example": "Cut a lesson video and add subtitles"
+ },
+ {
+  "repo": "robbietilton/Compositor",
+  "cat": 5,
+  "stars": 19368,
+  "created": "2026-09-16",
+  "what": "Photo editing on Mac"
+ },
+ {
+  "repo": "storytold/lightcraft",
+  "cat": 5,
+  "stars": 17160,
+  "created": "2026-09-30",
+  "what": "Photo editor"
+ },
+ {
+  "repo": "storytold/vectorcraft",
+  "cat": 5,
+  "stars": 12703,
+  "created": "2026-09-30",
+  "what": "Vector drawing"
+ },
+ {
+  "repo": "lnkiai/m3e-canvas",
+  "cat": 5,
+  "stars": 11256,
+  "created": "2026-09-02",
+  "what": "Screen sketches to prompts"
+ },
+ {
+  "repo": "openfilm/openfilm",
+  "cat": 5,
+  "stars": 11092,
+  "created": "2026-10-04",
+  "what": "AI video agent"
+ },
+ {
+  "repo": "Leonxlnx/cinetic",
+  "cat": 5,
+  "stars": 10206,
+  "created": "2026-09-28",
+  "what": "Motion design from code"
+ },
+ {
+  "repo": "wrong-nebula/sculta",
+  "cat": 6,
+  "stars": 35986,
+  "created": "2026-12-02",
+  "what": "3D modeling engine for agents",
+  "pick": true
+ },
+ {
+  "repo": "Droid-Deck/DroidDeck",
+  "cat": 6,
+  "stars": 25551,
+  "created": "2026-09-24",
+  "what": "SteamOS experience on Android"
+ },
+ {
+  "repo": "tangency-labs/solidcraft",
+  "cat": 6,
+  "stars": 22579,
+  "created": "2026-10-07",
+  "what": "Free CAD for parts with exact sizes",
+  "pick": true
+ },
+ {
+  "repo": "patch-gg/pixelfx",
+  "cat": 6,
+  "stars": 13703,
+  "created": "2026-10-30",
+  "what": "Pixel art effects"
+ },
+ {
+  "repo": "rehan-remade/universal-modder",
+  "cat": 6,
+  "stars": 10289,
+  "created": "2026-09-30",
+  "what": "Game modding skills"
+ },
+ {
+  "repo": "storytold/cadcraft",
+  "cat": 6,
+  "stars": 9215,
+  "created": "2026-10-07",
+  "what": "CAD and drafting"
+ },
+ {
+  "repo": "nexu-io/opengame",
+  "cat": 6,
+  "stars": 7462,
+  "created": "2026-11-25",
+  "what": "AI game agent"
+ },
+ {
+  "repo": "EL4CTEO/blender-skills",
+  "cat": 6,
+  "stars": 7095,
+  "created": "2026-10-14",
+  "what": "Blender skills"
+ },
+ {
+  "repo": "azakhary/humanoit",
+  "cat": 6,
+  "stars": 6740,
+  "created": "2026-12-15",
+  "what": "3D character editor",
+  "pick": true
+ },
+ {
+  "repo": "shinyobjectz/raea",
+  "cat": 6,
+  "stars": 6511,
+  "created": "2026-10-18",
+  "what": "3D and video engine"
+ },
+ {
+  "repo": "openai/math",
+  "cat": 7,
+  "stars": 21964,
+  "created": "2026-10-06",
+  "what": "No description",
+  "company": "OpenAI"
+ },
+ {
+  "repo": "xiaoyang111222/cn-math-taxonomy",
+  "cat": 7,
+  "stars": 11445,
+  "created": "2026-10-18",
+  "what": "Math knowledge graph"
+ },
+ {
+  "repo": "elvarofficial/teardown",
+  "cat": 7,
+  "stars": 5391,
+  "created": "2026-10-30",
+  "what": "3D machine simulators"
+ },
+ {
+  "repo": "google/anneal",
+  "cat": 7,
+  "stars": 4813,
+  "created": "2026-11-24",
+  "what": "Proves programs correct",
+  "company": "Google"
+ },
+ {
+  "repo": "ashemag/human-atlas",
+  "cat": 7,
+  "stars": 4758,
+  "created": "2026-09-05",
+  "what": "3D human body you can take apart",
+  "pick": true
+ },
+ {
+  "repo": "academa-labs/manimgx",
+  "cat": 7,
+  "stars": 3135,
+  "created": "2026-10-05",
+  "what": "Math and 3D animations from Python code",
+  "pick": true
+ },
+ {
+  "repo": "openai/NavierStokesAndEuler",
+  "cat": 7,
+  "stars": 2169,
+  "created": "2026-09-08",
+  "what": "Fluid equation proofs",
+  "company": "OpenAI"
+ },
+ {
+  "repo": "anthropics/fermats-last-theorem",
+  "cat": 7,
+  "stars": 1352,
+  "created": "2026-09-04",
+  "what": "No description",
+  "company": "Anthropic"
+ },
+ {
+  "repo": "RosettaCommons/RFD4-Proteina",
+  "cat": 7,
+  "stars": 670,
+  "created": "2026-09-25",
+  "what": "Designs molecules"
+ },
+ {
+  "repo": "PacesaLab/BindCraft2",
+  "cat": 7,
+  "stars": 498,
+  "created": "2026-09-13",
+  "what": "Designs protein binders"
+ },
+ {
+  "repo": "Lee-xeo/Claude-Cage",
+  "cat": 3,
+  "stars": 12342,
+  "created": "2026-10-31",
+  "what": "Runs Claude Code in a virtual machine to get past Anthropic's account checks",
+  "pick": true
+ },
+ {
+  "repo": "gary23w/f-ck_data_brokers",
+  "cat": 8,
+  "stars": 11344,
+  "created": "2026-11-26",
+  "what": "Data deletion requests"
+ },
+ {
+  "repo": "Eynnzerr/TelemetryCleaner",
+  "cat": 8,
+  "stars": 11084,
+  "created": "2026-11-11",
+  "what": "Removes phone tracking"
+ },
+ {
+  "repo": "anthropics/oss-scanner",
+  "cat": 8,
+  "stars": 2047,
+  "created": "2026-10-08",
+  "what": "No description",
+  "company": "Anthropic"
+ },
+ {
+  "repo": "huggingface/safeagents",
+  "cat": 8,
+  "stars": 470,
+  "created": "2026-10-28",
+  "what": "Runs agents more safely",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "aws/credential-daemon",
+  "cat": 8,
+  "stars": 216,
+  "created": "2026-10-23",
+  "what": "Encrypted credentials",
+  "company": "Amazon"
+ },
+ {
+  "repo": "aws/policy-visualizer",
+  "cat": 8,
+  "stars": 117,
+  "created": "2026-11-20",
+  "what": "Shows access rules",
+  "company": "Amazon"
+ },
+ {
+  "repo": "eternity4719/HowToLiveBetter",
+  "cat": 9,
+  "stars": 79903,
+  "created": "2026-09-07",
+  "what": "Life guide with sources"
+ },
+ {
+  "repo": "amosblomqvist/learnharness",
+  "cat": 9,
+  "stars": 18885,
+  "created": "2026-10-16",
+  "what": "Agent for hard subjects"
+ },
+ {
+  "repo": "cdyforever/how-to-live-better",
+  "cat": 9,
+  "stars": 15657,
+  "created": "2026-09-18",
+  "what": "Offline guide reader"
+ },
+ {
+  "repo": "github/copilot-app-for-beginners",
+  "cat": 9,
+  "stars": 217,
+  "created": "2026-09-08",
+  "what": "Beginner course",
+  "company": "GitHub"
+ },
+ {
+  "repo": "KKKKhazix/AIHOT",
+  "cat": 10,
+  "stars": 12444,
+  "created": "2026-09-28",
+  "what": "Finds hot topics",
+  "pick": true
+ },
+ {
+  "repo": "ScrapeCreators/social-media-research-skills",
+  "cat": 10,
+  "stars": 9973,
+  "created": "2026-06-06",
+  "what": "Social media research: standout posts and trends"
+ },
+ {
+  "repo": "ZJU-REAL/Easel",
+  "cat": 10,
+  "stars": 5538,
+  "created": "2026-08-28",
+  "what": "Agent that creates, publishes and analyzes social content"
+ },
+ {
+  "repo": "cporter202/social-media-scraping-apis",
+  "cat": 10,
+  "stars": 3044,
+  "created": "2026-01-20",
+  "what": "List of social media scraping services and tools"
+ },
+ {
+  "repo": "brightbeanxyz/brightbean-studio",
+  "cat": 10,
+  "stars": 2749,
+  "created": "2026-03-25",
+  "what": "Self-hosted social media manager and scheduler"
+ },
+ {
+  "repo": "trypostit/trypost",
+  "cat": 10,
+  "stars": 1727,
+  "created": "2026-01-17",
+  "what": "Post scheduler for AI agents"
+ },
+ {
+  "repo": "blacktwist/social-media-skills",
+  "cat": 10,
+  "stars": 718,
+  "created": "2026-03-20",
+  "what": "Content strategy and analysis for text platforms"
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "cat": 10,
+  "stars": 652,
+  "created": "2026-07-16",
+  "what": "106 social media skills for AI agents"
+ },
+ {
+  "repo": "gitroomhq/postiz-agent",
+  "cat": 10,
+  "stars": 629,
+  "created": "2026-02-14",
+  "what": "Lets AI agents schedule social posts"
+ },
+ {
+  "repo": "Anakin-Inc/anakin",
+  "cat": 11,
+  "stars": 3734,
+  "created": "2026-03-17",
+  "what": "Turns web pages into clean text or data"
+ },
+ {
+  "repo": "Mahanaicoach/google-maps-scraper-kit",
+  "cat": 11,
+  "stars": 2891,
+  "created": "2026-06-21",
+  "what": "Collects business contacts from Google Maps"
+ },
+ {
+  "repo": "fastcrw/crw",
+  "cat": 11,
+  "stars": 1409,
+  "created": "2026-03-02",
+  "what": "Fast web scraper and crawler"
+ },
+ {
+  "repo": "ScrapingBee/ai-web-scraper",
+  "cat": 11,
+  "stars": 1410,
+  "created": "2026-03-12",
+  "what": "AI scraping service that returns structured data"
+ },
+ {
+  "repo": "ythx-101/x-tweet-fetcher",
+  "cat": 11,
+  "stars": 1036,
+  "created": "2026-02-14",
+  "what": "Fetches X posts without login"
+ },
+ {
+  "repo": "gee-fox/geefox",
+  "cat": 11,
+  "stars": 655,
+  "created": "2026-11-30",
+  "what": "Scraper without code",
+  "pick": true
+ },
+ {
+  "repo": "ScrapingBee/google-reviews-scraper",
+  "cat": 11,
+  "stars": 600,
+  "created": "2026-02-19",
+  "what": "Collects Google Maps reviews and ratings"
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "cat": 12,
+  "stars": 67815,
+  "created": "2026-01-15",
+  "what": "Marketing skills: copy, SEO, conversion, analytics"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "cat": 12,
+  "stars": 10121,
+  "created": "2026-01-21",
+  "what": "Marketing skills with Google and Meta Ads connections"
+ },
+ {
+  "repo": "ParthJadhav/app-store-screenshots",
+  "cat": 12,
+  "stars": 8351,
+  "created": "2026-03-07",
+  "what": "Makes app store screenshots"
+ },
+ {
+  "repo": "Jakeschincariol/founder-skill",
+  "cat": 12,
+  "stars": 6991,
+  "created": "2026-10-07",
+  "what": "Tests a business idea before launch"
+ },
+ {
+  "repo": "nowork-studio/notfair-plugin",
+  "cat": 12,
+  "stars": 4431,
+  "created": "2026-03-27",
+  "what": "SEO and marketing skills"
+ },
+ {
+  "repo": "ericosiu/ai-marketing-skills",
+  "cat": 12,
+  "stars": 3984,
+  "created": "2026-03-28",
+  "what": "Growth, sales, content and SEO skills"
+ },
+ {
+  "repo": "AgriciDaniel/claude-blog",
+  "cat": 12,
+  "stars": 3184,
+  "created": "2026-02-17",
+  "what": "Writes and scores blog posts"
+ },
+ {
+  "repo": "zubair-trabzada/ai-marketing-claude",
+  "cat": 12,
+  "stars": 3059,
+  "created": "2026-03-02",
+  "what": "Audits, copy, email, ads and reports"
+ },
+ {
+  "repo": "appeeky/aso-skills",
+  "cat": 12,
+  "stars": 2447,
+  "created": "2026-02-27",
+  "what": "Improves app store ranking"
+ },
+ {
+  "repo": "elvisun/newsjack",
+  "cat": 12,
+  "stars": 1764,
+  "created": "2026-05-19",
+  "what": "Public relations skills"
+ },
+ {
+  "repo": "dansugc/reverse-engineer-marketing",
+  "cat": 12,
+  "stars": 1678,
+  "created": "2026-10-18",
+  "what": "Explains a competitor's marketing",
+  "pick": true
+ },
+ {
+  "repo": "warmbly/warmbly",
+  "cat": 12,
+  "stars": 1286,
+  "created": "2026-01-17",
+  "what": "Business cold email outreach"
+ },
+ {
+  "repo": "boringmarketer/boring-marketing-skills",
+  "cat": 12,
+  "stars": 1116,
+  "created": "2026-11-16",
+  "what": "32 marketing skills",
+  "pick": true
+ },
+ {
+  "repo": "liyupi/ai-promo-video-maker",
+  "cat": 12,
+  "stars": 558,
+  "created": "2026-10-09",
+  "what": "Turns a product name or link into a promo video"
+ },
+ {
+  "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+  "cat": 13,
+  "stars": 1839,
+  "created": "2026-04-15",
+  "what": "Product image design and sales text"
+ },
+ {
+  "repo": "nexscope-ai/eCommerce-Skills",
+  "cat": 13,
+  "stars": 1815,
+  "created": "2026-03-18",
+  "what": "Skills for online sellers"
+ },
+ {
+  "repo": "xixihhhh/clipforge",
+  "cat": 13,
+  "stars": 1737,
+  "created": "2026-03-23",
+  "what": "Makes short product videos"
+ },
+ {
+  "repo": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+  "cat": 13,
+  "stars": 1665,
+  "created": "2026-10-13",
+  "what": "Selling abroad workflows, in Chinese",
+  "pick": true
+ },
+ {
+  "repo": "filtalgo/Filtmall-Shopping-Skill",
+  "cat": 13,
+  "stars": 1109,
+  "created": "2026-05-28",
+  "what": "Shopping agent: prices, checkout, after-sales"
+ },
+ {
+  "repo": "nexscope-ai/Amazon-Skills",
+  "cat": 13,
+  "stars": 976,
+  "created": "2026-03-10",
+  "what": "Skills for Amazon sellers"
+ },
+ {
+  "repo": "Shopify/Shopify-AI-Toolkit",
+  "cat": 13,
+  "stars": 677,
+  "created": "2026-04-01",
+  "what": "Shopify plugins for AI coding tools"
+ },
+ {
+  "repo": "wzj177/ecommerce-image-suite",
+  "cat": 13,
+  "stars": 520,
+  "created": "2026-04-24",
+  "what": "Makes sets of product images"
+ },
+ {
+  "repo": "xjli360/sealeap-amazon-skills",
+  "cat": 13,
+  "stars": 501,
+  "created": "2026-08-21",
+  "what": "Amazon research, listings and ads"
+ },
+ {
+  "repo": "bighadj22/Wocart",
+  "cat": 13,
+  "stars": 447,
+  "created": "2026-08-20",
+  "what": "Online shop with cash on delivery, for Algeria"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/shopify-mcp",
+  "cat": 13,
+  "stars": 269,
+  "created": "2026-12-03",
+  "what": "Studies Shopify orders and products",
+  "pick": true
+ },
+ {
+  "repo": "xianyu110/ecommerce-image-skills",
+  "cat": 13,
+  "stars": 248,
+  "created": "2026-10-04",
+  "what": "Product photos and cover images"
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "cat": 10,
+  "stars": 86737,
+  "created": "2026-01-23",
+  "what": "Searches Reddit, X, YouTube, TikTok and more on a topic"
+ },
+ {
+  "repo": "everyinfra/everyinfra-agent-plugins",
+  "cat": 11,
+  "stars": 2108,
+  "created": "2026-09-01",
+  "what": "Data from social and shop sites",
+  "pick": true
+ },
+ {
+  "repo": "zarazhangrui/youtube-digest",
+  "cat": 10,
+  "stars": 1903,
+  "created": "2026-03-13",
+  "what": "Turns YouTube videos into transcripts and notes"
+ },
+ {
+  "repo": "ZeroPointRepo/youtube-skills",
+  "cat": 10,
+  "stars": 1291,
+  "created": "2026-02-01",
+  "what": "YouTube transcripts, search and channel browsing"
+ },
+ {
+  "repo": "clipy-recorder/video-to-markdown",
+  "cat": 10,
+  "stars": 770,
+  "created": "2026-12-06",
+  "what": "Turns videos into text",
+  "pick": true
+ },
+ {
+  "repo": "JimmySadek/video-fetcher-to-markdown",
+  "cat": 10,
+  "stars": 562,
+  "created": "2026-03-04",
+  "what": "Turns video links into notes with transcripts"
+ },
+ {
+  "repo": "ScrapingBee/youtube-scraper-api",
+  "cat": 11,
+  "stars": 188,
+  "created": "2026-06-17",
+  "what": "Collects YouTube videos, comments and transcripts"
+ },
+ {
+  "repo": "guimatheus92/mcp-video-analyzer",
+  "cat": 10,
+  "stars": 154,
+  "created": "2026-03-09",
+  "what": "Extracts transcripts, key frames and on-screen text"
+ },
+ {
+  "repo": "cv-cat/catbus",
+  "cat": 11,
+  "stars": 737,
+  "created": "2026-09-27",
+  "what": "Command-line scraper for several social platforms"
+ },
+ {
+  "repo": "pbeenigg/LittleCrawler",
+  "cat": 11,
+  "stars": 768,
+  "created": "2026-01-07",
+  "what": "Collects public pages from Chinese platforms"
+ },
+ {
+  "repo": "vakra-dev/reader",
+  "cat": 11,
+  "stars": 587,
+  "created": "2026-01-07",
+  "what": "Turns web pages into text for AI agents"
+ },
+ {
+  "repo": "irinabuht12-oss/google-ads-meta-ads-mcp",
+  "cat": 14,
+  "stars": 9828,
+  "created": "2026-04-06",
+  "what": "Connects AI to Google Ads, Meta Ads and analytics"
+ },
+ {
+  "repo": "mathiaschu/meta-ads-analyzer",
+  "cat": 14,
+  "stars": 484,
+  "created": "2026-02-26",
+  "what": "Analyzes Meta ad results"
+ },
+ {
+  "repo": "TheMattBerman/meta-ads-kit",
+  "cat": 14,
+  "stars": 371,
+  "created": "2026-02-23",
+  "what": "Summarizes your Meta Ads Manager data"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/meta-ads-skills",
+  "cat": 14,
+  "stars": 279,
+  "created": "2026-12-03",
+  "what": "Meta ad audits and tests",
+  "pick": true
+ },
+ {
+  "repo": "dgtldept/claude-marketing",
+  "cat": 12,
+  "stars": 272,
+  "created": "2026-02-09",
+  "what": "57 skills for marketers"
+ },
+ {
+  "repo": "langchain-ai/paid-media-agent",
+  "cat": 14,
+  "stars": 153,
+  "created": "2026-09-11",
+  "what": "Manages paid ads",
+  "pick": true
+ },
+ {
+  "repo": "promisingcoder/MetaAdsCollector",
+  "cat": 14,
+  "stars": 139,
+  "created": "2026-01-25",
+  "what": "Collects ads from the public Meta Ad Library"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/meta-ad-library-mcp",
+  "cat": 14,
+  "stars": 139,
+  "created": "2026-12-03",
+  "what": "Compares ads saved from the Meta Ad Library"
+ },
+ {
+  "repo": "ScrapeAtlas/social-media-agent-skills",
+  "cat": 10,
+  "stars": 127,
+  "created": "2026-11-04",
+  "what": "Social media research skills"
+ },
+ {
+  "repo": "athm793/meta-ads-scraper",
+  "cat": 14,
+  "stars": 81,
+  "created": "2026-06-22",
+  "what": "Meta Ad Library research and saved ad examples"
+ },
+ {
+  "repo": "mrpaidsocial/Meta-Ads-Spy-Claude-Code-Airtable",
+  "cat": 14,
+  "stars": 67,
+  "created": "2026-04-10",
+  "what": "Saves competitor Meta ads into Airtable"
+ },
+ {
+  "repo": "AgriciDaniel/claude-seo",
+  "cat": 15,
+  "stars": 36589,
+  "created": "2026-02-07",
+  "what": "SEO checks and advice inside Claude Code"
+ },
+ {
+  "repo": "every-app/open-seo",
+  "cat": 15,
+  "stars": 31170,
+  "created": "2026-02-27",
+  "what": "Open alternative to Semrush and Ahrefs"
+ },
+ {
+  "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "cat": 15,
+  "stars": 13097,
+  "created": "2026-08-29",
+  "what": "SEO audits, keywords and rank tracking"
+ },
+ {
+  "repo": "zubair-trabzada/geo-seo-claude",
+  "cat": 15,
+  "stars": 12445,
+  "created": "2026-02-18",
+  "what": "Visibility in AI answers and search"
+ },
+ {
+  "repo": "yaojingang/GEOFlow",
+  "cat": 15,
+  "stars": 4335,
+  "created": "2026-04-13",
+  "what": "Content publishing for AI search visibility"
+ },
+ {
+  "repo": "Illyism/seo-skills",
+  "cat": 15,
+  "stars": 2670,
+  "created": "2026-06-10",
+  "what": "32 SEO skills"
+ },
+ {
+  "repo": "everyinfra/seo-skills",
+  "cat": 15,
+  "stars": 2017,
+  "created": "2026-09-28",
+  "what": "SEO and AI search skill",
+  "pick": true
+ },
+ {
+  "repo": "tsingyuai/growth-lab",
+  "cat": 12,
+  "stars": 1922,
+  "created": "2026-07-24",
+  "what": "Researches markets and runs campaigns"
+ },
+ {
+  "repo": "Auriti-Labs/geo-optimizer-skill",
+  "cat": 15,
+  "stars": 1537,
+  "created": "2026-02-18",
+  "what": "Audits a site for AI search"
+ },
+ {
+  "repo": "tigerless-labs/seo-ops",
+  "cat": 15,
+  "stars": 992,
+  "created": "2026-08-25",
+  "what": "Repeatable SEO checks"
+ },
+ {
+  "repo": "crawlseo/crawlseo",
+  "cat": 15,
+  "stars": 751,
+  "created": "2026-04-06",
+  "what": "Self-hosted SEO and AI visibility monitoring"
+ },
+ {
+  "repo": "Affitor/affiliate-skills",
+  "cat": 16,
+  "stars": 873,
+  "created": "2026-03-15",
+  "what": "50 affiliate marketing skills",
+  "pick": true
+ },
+ {
+  "repo": "superjack2050/1688-cli",
+  "cat": 16,
+  "stars": 175,
+  "created": "2026-05-12",
+  "what": "Finds and checks suppliers on 1688"
+ },
+ {
+  "repo": "bhottu/cultiv-tiktok-ai-affiliate-platform",
+  "cat": 16,
+  "stars": 104,
+  "created": "2026-11-24",
+  "what": "TikTok Shop affiliate research and content"
+ },
+ {
+  "repo": "southernspark-nfxh/aliexpress-auto-listing-skill",
+  "cat": 16,
+  "stars": 51,
+  "created": "2026-06-16",
+  "what": "Lists 1688 products on AliExpress"
+ },
+ {
+  "repo": "Jakeschincariol/ecom-skill",
+  "cat": 16,
+  "stars": 45,
+  "created": "2026-12-06",
+  "what": "Studies viral online stores",
+  "pick": true
+ },
+ {
+  "repo": "malikad778/nexus-inventory",
+  "cat": 16,
+  "stars": 32,
+  "created": "2026-02-19",
+  "what": "Keeps stock in step across sales channels"
+ },
+ {
+  "repo": "TommySun630/awesome-tiktok-shop",
+  "cat": 16,
+  "stars": 24,
+  "created": "2026-06-27",
+  "what": "Resource list for TikTok Shop sellers"
+ },
+ {
+  "repo": "dsers/dsers-mcp-server",
+  "cat": 16,
+  "stars": 23,
+  "created": "2026-04-28",
+  "what": "AI connection for the DSers dropshipping app"
+ },
+ {
+  "repo": "crevideo/crevideo-reach",
+  "cat": 16,
+  "stars": 13,
+  "created": "2026-06-03",
+  "what": "TikTok Shop affiliate outreach"
+ },
+ {
+  "repo": "zach22-1999/amazon-skills",
+  "cat": 13,
+  "stars": 286,
+  "created": "2026-04-09",
+  "what": "Amazon listing and ad analysis"
+ },
+ {
+  "repo": "Umair706/amazon-omniscient",
+  "cat": 13,
+  "stars": 65,
+  "created": "2026-03-15",
+  "what": "Amazon sales rank and competitor research"
+ },
+ {
+  "repo": "mattpocock/skills",
+  "cat": 2,
+  "stars": 355342,
+  "created": "2026-02-03",
+  "what": "Engineering skills for coding agents",
+  "lang": "Shell",
+  "classic": true
+ },
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "cat": 2,
+  "stars": 132397,
+  "created": "2026-02-19",
+  "what": "Gives coding agents better design taste",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "cat": 2,
+  "stars": 128235,
+  "created": "2026-04-04",
+  "what": "Shortens agent answers and tool output",
+  "lang": "Go",
+  "classic": true
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "cat": 2,
+  "stars": 126256,
+  "created": "2026-02-15",
+  "what": "Professional engineering skills"
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "cat": 2,
+  "stars": 113351,
+  "created": "2026-04-15",
+  "what": "Turns ideas or code into diagrams"
+ },
+ {
+  "repo": "blader/humanizer",
+  "cat": 2,
+  "stars": 83525,
+  "created": "2026-01-18",
+  "what": "Removes signs of AI writing"
+ },
+ {
+  "repo": "obsidianmd/obsidian-skills",
+  "cat": 2,
+  "stars": 59634,
+  "created": "2026-01-02",
+  "what": "Teaches agents to use Obsidian notes"
+ },
+ {
+  "repo": "affaan-m/ECC",
+  "cat": 17,
+  "stars": 326725,
+  "created": "2026-01-18",
+  "what": "Adds skills, memory and safety to coding agents",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "tinyhumansai/openhuman",
+  "cat": 17,
+  "stars": 43285,
+  "created": "2026-02-18",
+  "what": "Runs many agents on small servers"
+ },
+ {
+  "repo": "nanocoai/nanoclaw",
+  "cat": 17,
+  "stars": 31337,
+  "created": "2026-01-31",
+  "what": "Personal assistant reachable from chat apps"
+ },
+ {
+  "repo": "xai-org/grok-build",
+  "cat": 17,
+  "stars": 28371,
+  "created": "2026-07-14",
+  "what": "Coding agent for the terminal"
+ },
+ {
+  "repo": "walkinglabs/learn-harness-engineering",
+  "cat": 17,
+  "stars": 27465,
+  "created": "2026-03-29",
+  "what": "Beginner course on harnesses"
+ },
+ {
+  "repo": "1jehuang/jcode",
+  "cat": 17,
+  "stars": 23686,
+  "created": "2026-01-05",
+  "what": "Harness for many coding agents at once"
+ },
+ {
+  "repo": "dataelement/dsh-desktop",
+  "cat": 17,
+  "stars": 21047,
+  "created": "2026-08-13",
+  "what": "Desktop app for DeepSeek Harness"
+ },
+ {
+  "repo": "multica-ai/multica",
+  "cat": 17,
+  "stars": 61341,
+  "created": "2026-01-13",
+  "what": "Shared team board for coding agents"
+ },
+ {
+  "repo": "HKUDS/nanobot",
+  "cat": 17,
+  "stars": 50932,
+  "created": "2026-02-01",
+  "what": "Small personal agent"
+ },
+ {
+  "repo": "DeusData/codebase-memory-mcp",
+  "cat": 18,
+  "stars": 50269,
+  "created": "2026-02-24",
+  "what": "Map of your code and documents for agents"
+ },
+ {
+  "repo": "rohitg00/agentmemory",
+  "cat": 18,
+  "stars": 31057,
+  "created": "2026-02-25",
+  "what": "Lasting memory for coding agents"
+ },
+ {
+  "repo": "TencentCloud/TencentDB-Agent-Memory",
+  "cat": 18,
+  "stars": 31620,
+  "created": "2026-04-07",
+  "what": "Shared team memory from chats and documents"
+ },
+ {
+  "repo": "akitaonrails/ai-memory",
+  "cat": 18,
+  "stars": 17242,
+  "created": "2026-05-21",
+  "what": "Long-term memory across coding tools"
+ },
+ {
+  "repo": "AgriciDaniel/claude-obsidian",
+  "cat": 18,
+  "stars": 17283,
+  "created": "2026-04-07",
+  "what": "Self-organizing second brain"
+ },
+ {
+  "repo": "volcengine/OpenViking",
+  "cat": 19,
+  "stars": 43966,
+  "created": "2026-01-05",
+  "what": "Database for agent memory, documents and skills"
+ },
+ {
+  "repo": "t8y2/dbx",
+  "cat": 19,
+  "stars": 34303,
+  "created": "2026-04-29",
+  "what": "One app to manage 100+ kinds of database"
+ },
+ {
+  "repo": "xerj-org/xerj",
+  "cat": 19,
+  "stars": 28030,
+  "created": "2026-06-30",
+  "what": "Searches code, documents and logs"
+ },
+ {
+  "repo": "hydra-db/hydradb",
+  "cat": 19,
+  "stars": 13156,
+  "created": "2026-07-03",
+  "what": "Fast graph database"
+ },
+ {
+  "repo": "malisper/pgrust",
+  "cat": 19,
+  "stars": 6901,
+  "created": "2026-04-20",
+  "what": "PostgreSQL rewritten in Rust"
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "cat": 19,
+  "stars": 163927,
+  "created": "2026-04-03",
+  "what": "Turns code and documents into a knowledge map",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "KnowifyLab/Understand-Anything",
+  "cat": 19,
+  "stars": 97380,
+  "created": "2026-03-15",
+  "what": "Searchable map of how code works"
+ },
+ {
+  "repo": "RyanCodrai/turbovec",
+  "cat": 19,
+  "stars": 17602,
+  "created": "2026-03-26",
+  "what": "Fast search by meaning (vectors)"
+ },
+ {
+  "repo": "nashsu/llm_wiki",
+  "cat": 19,
+  "stars": 22403,
+  "created": "2026-04-08",
+  "what": "Builds a wiki from your documents"
+ },
+ {
+  "repo": "vercel-labs/agent-browser",
+  "cat": 20,
+  "stars": 56696,
+  "created": "2026-01-11",
+  "what": "Lets agents use a web browser"
+ },
+ {
+  "repo": "jackwener/OpenCLI",
+  "cat": 20,
+  "stars": 33726,
+  "created": "2026-03-14",
+  "what": "Turns websites into commands for agents"
+ },
+ {
+  "repo": "Tencent/BrowserSkill",
+  "cat": 20,
+  "stars": 11188,
+  "created": "2026-06-22",
+  "what": "Lets agents use your signed-in browser"
+ },
+ {
+  "repo": "KKKKhazix/agent-autoloop",
+  "cat": 20,
+  "stars": 7572,
+  "created": "2026-11-03",
+  "what": "Runs tasks alone, asks only when unsure"
+ },
+ {
+  "repo": "Forward-Future/loopy",
+  "cat": 20,
+  "stars": 3298,
+  "created": "2026-06-12",
+  "what": "Reusable work loops for agents"
+ },
+ {
+  "repo": "n8n-io/nod",
+  "cat": 20,
+  "stars": 7916,
+  "created": "2026-09-25",
+  "what": "Personal agent from n8n, with its own browser",
+  "pick": true
+ },
+ {
+  "repo": "TencentCloud/CubeSandbox",
+  "cat": 21,
+  "stars": 13703,
+  "created": "2026-04-10",
+  "what": "Isolated computer to run agents safely"
+ },
+ {
+  "repo": "mattpocock/sandcastle",
+  "cat": 21,
+  "stars": 9626,
+  "created": "2026-03-17",
+  "what": "Runs coding agents in isolation"
+ },
+ {
+  "repo": "nolabs-ai/nono",
+  "cat": 21,
+  "stars": 5544,
+  "created": "2026-01-31",
+  "what": "Limits what an agent can touch"
+ },
+ {
+  "repo": "microsoft/agent-governance-toolkit",
+  "cat": 21,
+  "stars": 6843,
+  "created": "2026-03-02",
+  "what": "Rules and identity for agents"
+ },
+ {
+  "repo": "Dicklesworthstone/destructive_command_guard",
+  "cat": 21,
+  "stars": 6457,
+  "created": "2026-01-07",
+  "what": "Blocks dangerous commands"
+ },
+ {
+  "repo": "cloudflare/security-audit-skill",
+  "cat": 21,
+  "stars": 89622,
+  "created": "2026-06-18",
+  "what": "Skill that audits code for security"
+ },
+ {
+  "repo": "QwenLM/Qwen3-TTS",
+  "cat": 22,
+  "stars": 15374,
+  "created": "2026-01-21",
+  "what": "Turns text into speech, with voice cloning"
+ },
+ {
+  "repo": "OpenMOSS/MOSS-TTS",
+  "cat": 22,
+  "stars": 4481,
+  "created": "2026-02-07",
+  "what": "Long speech and dialogue"
+ },
+ {
+  "repo": "matthartman/ghost-pepper",
+  "cat": 22,
+  "stars": 3240,
+  "created": "2026-03-20",
+  "what": "Private speech-to-text on Mac"
+ },
+ {
+  "repo": "wquguru/cicada",
+  "cat": 22,
+  "stars": 4835,
+  "created": "2026-11-01",
+  "what": "Live subtitles, interpreting and meeting notes"
+ },
+ {
+  "repo": "wxyhgk/retain-pdf",
+  "cat": 22,
+  "stars": 2800,
+  "created": "2026-03-29",
+  "what": "Translates PDFs and keeps the layout"
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "cat": 23,
+  "stars": 113118,
+  "created": "2026-04-28",
+  "what": "AI design workspace"
+ },
+ {
+  "repo": "CoreBunch/Instatic",
+  "cat": 23,
+  "stars": 9228,
+  "created": "2026-04-30",
+  "what": "Self-hosted website editor"
+ },
+ {
+  "repo": "nateherkai/scroll-craft",
+  "cat": 23,
+  "stars": 6637,
+  "created": "2026-08-22",
+  "what": "Builds scroll-driven websites"
+ },
+ {
+  "repo": "Manavarya09/design-extract",
+  "cat": 23,
+  "stars": 5382,
+  "created": "2026-04-15",
+  "what": "Reads a website's colours and fonts"
+ },
+ {
+  "repo": "mikehasa/golive-skill",
+  "cat": 23,
+  "stars": 1725,
+  "created": "2026-09-23",
+  "what": "Puts your product online",
+  "pick": true
+ },
+ {
+  "repo": "a7s-AI/a7s-builder",
+  "cat": 24,
+  "stars": 812,
+  "created": "2026-12-14",
+  "what": "Builds web apps with payments",
+  "pick": true
+ },
+ {
+  "repo": "xiaodou-official/xiaodou-open-platform",
+  "cat": 24,
+  "stars": 737,
+  "created": "2026-09-27",
+  "what": "Takes Alipay and WeChat payments"
+ },
+ {
+  "repo": "youpi-pg/YouPI-PG",
+  "cat": 24,
+  "stars": 3368,
+  "created": "2026-09-19",
+  "what": "Payments for India only",
+  "pick": true
+ },
+ {
+  "repo": "EL4CTEO/fast-anything",
+  "cat": 25,
+  "stars": 8194,
+  "created": "2026-11-21",
+  "what": "Finds slow code and tests fixes",
+  "pick": true
+ },
+ {
+  "repo": "pierridotite/mobile-agent-testers",
+  "cat": 25,
+  "stars": 5252,
+  "created": "2026-11-16",
+  "what": "AI testers for phone apps",
+  "pick": true
+ },
+ {
+  "repo": "alibaba/open-code-review",
+  "cat": 25,
+  "stars": 59924,
+  "created": "2026-05-18",
+  "what": "Reviews code line by line"
+ },
+ {
+  "repo": "Tracer-Cloud/opensre",
+  "cat": 26,
+  "stars": 18448,
+  "created": "2026-01-13",
+  "what": "Agent that helps keep services running"
+ },
+ {
+  "repo": "getagentseal/codeburn",
+  "cat": 26,
+  "stars": 12162,
+  "created": "2026-04-13",
+  "what": "Tracks what AI coding costs"
+ },
+ {
+  "repo": "FailproofAI/failproofai",
+  "cat": 26,
+  "stars": 10568,
+  "created": "2026-04-06",
+  "what": "Watches agents and enforces rules"
+ },
+ {
+  "repo": "Pouzor/homelable",
+  "cat": 26,
+  "stars": 6026,
+  "created": "2026-03-06",
+  "what": "Live status map of your own machines"
+ },
+ {
+  "repo": "kingcharleslzy-ai/dsh-purge",
+  "cat": 27,
+  "stars": 21084,
+  "created": "2026-10-16",
+  "what": "Backup and rollback, DeepSeek Harness only"
+ },
+ {
+  "repo": "ovexro/dockpanel",
+  "cat": 27,
+  "stars": 1106,
+  "created": "2026-03-23",
+  "what": "Server panel with backups",
+  "pick": true
+ },
+ {
+  "repo": "Appllama/appllama-skills",
+  "cat": 28,
+  "stars": 6393,
+  "created": "2026-08-13",
+  "what": "Designs mobile app screens"
+ },
+ {
+  "repo": "callstack/agent-device",
+  "cat": 28,
+  "stars": 5852,
+  "created": "2026-01-30",
+  "what": "Lets agents control phone and desktop apps"
+ },
+ {
+  "repo": "obsidianmd/pele",
+  "cat": 29,
+  "stars": 5104,
+  "created": "2026-10-05",
+  "what": "Draws Mermaid diagrams quickly"
+ },
+ {
+  "repo": "larashero3-dotcom/lieflat-charts",
+  "cat": 29,
+  "stars": 7229,
+  "created": "2026-07-16",
+  "what": "Makes interactive charts"
+ },
+ {
+  "repo": "microsoft/flint-chart",
+  "cat": 29,
+  "stars": 4652,
+  "created": "2026-05-13",
+  "what": "Lets agents create clean charts"
+ },
+ {
+  "repo": "tiann/iDroid",
+  "cat": 4,
+  "stars": 18815,
+  "created": "2026-12-09",
+  "what": "Runs iOS apps on Android",
+  "pick": true
+ },
+ {
+  "repo": "LewisOrton/tailremote",
+  "cat": 4,
+  "stars": 13437,
+  "created": "2026-12-02",
+  "what": "Fast remote desktop",
+  "pick": true
+ },
+ {
+  "repo": "HKUDS/Game-Anything",
+  "cat": 9,
+  "stars": 9023,
+  "created": "2026-12-06",
+  "what": "Play games to learn anything",
+  "pick": true,
+  "lab": "University of Hong Kong (HKUDS)",
+  "country": "Hong Kong"
+ },
+ {
+  "repo": "ACE-Music/ACE-Music-V1-Flash",
+  "cat": 22,
+  "stars": 7638,
+  "created": "2026-12-11",
+  "what": "Turns text into songs on your computer",
+  "pick": true
+ },
+ {
+  "repo": "saadkamal/opensky",
+  "cat": 22,
+  "stars": 7383,
+  "created": "2026-12-14",
+  "what": "Control your computer by voice",
+  "pick": true
+ },
+ {
+  "repo": "lymvista/DeskDive",
+  "cat": 20,
+  "stars": 5342,
+  "created": "2026-12-15",
+  "what": "Desktop agent",
+  "pick": true
+ },
+ {
+  "repo": "doorlessai/explainer-video",
+  "cat": 5,
+  "stars": 5335,
+  "created": "2026-12-06",
+  "what": "Styles for explainer videos",
+  "pick": true
+ },
+ {
+  "repo": "openai/mcpfs",
+  "cat": 1,
+  "stars": 4188,
+  "created": "2026-12-01",
+  "what": "File tools for AI (MCP)",
+  "pick": true,
+  "company": "OpenAI"
+ },
+ {
+  "repo": "mrnote-ai/MRNote",
+  "cat": 4,
+  "stars": 4074,
+  "created": "2026-12-02",
+  "what": "Writing, drawing and planning workspace",
+  "pick": true
+ },
+ {
+  "repo": "Misakago/langcore-live2d-studio",
+  "cat": 5,
+  "stars": 3900,
+  "created": "2026-12-09",
+  "what": "Character animation and face capture",
+  "pick": true
+ },
+ {
+  "repo": "anshpay/simbox",
+  "cat": 28,
+  "stars": 3748,
+  "created": "2026-12-08",
+  "what": "Tools to build for Apple and phones",
+  "pick": true
+ },
+ {
+  "repo": "xikhar/pixelcore",
+  "cat": 6,
+  "stars": 3452,
+  "created": "2026-12-04",
+  "what": "Skill for pixel art games",
+  "pick": true
+ },
+ {
+  "repo": "RitOnchain/awesome-free-ai-apis",
+  "cat": 0,
+  "stars": 3350,
+  "created": "2026-12-10",
+  "what": "List of free AI services",
+  "pick": true
+ },
+ {
+  "repo": "Bndrwe/bob",
+  "cat": 6,
+  "stars": 3015,
+  "created": "2026-12-18",
+  "what": "3D engine for agents",
+  "pick": true
+ },
+ {
+  "repo": "wheresryan22/anatomy",
+  "cat": 2,
+  "stars": 32622,
+  "created": "2026-10-08",
+  "what": "Draws how machines work",
+  "pick": true
+ },
+ {
+  "repo": "tigerless-labs/agent-memory",
+  "cat": 18,
+  "stars": 3001,
+  "created": "2026-09-01",
+  "what": "Long-term memory for agents, kept in text files",
+  "pick": true
+ },
+ {
+  "repo": "kividbio/kividb",
+  "cat": 19,
+  "stars": 1118,
+  "created": "2026-10-16",
+  "what": "Fast database that can replace Redis",
+  "pick": true
+ },
+ {
+  "repo": "relatedb/relate",
+  "cat": 19,
+  "stars": 949,
+  "created": "2026-11-04",
+  "what": "Small graph database by Neo4j",
+  "pick": true
+ },
+ {
+  "repo": "perplexityai/SPACE",
+  "cat": 21,
+  "stars": 2205,
+  "created": "2026-10-01",
+  "what": "Safe space to run agent code",
+  "pick": true
+ },
+ {
+  "repo": "davidondrej/cloudroom",
+  "cat": 21,
+  "stars": 2907,
+  "created": "2026-09-17",
+  "what": "Cloud sandboxes for coding agents",
+  "pick": true
+ },
+ {
+  "repo": "replit/datacat",
+  "cat": 26,
+  "stars": 759,
+  "created": "2026-11-17",
+  "what": "Logs, measures and dashboards",
+  "pick": true
+ },
+ {
+  "repo": "CopilotKit/openfuse",
+  "cat": 20,
+  "stars": 6728,
+  "created": "2026-09-15",
+  "what": "Agent with browser, terminal and files (no longer maintained)",
+  "pick": true
+ },
+ {
+  "repo": "goodnight000/api-anything",
+  "cat": 23,
+  "stars": 4639,
+  "created": "2026-09-27",
+  "what": "Turns a website into commands for agents",
+  "pick": true
+ },
+ {
+  "repo": "scrolltide/ai-studio-skill",
+  "cat": 23,
+  "stars": 1802,
+  "created": "2026-11-23",
+  "what": "Builds animated websites",
+  "pick": true
+ },
+ {
+  "repo": "tarpetos/mimvox",
+  "cat": 22,
+  "stars": 2710,
+  "created": "2026-11-12",
+  "what": "Clones your voice and reads text in 70 languages, offline",
+  "pick": true
+ },
+ {
+  "repo": "bilibili/Index-Translate",
+  "cat": 22,
+  "stars": 2322,
+  "created": "2026-09-15",
+  "what": "Translation models, many languages",
+  "pick": true
+ },
+ {
+  "repo": "brianlee0113/hire-your-mck",
+  "cat": 29,
+  "stars": 2133,
+  "created": "2026-11-06",
+  "what": "Presentations with charts and sources",
+  "pick": true
+ },
+ {
+  "repo": "abdiraimov-otabek/dashboard-design-skill",
+  "cat": 29,
+  "stars": 1654,
+  "created": "2026-10-20",
+  "what": "Designs clean dashboards",
+  "pick": true
+ },
+ {
+  "repo": "margelo/nitro-ui",
+  "cat": 28,
+  "stars": 1902,
+  "created": "2026-09-16",
+  "what": "Builds phone apps with React",
+  "pick": true
+ },
+ {
+  "repo": "zhuyansen/new-term-radar",
+  "cat": 15,
+  "stars": 2302,
+  "created": "2026-10-12",
+  "what": "Spots new AI names early",
+  "pick": true
+ },
+ {
+  "repo": "codecrafters-io/build-your-own-x",
+  "cat": 9,
+  "stars": 567886,
+  "created": "2018-05-09",
+  "what": "Learn by rebuilding technologies",
+  "src": "All-time Top 100",
+  "lang": "Markdown",
+  "classic": true
+ },
+ {
+  "repo": "sindresorhus/awesome",
+  "cat": 30,
+  "stars": 548928,
+  "created": "2014-07-11",
+  "what": "Lists on all kinds of topics",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "morluto/rea",
+  "cat": 8,
+  "stars": 507672,
+  "created": "2026-04-14",
+  "what": "Reverse engineering of apps and binaries",
+  "src": "Top 100 of 2026",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "public-apis/public-apis",
+  "cat": 30,
+  "stars": 503453,
+  "created": "2016-03-20",
+  "what": "List of free APIs",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "freeCodeCamp/freeCodeCamp",
+  "cat": 9,
+  "stars": 460022,
+  "created": "2014-12-24",
+  "what": "Free coding curriculum",
+  "src": "All-time Top 100",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "EbookFoundation/free-programming-books",
+  "cat": 9,
+  "stars": 403405,
+  "created": "2013-10-11",
+  "what": "Free programming books",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "openclaw/openclaw",
+  "cat": 1,
+  "stars": 395783,
+  "created": "2025-11-24",
+  "what": "Personal agent that does tasks",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "donnemartin/system-design-primer",
+  "cat": 9,
+  "stars": 379588,
+  "created": "2017-02-26",
+  "what": "Design of large systems",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "nilbuild/developer-roadmap",
+  "cat": 9,
+  "stars": 373439,
+  "created": "2017-03-15",
+  "what": "Roadmaps for developers",
+  "src": "All-time Top 100",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "jwasham/coding-interview-university",
+  "cat": 9,
+  "stars": 365455,
+  "created": "2016-06-06",
+  "what": "Computer science study plan",
+  "src": "All-time Top 100",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "awesome-selfhosted/awesome-selfhosted",
+  "cat": 30,
+  "stars": 344044,
+  "created": "2015-06-01",
+  "what": "Services you can host yourself",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "vinta/awesome-python",
+  "cat": 30,
+  "stars": 338570,
+  "created": "2014-06-27",
+  "what": "Python tools and libraries",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "obra/superpowers",
+  "cat": 2,
+  "stars": 334291,
+  "created": "2025-10-09",
+  "what": "Method for coding agents",
+  "src": "All-time Top 100",
+  "lang": "Shell",
+  "classic": true
+ },
+ {
+  "repo": "deepseek-ai/deepseek-harness",
+  "cat": 1,
+  "stars": 298770,
+  "created": "2026-08-13",
+  "what": "Plugin-based agent harness",
+  "src": "Top 100 of 2026",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "practical-tutorials/project-based-learning",
+  "cat": 9,
+  "stars": 291145,
+  "created": "2017-04-12",
+  "what": "Tutorials built on projects",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "996icu/996.ICU",
+  "cat": 33,
+  "stars": 277243,
+  "created": "2019-03-26",
+  "what": "Campaign about long working hours",
+  "src": "All-time Top 100",
+  "field": "Society",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "NousResearch/hermes-agent",
+  "cat": 1,
+  "stars": 268943,
+  "created": "2025-07-22",
+  "what": "Agent that grows with you",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "trimstray/the-book-of-secret-knowledge",
+  "cat": 30,
+  "stars": 264265,
+  "created": "2018-06-23",
+  "what": "Manuals and cheat sheets",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "torvalds/linux",
+  "cat": 3,
+  "stars": 257621,
+  "created": "2011-09-04",
+  "what": "The Linux kernel",
+  "src": "All-time Top 100",
+  "field": "Systems",
+  "lang": "C",
+  "classic": true
+ },
+ {
+  "repo": "react/react",
+  "cat": 23,
+  "stars": 252496,
+  "created": "2013-05-24",
+  "what": "Builds web interfaces",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "multica-ai/andrej-karpathy-skills",
+  "cat": 2,
+  "stars": 242644,
+  "created": "2026-01-27",
+  "what": "Instruction file to improve Claude Code",
+  "src": "Top 100 of 2026",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "anomalyco/opencode",
+  "cat": 1,
+  "stars": 231581,
+  "created": "2025-04-30",
+  "what": "Open source coding agent",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "TheAlgorithms/Python",
+  "cat": 7,
+  "stars": 226678,
+  "created": "2016-07-16",
+  "what": "Algorithms in Python",
+  "src": "All-time Top 100",
+  "field": "Math and algorithms",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "DietrichGebert/ponytail",
+  "cat": 2,
+  "stars": 218202,
+  "created": "2026-06-12",
+  "what": "Makes agents prefer the simplest solution",
+  "src": "Top 100 of 2026",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "firecrawl/firecrawl",
+  "cat": 1,
+  "stars": 217875,
+  "created": "2024-04-15",
+  "what": "Web data for agents",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "yt-dlp/yt-dlp",
+  "cat": 5,
+  "stars": 213612,
+  "created": "2020-10-26",
+  "what": "Downloads audio and video",
+  "src": "All-time Top 100",
+  "field": "Media",
+  "lang": "Python",
+  "classic": true,
+  "caution": "Check legal use"
+ },
+ {
+  "repo": "n8n-io/n8n",
+  "cat": 33,
+  "stars": 213386,
+  "created": "2019-06-22",
+  "what": "Automates workflows",
+  "src": "All-time Top 100",
+  "field": "Automation",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "ossu/computer-science",
+  "cat": 9,
+  "stars": 212338,
+  "created": "2014-05-04",
+  "what": "Free computer science studies",
+  "src": "All-time Top 100",
+  "lang": "HTML",
+  "classic": true
+ },
+ {
+  "repo": "vuejs/vue",
+  "cat": 23,
+  "stars": 211920,
+  "created": "2013-07-29",
+  "what": "Vue 2, the older version",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "DigitalPlatDev/FreeDomain",
+  "cat": 23,
+  "stars": 210385,
+  "created": "2024-05-30",
+  "what": "Free domain registration",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "Markdown",
+  "classic": true
+ },
+ {
+  "repo": "anthropics/skills",
+  "cat": 2,
+  "stars": 205416,
+  "created": "2025-09-22",
+  "what": "Official agent skills",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "stablyai/orca",
+  "cat": 1,
+  "stars": 204537,
+  "created": "2026-03-17",
+  "what": "Runs fleets of agents on your subscriptions",
+  "src": "Top 100 of 2026",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "massgravel/Microsoft-Activation-Scripts",
+  "cat": 3,
+  "stars": 202403,
+  "created": "2020-01-12",
+  "what": "Activates Windows and Office",
+  "src": "All-time Top 100",
+  "field": "Systems",
+  "lang": "Batchfile",
+  "classic": true,
+  "caution": "Avoid: legal risk"
+ },
+ {
+  "repo": "tensorflow/tensorflow",
+  "cat": 0,
+  "stars": 201434,
+  "created": "2015-11-07",
+  "what": "Machine learning framework",
+  "src": "All-time Top 100",
+  "lang": "C++",
+  "classic": true
+ },
+ {
+  "repo": "microsoft/markitdown",
+  "cat": 3,
+  "stars": 200224,
+  "created": "2024-11-13",
+  "what": "Turns files into Markdown",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "avelino/awesome-go",
+  "cat": 30,
+  "stars": 198062,
+  "created": "2014-07-06",
+  "what": "Go libraries and software",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Go",
+  "classic": true
+ },
+ {
+  "repo": "trekhleb/javascript-algorithms",
+  "cat": 7,
+  "stars": 196757,
+  "created": "2018-03-24",
+  "what": "Algorithms with explanations",
+  "src": "All-time Top 100",
+  "field": "Math and algorithms",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "microsoft/vscode",
+  "cat": 3,
+  "stars": 195755,
+  "created": "2015-09-03",
+  "what": "Code editor",
+  "src": "All-time Top 100",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "ultraworkers/claw-code",
+  "cat": 3,
+  "stars": 194181,
+  "created": "2026-03-31",
+  "what": "Agent-built exhibit project in Rust",
+  "src": "Top 100 of 2026",
+  "field": "AI agents",
+  "lang": "Rust",
+  "classic": true
+ },
+ {
+  "repo": "521xueweihan/HelloGitHub",
+  "cat": 30,
+  "stars": 193608,
+  "created": "2016-05-04",
+  "what": "Beginner-friendly projects",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "ohmyzsh/ohmyzsh",
+  "cat": 3,
+  "stars": 191201,
+  "created": "2009-08-28",
+  "what": "Improves the terminal",
+  "src": "All-time Top 100",
+  "lang": "Shell",
+  "classic": true
+ },
+ {
+  "repo": "ollama/ollama",
+  "cat": 0,
+  "stars": 189476,
+  "created": "2023-06-26",
+  "what": "Runs AI models locally",
+  "src": "All-time Top 100",
+  "lang": "Go",
+  "classic": true
+ },
+ {
+  "repo": "Significant-Gravitas/AutoGPT",
+  "cat": 1,
+  "stars": 188331,
+  "created": "2023-03-16",
+  "what": "Agent platform",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "jackfrued/Python-100-Days",
+  "cat": 9,
+  "stars": 188164,
+  "created": "2018-03-01",
+  "what": "Python course in Chinese",
+  "src": "All-time Top 100",
+  "lang": "Jupyter Notebook",
+  "classic": true
+ },
+ {
+  "repo": "CyC2018/CS-Notes",
+  "cat": 9,
+  "stars": 186673,
+  "created": "2018-02-13",
+  "what": "Computer science notes",
+  "src": "All-time Top 100",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "getify/You-Dont-Know-JS",
+  "cat": 9,
+  "stars": 184836,
+  "created": "2013-11-16",
+  "what": "Books on JavaScript",
+  "src": "All-time Top 100",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "flutter/flutter",
+  "cat": 4,
+  "stars": 181662,
+  "created": "2015-03-06",
+  "what": "Apps for mobile and more",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "Dart",
+  "classic": true
+ },
+ {
+  "repo": "f/prompts.chat",
+  "cat": 30,
+  "stars": 179415,
+  "created": "2022-12-05",
+  "what": "Collection of prompts",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "MDX",
+  "classic": true
+ },
+ {
+  "repo": "github/gitignore",
+  "cat": 3,
+  "stars": 176716,
+  "created": "2010-11-08",
+  "what": "Templates for Git",
+  "src": "All-time Top 100",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "twbs/bootstrap",
+  "cat": 23,
+  "stars": 175153,
+  "created": "2011-07-29",
+  "what": "Ready page styles",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "msitarzewski/agency-agents",
+  "cat": 2,
+  "stars": 173494,
+  "created": "2025-10-13",
+  "what": "Specialized agents",
+  "src": "All-time Top 100",
+  "lang": "Shell",
+  "classic": true
+ },
+ {
+  "repo": "huggingface/transformers",
+  "cat": 0,
+  "stars": 169696,
+  "created": "2018-10-29",
+  "what": "Ready AI models",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "AUTOMATIC1111/stable-diffusion-webui",
+  "cat": 0,
+  "stars": 165413,
+  "created": "2022-08-22",
+  "what": "Image generation",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "cat": 33,
+  "stars": 163014,
+  "created": "2023-11-21",
+  "what": "Proxy client",
+  "src": "All-time Top 100",
+  "field": "Networks",
+  "lang": "TypeScript",
+  "classic": true,
+  "caution": "Check legal use"
+ },
+ {
+  "repo": "jlevy/the-art-of-command-line",
+  "cat": 9,
+  "stars": 162909,
+  "created": "2015-05-20",
+  "what": "Command line guide",
+  "src": "All-time Top 100",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "langgenius/dify",
+  "cat": 1,
+  "stars": 162571,
+  "created": "2023-04-12",
+  "what": "Builds AI workflows",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "open-webui/open-webui",
+  "cat": 0,
+  "stars": 160454,
+  "created": "2023-10-06",
+  "what": "Chat interface for AI",
+  "src": "All-time Top 100",
+  "lang": "Svelte",
+  "classic": true
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "cat": 2,
+  "stars": 160327,
+  "created": "2025-11-30",
+  "what": "Interface design skill",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "Snailclimb/JavaGuide",
+  "cat": 9,
+  "stars": 159812,
+  "created": "2018-05-07",
+  "what": "Java guide in Chinese",
+  "src": "All-time Top 100",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "farion1231/cc-switch",
+  "cat": 3,
+  "stars": 159681,
+  "created": "2025-08-04",
+  "what": "Assistant for coding tools",
+  "src": "All-time Top 100",
+  "lang": "Rust",
+  "classic": true
+ },
+ {
+  "repo": "anthropics/claude-code",
+  "cat": 1,
+  "stars": 158408,
+  "created": "2025-02-22",
+  "what": "Coding agent in terminal",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "langflow-ai/langflow",
+  "cat": 1,
+  "stars": 157141,
+  "created": "2023-02-08",
+  "what": "Builds agents and workflows",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "Genymobile/scrcpy",
+  "cat": 4,
+  "stars": 156792,
+  "created": "2017-11-21",
+  "what": "Controls an Android phone",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "C",
+  "classic": true
+ },
+ {
+  "repo": "github/spec-kit",
+  "cat": 3,
+  "stars": 154299,
+  "created": "2025-08-21",
+  "what": "Development from specifications",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "langchain-ai/langchain",
+  "cat": 1,
+  "stars": 150472,
+  "created": "2022-10-17",
+  "what": "Framework for agents",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "ComfyUI/ComfyUI",
+  "cat": 0,
+  "stars": 150345,
+  "created": "2023-01-17",
+  "what": "Image generation with blocks",
+  "src": "All-time Top 100",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "harry0703/MoneyPrinterTurbo",
+  "cat": 5,
+  "stars": 148209,
+  "created": "2024-03-11",
+  "what": "Makes short videos with AI",
+  "src": "All-time Top 100",
+  "field": "Media",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "airbnb/javascript",
+  "cat": 23,
+  "stars": 148018,
+  "created": "2012-11-01",
+  "what": "JavaScript style guide",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "cat": 30,
+  "stars": 147142,
+  "created": "2024-04-29",
+  "what": "AI apps and agents",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "iptv-org/iptv",
+  "cat": 5,
+  "stars": 146039,
+  "created": "2018-11-14",
+  "what": "TV channel list",
+  "src": "All-time Top 100",
+  "field": "Media",
+  "lang": "TypeScript",
+  "classic": true,
+  "caution": "Check legal use"
+ },
+ {
+  "repo": "garrytan/gstack",
+  "cat": 2,
+  "stars": 145399,
+  "created": "2026-03-11",
+  "what": "Review and quality tools for agent coding",
+  "src": "Top 100 of 2026",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+  "cat": 30,
+  "stars": 145070,
+  "created": "2025-03-05",
+  "what": "System prompts of AI tools",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "Text",
+  "classic": true,
+  "caution": "Check legal use"
+ },
+ {
+  "repo": "ripienaar/free-for-dev",
+  "cat": 30,
+  "stars": 145012,
+  "created": "2015-03-18",
+  "what": "Free tiers for developers",
+  "src": "All-time Top 100",
+  "field": "Lists",
+  "lang": "HTML",
+  "classic": true
+ },
+ {
+  "repo": "VoltAgent/awesome-design-md",
+  "cat": 5,
+  "stars": 144251,
+  "created": "2026-03-31",
+  "what": "Collection of design system files",
+  "src": "Top 100 of 2026",
+  "field": "Lists",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "vercel/next.js",
+  "cat": 23,
+  "stars": 144019,
+  "created": "2016-10-05",
+  "what": "React framework",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "yangshun/tech-interview-handbook",
+  "cat": 9,
+  "stars": 143902,
+  "created": "2016-07-05",
+  "what": "Interview preparation",
+  "src": "All-time Top 100",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "microsoft/PowerToys",
+  "cat": 4,
+  "stars": 141882,
+  "created": "2019-05-01",
+  "what": "Windows utilities",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "C",
+  "classic": true
+ },
+ {
+  "repo": "ytdl-org/youtube-dl",
+  "cat": 5,
+  "stars": 141733,
+  "created": "2010-10-31",
+  "what": "Downloads videos",
+  "src": "All-time Top 100",
+  "field": "Media",
+  "lang": "Python",
+  "classic": true,
+  "caution": "Check legal use"
+ },
+ {
+  "repo": "golang/go",
+  "cat": 3,
+  "stars": 139535,
+  "created": "2014-08-19",
+  "what": "Go language",
+  "src": "All-time Top 100",
+  "field": "Languages",
+  "lang": "Go",
+  "classic": true
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "cat": 0,
+  "stars": 138024,
+  "created": "2023-03-10",
+  "what": "Runs language models",
+  "src": "All-time Top 100",
+  "lang": "C++",
+  "classic": true
+ },
+ {
+  "repo": "openai/codex",
+  "cat": 1,
+  "stars": 137525,
+  "created": "2025-04-13",
+  "what": "Coding agent in terminal",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Rust",
+  "classic": true
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "cat": 4,
+  "stars": 137047,
+  "created": "2020-01-02",
+  "what": "Virtual whiteboard",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "labuladong/fucking-algorithm",
+  "cat": 7,
+  "stars": 136129,
+  "created": "2020-02-19",
+  "what": "Algorithm practice",
+  "src": "All-time Top 100",
+  "field": "Math and algorithms",
+  "lang": "Markdown",
+  "classic": true
+ },
+ {
+  "repo": "debpalash/VoiceStudio",
+  "cat": 5,
+  "stars": 134073,
+  "created": "2026",
+  "what": "Local voice tool, ElevenLabs alternative",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "rustdesk/rustdesk",
+  "cat": 4,
+  "stars": 133776,
+  "created": "2020-09-28",
+  "what": "Remote desktop",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "Rust",
+  "classic": true
+ },
+ {
+  "repo": "krahets/hello-algo",
+  "cat": 7,
+  "stars": 133160,
+  "created": "2022-11-04",
+  "what": "Animated algorithm lessons",
+  "src": "All-time Top 100",
+  "field": "Math and algorithms",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "cat": 23,
+  "stars": 130157,
+  "created": "2023-01-04",
+  "what": "Interface components",
+  "src": "All-time Top 100",
+  "field": "Web",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "Chalarangelo/30-seconds-of-code",
+  "cat": 9,
+  "stars": 129684,
+  "created": "2017-11-29",
+  "what": "Short coding articles",
+  "src": "All-time Top 100",
+  "lang": "JavaScript",
+  "classic": true
+ },
+ {
+  "repo": "kubernetes/kubernetes",
+  "cat": 3,
+  "stars": 128970,
+  "created": "2014-06-06",
+  "what": "Runs containers at scale",
+  "src": "All-time Top 100",
+  "field": "Systems",
+  "lang": "Go",
+  "classic": true
+ },
+ {
+  "repo": "Hack-with-Github/Awesome-Hacking",
+  "cat": 8,
+  "stars": 127562,
+  "created": "2016-03-30",
+  "what": "Security lists",
+  "src": "All-time Top 100",
+  "lang": "Text",
+  "classic": true
+ },
+ {
+  "repo": "facebook/react-native",
+  "cat": 4,
+  "stars": 127065,
+  "created": "2015-01-09",
+  "what": "Mobile apps with React",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "C++",
+  "classic": true
+ },
+ {
+  "repo": "TauricResearch/TradingAgents",
+  "cat": 31,
+  "stars": 125695,
+  "created": "2024-12-28",
+  "what": "Trading research agents",
+  "src": "All-time Top 100",
+  "lang": "TypeScript",
+  "classic": true
+ },
+ {
+  "repo": "microsoft/generative-ai-for-beginners",
+  "cat": 9,
+  "stars": 125013,
+  "created": "2023-06-19",
+  "what": "Course on generative AI",
+  "src": "All-time Top 100",
+  "lang": "Jupyter Notebook",
+  "classic": true
+ },
+ {
+  "repo": "electron/electron",
+  "cat": 4,
+  "stars": 124350,
+  "created": "2013-04-12",
+  "what": "Desktop apps with web code",
+  "src": "All-time Top 100",
+  "field": "Apps",
+  "lang": "C++",
+  "classic": true
+ },
+ {
+  "repo": "browser-use/browser-use",
+  "cat": 1,
+  "stars": 124123,
+  "created": "2024-10-31",
+  "what": "Browser for AI agents",
+  "src": "All-time Top 100",
+  "field": "AI agents",
+  "lang": "Python",
+  "classic": true
+ },
+ {
+  "repo": "paperclipai/paperclip",
+  "cat": 1,
+  "stars": 123724,
+  "created": "2026-03-02",
+  "what": "App for managing agents at work",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Panniantong/Agent-Reach",
+  "cat": 1,
+  "stars": 122937,
+  "created": "2026-02-24",
+  "what": "Lets agents read and search major platforms",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "cat": 5,
+  "stars": 112047,
+  "created": "2026-03-10",
+  "what": "AI video editing: HTML to MP4",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "pingdotgg/t3code",
+  "cat": 1,
+  "stars": 108569,
+  "created": "2026-02-08",
+  "what": "Control coding agents from any device",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "karpathy/autoresearch",
+  "cat": 7,
+  "stars": 102751,
+  "created": "2026",
+  "what": "Agents that run AI research experiments",
+  "src": "Top 100 of 2026",
+  "field": "Science and research"
+ },
+ {
+  "repo": "Ebony-Vinyl/dsh-our-free-model",
+  "cat": 0,
+  "stars": 100896,
+  "created": "2026-09-24",
+  "what": "Gateway claiming free access to models",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "odysseus-dev/odysseus",
+  "cat": 4,
+  "stars": 96527,
+  "created": "2026-05-31",
+  "what": "Self-hosted AI workspace",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "koala73/worldmonitor",
+  "cat": 26,
+  "stars": 96021,
+  "created": "2026",
+  "what": "Real-time global monitoring dashboard",
+  "src": "Top 100 of 2026",
+  "field": "Data and monitoring"
+ },
+ {
+  "repo": "cheaper-inference/OmniRoute",
+  "cat": 0,
+  "stars": 95651,
+  "created": "2026",
+  "what": "Routes requests to free AI model tiers",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "rtk-ai/rtk",
+  "cat": 1,
+  "stars": 90770,
+  "created": "2026",
+  "what": "Reduces AI tokens used by commands",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "cat": 5,
+  "stars": 90412,
+  "created": "2026",
+  "what": "Agent system that makes videos from text",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "career-ops-hq/career-ops",
+  "cat": 33,
+  "stars": 90067,
+  "created": "2026",
+  "what": "AI job search: resumes and interviews",
+  "src": "Top 100 of 2026",
+  "field": "Jobs and business"
+ },
+ {
+  "repo": "rohitg00/ai-engineering-from-scratch",
+  "cat": 9,
+  "stars": 83893,
+  "created": "2026",
+  "what": "Course on AI engineering",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "cathrynlavery/diagram-design",
+  "cat": 5,
+  "stars": 83575,
+  "created": "2026",
+  "what": "Diagram designs in HTML and SVG",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "headroomlabs-ai/headroom",
+  "cat": 1,
+  "stars": 82463,
+  "created": "2026",
+  "what": "Compresses context sent to AI models",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Alishahryar1/free-claude-code",
+  "cat": 0,
+  "stars": 81557,
+  "created": "2026",
+  "what": "Claims free use of Claude Code",
+  "src": "Top 100 of 2026",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "colbymchenry/codegraph",
+  "cat": 3,
+  "stars": 80844,
+  "created": "2026",
+  "what": "Local code map for coding agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "cat": 31,
+  "stars": 78533,
+  "created": "2026",
+  "what": "Automated stock market analysis",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "ai-job-search-dev/ai-job-search",
+  "cat": 33,
+  "stars": 76822,
+  "created": "2026",
+  "what": "Job application framework",
+  "src": "Top 100 of 2026",
+  "field": "Jobs and business"
+ },
+ {
+  "repo": "HKUDS/CLI-Anything",
+  "cat": 3,
+  "stars": 75332,
+  "created": "2026",
+  "what": "Makes software usable by agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Nutlope/hallmark",
+  "cat": 5,
+  "stars": 72060,
+  "created": "2026-04-27",
+  "what": "Design skill against generic AI output",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "bilawalsidhu/gods-eye-view",
+  "cat": 26,
+  "stars": 69976,
+  "created": "2026",
+  "what": "3D globe of live public data",
+  "src": "Top 100 of 2026",
+  "field": "Data and monitoring"
+ },
+ {
+  "repo": "tashfeenahmed/freellmapi",
+  "cat": 0,
+  "stars": 68117,
+  "created": "2026",
+  "what": "One API for many free AI providers",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "ayghri/i-have-adhd",
+  "cat": 2,
+  "stars": 67437,
+  "created": "2026",
+  "what": "ADHD-friendly output from coding agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "emilkowalski/skills",
+  "cat": 2,
+  "stars": 67403,
+  "created": "2026",
+  "what": "Skills for designers and engineers",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "boykopovar/AnyPS5",
+  "cat": 4,
+  "stars": 63996,
+  "created": "2026",
+  "what": "Ports PS5 programs to Linux and Windows",
+  "src": "Top 100 of 2026",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "jamiepine/voicebox",
+  "cat": 5,
+  "stars": 63447,
+  "created": "2026",
+  "what": "Voice cloning and dictation studio",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "cat": 7,
+  "stars": 61498,
+  "created": "2026",
+  "what": "Academic research skills",
+  "src": "Top 100 of 2026",
+  "field": "Science and research"
+ },
+ {
+  "repo": "MemPalace/mempalace",
+  "cat": 1,
+  "stars": 61085,
+  "created": "2026",
+  "what": "Memory system for AI",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Yuan1z0825/nature-skills",
+  "cat": 7,
+  "stars": 57939,
+  "created": "2026",
+  "what": "Scientific writing and figure skills",
+  "src": "Top 100 of 2026",
+  "field": "Science and research"
+ },
+ {
+  "repo": "JustVugg/colibri",
+  "cat": 0,
+  "stars": 57414,
+  "created": "2026-07-01",
+  "what": "Runs very large AI models",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "herdrdev/herdr",
+  "cat": 1,
+  "stars": 56199,
+  "created": "2026-03-27",
+  "what": "Runtime for coding agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "VoltAgent/awesome-openclaw-skills",
+  "cat": 2,
+  "stars": 54396,
+  "created": "2026",
+  "what": "List of OpenClaw skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "sickn33/agentic-awesome-skills",
+  "cat": 2,
+  "stars": 54157,
+  "created": "2026-01-14",
+  "what": "Library of agent skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "chenglou/pretext",
+  "cat": 3,
+  "stars": 51228,
+  "created": "2026",
+  "what": "Text measurement and layout library",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "BaaRai/ARTEX",
+  "cat": 8,
+  "stars": 49595,
+  "created": "2026-10-08",
+  "what": "AI penetration testing system",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "THU-MAIC/OpenMAIC",
+  "cat": 9,
+  "stars": 48710,
+  "created": "2026",
+  "what": "Interactive AI classroom",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "ifixai-ai/iFixAi",
+  "cat": 8,
+  "stars": 47457,
+  "created": "2026",
+  "what": "Audits the behavior of AI agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "zhaoxuya520/reverse-skill",
+  "cat": 8,
+  "stars": 46711,
+  "created": "2026",
+  "what": "Reverse engineering and security testing",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "vercel-labs/skills",
+  "cat": 2,
+  "stars": 44686,
+  "created": "2026",
+  "what": "Tool to install agent skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Donchitos/Claude-Code-Game-Studios",
+  "cat": 6,
+  "stars": 44030,
+  "created": "2026",
+  "what": "Game development studio with agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "mksglu/context-mode",
+  "cat": 1,
+  "stars": 43891,
+  "created": "2026",
+  "what": "Trims tool output sent to agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "h4ckf0r0day/obscura",
+  "cat": 1,
+  "stars": 42534,
+  "created": "2026",
+  "what": "Invisible browser built for agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "HKUDS/Vibe-Trading",
+  "cat": 31,
+  "stars": 42284,
+  "created": "2026",
+  "what": "Personal trading agent",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "anthropics/financial-services",
+  "cat": 31,
+  "stars": 42158,
+  "created": "2026",
+  "what": "Toolkit for financial services",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "AlexsJones/llmfit",
+  "cat": 0,
+  "stars": 41830,
+  "created": "2026",
+  "what": "Finds AI models that fit your computer",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "JCodesMore/ai-website-cloner-template",
+  "cat": 3,
+  "stars": 41409,
+  "created": "2026",
+  "what": "Copies websites using coding agents",
+  "src": "Top 100 of 2026",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "Yeachan-Heo/oh-my-claudecode",
+  "cat": 1,
+  "stars": 41407,
+  "created": "2026",
+  "what": "Multi-agent work for Claude Code",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "codewhale-hq/Codewhale",
+  "cat": 3,
+  "stars": 41312,
+  "created": "2026",
+  "what": "Coding agent written in Rust",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "alchaincyf/nuwa-skill",
+  "cat": 2,
+  "stars": 41010,
+  "created": "2026",
+  "what": "Turns how people think into skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "virgiliojr94/book-to-skill",
+  "cat": 2,
+  "stars": 40720,
+  "created": "2026",
+  "what": "Turns books into agent skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "elementalsouls/Claude-BugHunter",
+  "cat": 8,
+  "stars": 40349,
+  "created": "2026",
+  "what": "Bug bounty skills",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "vorssaint/vorssaint-utils",
+  "cat": 4,
+  "stars": 39692,
+  "created": "2026",
+  "what": "Menu bar tools for macOS",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "webadderallorg/Recordly",
+  "cat": 5,
+  "stars": 38769,
+  "created": "2026",
+  "what": "Makes polished demo videos",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "agentscope-ai/QwenPaw",
+  "cat": 1,
+  "stars": 38663,
+  "created": "2026",
+  "what": "Personal AI assistant on your computer",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "anthropics/knowledge-work-plugins",
+  "cat": 2,
+  "stars": 38543,
+  "created": "2026",
+  "what": "Plugins for office work",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "block/buzz",
+  "cat": 4,
+  "stars": 38200,
+  "created": "2026",
+  "what": "Team communication platform",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "anywhere-labs/dsh-desktop",
+  "cat": 1,
+  "stars": 38095,
+  "created": "2026",
+  "what": "Desktop app for DeepSeek Harness",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+  "cat": 8,
+  "stars": 37991,
+  "created": "2026",
+  "what": "Cybersecurity skills for agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "meta/astryx",
+  "cat": 5,
+  "stars": 37009,
+  "created": "2026",
+  "what": "Design system ready for agents",
+  "src": "Top 100 of 2026"
+ },
+ {
+  "repo": "Leey21/awesome-ai-research-writing",
+  "cat": 33,
+  "stars": 36883,
+  "created": "2026",
+  "what": "Help writing AI research papers",
+  "src": "Top 100 of 2026",
+  "field": "Writing"
+ },
+ {
+  "repo": "google-research/harness2",
+  "cat": 33,
+  "stars": 32179,
+  "created": "2026-10-06",
+  "what": "No description",
+  "src": "New since September",
+  "company": "Google"
+ },
+ {
+  "repo": "Zagitta/gpu-unlock",
+  "cat": 32,
+  "stars": 24615,
+  "created": "2026-10-18",
+  "what": "Unlocks GPU speed limit for AI",
+  "src": "New since September",
+  "field": "Hardware",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "the-shop/mitnc",
+  "cat": 33,
+  "stars": 21659,
+  "created": "2026-12-19",
+  "what": "A license that excludes Anthropic",
+  "src": "New since September"
+ },
+ {
+  "repo": "yihui-dev/awesome-opus5-5-videos",
+  "cat": 5,
+  "stars": 18086,
+  "created": "2026-09-27",
+  "what": "Collection of videos made with Claude",
+  "src": "New since September"
+ },
+ {
+  "repo": "seedds/nxnative",
+  "cat": 6,
+  "stars": 18011,
+  "created": "2026-10-13",
+  "what": "Switch games on Apple devices",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "horizon-rust/horizon",
+  "cat": 6,
+  "stars": 15716,
+  "created": "2026-10-03",
+  "what": "Minecraft rewritten in Rust",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "Minireel/HGhub",
+  "cat": 4,
+  "stars": 15219,
+  "created": "2026-11-03",
+  "what": "Plug-in media player",
+  "src": "New since September"
+ },
+ {
+  "repo": "shihabal3amri/DiPlay",
+  "cat": 4,
+  "stars": 14876,
+  "created": "2026-09-24",
+  "what": "CarPlay receiver for Android units",
+  "src": "New since September"
+ },
+ {
+  "repo": "RoutineMiku/apkstart",
+  "cat": 4,
+  "stars": 13466,
+  "created": "2026-10-29",
+  "what": "Runs Android apps on Windows",
+  "src": "New since September"
+ },
+ {
+  "repo": "Jakeschincariol/day-trader-skill",
+  "cat": 31,
+  "stars": 12991,
+  "created": "2026-10-20",
+  "what": "Skills for day trading",
+  "src": "New since September"
+ },
+ {
+  "repo": "Jakeschincariol/replica-skill",
+  "cat": 2,
+  "stars": 12765,
+  "created": "2026-10-03",
+  "what": "Skills that clone apps",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "havenicec/google-qr-sms-helper",
+  "cat": 8,
+  "stars": 11912,
+  "created": "2026-10-26",
+  "what": "Switches Google QR check to SMS",
+  "src": "New since September"
+ },
+ {
+  "repo": "HeyPuter/everything",
+  "cat": 33,
+  "stars": 11311,
+  "created": "2026-10-13",
+  "what": "Rebuilding software as open source",
+  "src": "New since September"
+ },
+ {
+  "repo": "Albert-Weasker/niubigeo",
+  "cat": 26,
+  "stars": 11249,
+  "created": "2026-09-03",
+  "what": "Measures visibility in AI answers",
+  "src": "New since September",
+  "field": "Data and monitoring"
+ },
+ {
+  "repo": "zortos293/Lichii",
+  "cat": 6,
+  "stars": 11014,
+  "created": "2026-10-31",
+  "what": "Experimental Switch 2 emulator",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "anhao/ai-pose-gallery-zh",
+  "cat": 5,
+  "stars": 10873,
+  "created": "2026-10-27",
+  "what": "Character pose gallery for ComfyUI",
+  "src": "New since September"
+ },
+ {
+  "repo": "LNPANDY/NX2Apple",
+  "cat": 6,
+  "stars": 10802,
+  "created": "2026-10-20",
+  "what": "Switch games on iPhone and iPad",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "thtbee/nectarlink",
+  "cat": 4,
+  "stars": 10582,
+  "created": "2026-10-04",
+  "what": "Links Android phone and PC",
+  "src": "New since September"
+ },
+ {
+  "repo": "jonathanmuller/NoModem",
+  "cat": 32,
+  "stars": 10445,
+  "created": "2026-12-17",
+  "what": "LTE on a cheap microcontroller",
+  "src": "New since September",
+  "field": "Hardware"
+ },
+ {
+  "repo": "tidain/YunX-Desktop",
+  "cat": 4,
+  "stars": 10382,
+  "created": "2026-09-05",
+  "what": "Windows client for YunX",
+  "src": "New since September"
+ },
+ {
+  "repo": "huami1314/GestaltX",
+  "cat": 4,
+  "stars": 10337,
+  "created": "2026-11-09",
+  "what": "Changes hidden iOS settings",
+  "src": "New since September"
+ },
+ {
+  "repo": "storytold/effectcraft",
+  "cat": 5,
+  "stars": 10085,
+  "created": "2026-10-01",
+  "what": "Motion graphics tool in Rust",
+  "src": "New since September"
+ },
+ {
+  "repo": "nvdriver/nvdriver",
+  "cat": 32,
+  "stars": 9975,
+  "created": "2026-11-27",
+  "what": "NVIDIA driver for Linux in Rust",
+  "src": "New since September",
+  "field": "Hardware"
+ },
+ {
+  "repo": "rddmwmddr/android-ad-cleaner",
+  "cat": 4,
+  "stars": 9914,
+  "created": "2026-10-24",
+  "what": "Turns off ads on some Android phones",
+  "src": "New since September"
+ },
+ {
+  "repo": "unclebob/ub-mode",
+  "cat": 33,
+  "stars": 9611,
+  "created": "2026-10-25",
+  "what": "No description",
+  "src": "New since September"
+ },
+ {
+  "repo": "valentderah/totk-pc-recomp",
+  "cat": 6,
+  "stars": 9376,
+  "created": "2026-10-29",
+  "what": "Zelda game recompiled for PC",
+  "src": "New since September",
+  "caution": "Legal risk: check"
+ },
+ {
+  "repo": "pithings/unkernel",
+  "cat": 3,
+  "stars": 7671,
+  "created": "2026-11-12",
+  "what": "Linux kernel running in the browser",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "BlueHeisenberg/SCSKiller",
+  "cat": 3,
+  "stars": 5091,
+  "created": "2026-09-29",
+  "what": "Prepares game shaders to avoid stutter",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "wy51ai/floorplan-3d",
+  "cat": 6,
+  "stars": 4280,
+  "created": "2026-09-29",
+  "what": "3D floor plans (from its name)",
+  "src": "Science",
+  "field": "3D and CAD"
+ },
+ {
+  "repo": "51bodila/quant-trading-math",
+  "cat": 7,
+  "stars": 4145,
+  "created": "2026-12-09",
+  "what": "Math behind trading",
+  "src": "Science",
+  "field": "Math and proofs"
+ },
+ {
+  "repo": "QwenLM/Qwen-SVG",
+  "cat": 33,
+  "stars": 3834,
+  "created": "2026-12",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Alibaba Qwen"
+ },
+ {
+  "repo": "NVlabs/SoL-Pi",
+  "cat": 1,
+  "stars": 3761,
+  "created": "2026-09-02",
+  "what": "Scales automatic research loops",
+  "src": "Big companies",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "anthropics/commerce-agents",
+  "cat": 1,
+  "stars": 3620,
+  "created": "2026-09-01",
+  "what": "Blueprint for shopping agents",
+  "src": "Big companies",
+  "company": "Anthropic"
+ },
+ {
+  "repo": "MiniMax-AI/MFlashKV",
+  "cat": 33,
+  "stars": 3411,
+  "created": "2026-12",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "MiniMax"
+ },
+ {
+  "repo": "anomalyco/blood",
+  "cat": 3,
+  "stars": 2847,
+  "created": "2026-12-12",
+  "what": "Safe systems language",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "chenglou/handwired",
+  "cat": 3,
+  "stars": 2209,
+  "created": "2026-10-15",
+  "what": "Turns JavaScript into a neural network",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "google-research/rrsi",
+  "cat": 33,
+  "stars": 1904,
+  "created": "2026-09-16",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Google"
+ },
+ {
+  "repo": "facebookresearch/universal-brain",
+  "cat": 7,
+  "stars": 1798,
+  "created": "2026-12-09",
+  "what": "AI model for brain signals",
+  "src": "Big companies",
+  "field": "Science and research",
+  "company": "Meta"
+ },
+ {
+  "repo": "anthropics/claude-code-playground",
+  "cat": 3,
+  "stars": 1780,
+  "created": "2026-09-25",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Anthropic"
+ },
+ {
+  "repo": "NVlabs/nanolize",
+  "cat": 33,
+  "stars": 1772,
+  "created": "2026-12-04",
+  "what": "Purpose unclear",
+  "src": "Big companies",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "pingdotgg/ts-rust",
+  "cat": 3,
+  "stars": 1743,
+  "created": "2026-10-07",
+  "what": "TypeScript compiler in Rust",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "google-deepmind/formal-papers",
+  "cat": 7,
+  "stars": 1690,
+  "created": "2026-12-04",
+  "what": "Machine-checked math",
+  "src": "Big companies",
+  "field": "Math and proofs",
+  "company": "Google"
+ },
+ {
+  "repo": "openai/php2shell-checker",
+  "cat": 8,
+  "stars": 1466,
+  "created": "2026-10-21",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "OpenAI"
+ },
+ {
+  "repo": "mit-han-lab/pear",
+  "cat": 32,
+  "stars": 1466,
+  "created": "2026-11-13",
+  "what": "Teaches reasoning models to use real robots",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "MIT HAN Lab",
+  "country": "USA"
+ },
+ {
+  "repo": "MiniMax-AI/MiniMax-M4",
+  "cat": 33,
+  "stars": 1357,
+  "created": "2026-12",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "MiniMax"
+ },
+ {
+  "repo": "anthropics/FlashProve",
+  "cat": 7,
+  "stars": 1345,
+  "created": "2026-10-30",
+  "what": "Proofs that AI computations are correct",
+  "src": "Big companies",
+  "field": "Science and research",
+  "company": "Anthropic"
+ },
+ {
+  "repo": "openai/mcp-extensions",
+  "cat": 3,
+  "stars": 1252,
+  "created": "2026-09-29",
+  "what": "Plugins for ChatGPT",
+  "src": "Big companies",
+  "company": "OpenAI"
+ },
+ {
+  "repo": "OpenBMB/MiniCPM-OCR",
+  "cat": 0,
+  "stars": 1199,
+  "created": "2026-10-27",
+  "what": "Reads text in images",
+  "src": "Universities and labs",
+  "field": "Vision, video and 3D",
+  "lab": "OpenBMB (Tsinghua-linked)",
+  "country": "China"
+ },
+ {
+  "repo": "FeSens/openTPU",
+  "cat": 3,
+  "stars": 1104,
+  "created": "2026-09-24",
+  "what": "Open AI chip design and simulator",
+  "src": "Science",
+  "field": "Languages and speed"
+ },
+ {
+  "repo": "NVIDIA/hyperflare-inference",
+  "cat": 33,
+  "stars": 1069,
+  "created": "2026-10-20",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "facebookresearch/context-language-models",
+  "cat": 0,
+  "stars": 982,
+  "created": "2026-09-18",
+  "what": "Code for a research paper",
+  "src": "Big companies",
+  "company": "Meta"
+ },
+ {
+  "repo": "NVIDIA/AutoFA",
+  "cat": 1,
+  "stars": 981,
+  "created": "2026-11-17",
+  "what": "Finds why agents fail",
+  "src": "Big companies",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "vercel-labs/tui",
+  "cat": 3,
+  "stars": 948,
+  "created": "2026-12",
+  "what": "Terminal apps in TypeScript",
+  "src": "Big companies",
+  "company": "Vercel"
+ },
+ {
+  "repo": "facebookresearch/loopmap",
+  "cat": 6,
+  "stars": 839,
+  "created": "2026-12-04",
+  "what": "3D structure from images",
+  "src": "Big companies",
+  "field": "3D and video",
+  "company": "Meta"
+ },
+ {
+  "repo": "InternLM/Intern-Decision",
+  "cat": 0,
+  "stars": 779,
+  "created": "2026-09-24",
+  "what": "Fast decision model for several data types",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "openai/jillclimb",
+  "cat": 3,
+  "stars": 759,
+  "created": "2026-12-16",
+  "what": "JavaScript engine in Rust",
+  "src": "Big companies",
+  "company": "OpenAI"
+ },
+ {
+  "repo": "github/replica",
+  "cat": 5,
+  "stars": 754,
+  "created": "2026-10-15",
+  "what": "Prototyping tools for teams",
+  "src": "Big companies",
+  "company": "GitHub"
+ },
+ {
+  "repo": "facebookresearch/DeFormer",
+  "cat": 22,
+  "stars": 749,
+  "created": "2026-12-15",
+  "what": "Separates music into sources",
+  "src": "Big companies",
+  "field": "Audio",
+  "company": "Meta"
+ },
+ {
+  "repo": "NVIDIA/kumo-engine",
+  "cat": 26,
+  "stars": 617,
+  "created": "2026-10-02",
+  "what": "Prepares context from structured data",
+  "src": "Big companies",
+  "field": "Data and monitoring",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "apple/xcode-project-format",
+  "cat": 3,
+  "stars": 579,
+  "created": "2026-09-15",
+  "what": "Edits Xcode project files",
+  "src": "Big companies",
+  "company": "Apple"
+ },
+ {
+  "repo": "awslabs/ai-eval-studio",
+  "cat": 33,
+  "stars": 546,
+  "created": "2026-10-27",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Amazon"
+ },
+ {
+  "repo": "facebookresearch/code-proof",
+  "cat": 7,
+  "stars": 535,
+  "created": "2026-12-09",
+  "what": "Finds bugs using proofs",
+  "src": "Big companies",
+  "field": "Math and proofs",
+  "company": "Meta"
+ },
+ {
+  "repo": "Garinmckayl/anima",
+  "cat": 7,
+  "stars": 517,
+  "created": "2026-10-11",
+  "what": "Interactive biology figures",
+  "src": "Science",
+  "field": "Biology and chemistry"
+ },
+ {
+  "repo": "mit-han-lab/EvolvingInfra",
+  "cat": 3,
+  "stars": 466,
+  "created": "2026-11-10",
+  "what": "Runs models for changing agent workloads",
+  "src": "Universities and labs",
+  "field": "Computing efficiency",
+  "lab": "MIT HAN Lab",
+  "country": "USA"
+ },
+ {
+  "repo": "awslabs/codekb",
+  "cat": 3,
+  "stars": 390,
+  "created": "2026-11-12",
+  "what": "Code understanding across repositories",
+  "src": "Big companies",
+  "company": "Amazon"
+ },
+ {
+  "repo": "NVlabs/USDCraft",
+  "cat": 6,
+  "stars": 368,
+  "created": "2026-10-20",
+  "what": "3D objects with moving parts",
+  "src": "Big companies",
+  "field": "3D and video",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "NVIDIA/GeoNeMo",
+  "cat": 7,
+  "stars": 335,
+  "created": "2026-11-20",
+  "what": "Map skills for agents",
+  "src": "Big companies",
+  "field": "Science and research",
+  "company": "NVIDIA"
+ },
+ {
+  "repo": "zju3dv/SuperNav",
+  "cat": 32,
+  "stars": 325,
+  "created": "2026-10-08",
+  "what": "Robot navigation",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "Zhejiang University",
+  "country": "China"
+ },
+ {
+  "repo": "apple/creator-studio-doc-format",
+  "cat": 3,
+  "stars": 315,
+  "created": "2026-11-16",
+  "what": "Edits Keynote documents",
+  "src": "Big companies",
+  "company": "Apple"
+ },
+ {
+  "repo": "facebookresearch/swe-sweep",
+  "cat": 7,
+  "stars": 291,
+  "created": "2026-10-01",
+  "what": "Tests how models find bugs",
+  "src": "Big companies",
+  "field": "Science and research",
+  "company": "Meta"
+ },
+ {
+  "repo": "huggingface/oppi",
+  "cat": 1,
+  "stars": 247,
+  "created": "2026-11-27",
+  "what": "Agent plugin",
+  "src": "Big companies",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "facebookresearch/actionmeshv2",
+  "cat": 6,
+  "stars": 238,
+  "created": "2026-12-15",
+  "what": "Animated 3D models from video",
+  "src": "Big companies",
+  "field": "3D and video",
+  "company": "Meta"
+ },
+ {
+  "repo": "zju3dv/SplatAnything",
+  "cat": 0,
+  "stars": 222,
+  "created": "2026-11-08",
+  "what": "3D scene reconstruction research",
+  "src": "Universities and labs",
+  "field": "Vision, video and 3D",
+  "lab": "Zhejiang University",
+  "country": "China"
+ },
+ {
+  "repo": "yahorbarkouski/bodylang",
+  "cat": 7,
+  "stars": 213,
+  "created": "2026-11-07",
+  "what": "3D body and physiology",
+  "src": "Science",
+  "field": "Biology and chemistry"
+ },
+ {
+  "repo": "RosettaCommons/chaperone",
+  "cat": 7,
+  "stars": 210,
+  "created": "2026-10-12",
+  "what": "Connects structural biology tools",
+  "src": "Science",
+  "field": "Biology and chemistry"
+ },
+ {
+  "repo": "awslabs/uaef",
+  "cat": 1,
+  "stars": 203,
+  "created": "2026-09-15",
+  "what": "Evaluates agents",
+  "src": "Big companies",
+  "company": "Amazon"
+ },
+ {
+  "repo": "mbzuai-nlp/ChemLab-Assets",
+  "cat": 7,
+  "stars": 198,
+  "created": "2026-10-14",
+  "what": "Lab instruments for simulation",
+  "src": "Science",
+  "field": "Biology and chemistry"
+ },
+ {
+  "repo": "huggingface/legion",
+  "cat": 33,
+  "stars": 177,
+  "created": "2026-10-14",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "mbzuai-oryx/LoopedWSP",
+  "cat": 0,
+  "stars": 158,
+  "created": "2026-11-23",
+  "what": "Research on long algorithmic reasoning",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "MBZUAI",
+  "country": "UAE"
+ },
+ {
+  "repo": "huggingface/msgboard",
+  "cat": 33,
+  "stars": 148,
+  "created": "2026-10-12",
+  "what": "No description",
+  "src": "Big companies",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "zju3dv/PhysStudio",
+  "cat": 0,
+  "stars": 137,
+  "created": "2026-10-30",
+  "what": "Simulator for physics-based animation",
+  "src": "Universities and labs",
+  "field": "Vision, video and 3D",
+  "lab": "Zhejiang University",
+  "country": "China"
+ },
+ {
+  "repo": "allenai/dr-tulu2",
+  "cat": 1,
+  "stars": 124,
+  "created": "2026-11-23",
+  "what": "Training environments for research agents",
+  "src": "Universities and labs",
+  "field": "Agents and learning",
+  "lab": "Allen Institute for AI",
+  "country": "USA"
+ },
+ {
+  "repo": "InternLM/InternLumina-U2",
+  "cat": 0,
+  "stars": 88,
+  "created": "2026-09-01",
+  "what": "Model that understands and generates images",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "huggingface/pi-swarm",
+  "cat": 1,
+  "stars": 80,
+  "created": "2026-12-10",
+  "what": "Message board for agent groups",
+  "src": "Big companies",
+  "company": "Hugging Face"
+ },
+ {
+  "repo": "Tencent/TraceMetis",
+  "cat": 1,
+  "stars": 78,
+  "created": "2026-12",
+  "what": "Explains agent behavior",
+  "src": "Big companies",
+  "company": "Tencent"
+ },
+ {
+  "repo": "allenai/RobotDLSS",
+  "cat": 32,
+  "stars": 74,
+  "created": "2026-11-15",
+  "what": "Makes simulation images look real",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "Allen Institute for AI",
+  "country": "USA"
+ },
+ {
+  "repo": "ArcInstitute/pie",
+  "cat": 7,
+  "stars": 72,
+  "created": "2026-09-29",
+  "what": "Predicts effects of changes on cells",
+  "src": "Universities and labs",
+  "field": "Biology and health",
+  "lab": "Arc Institute",
+  "country": "USA"
+ },
+ {
+  "repo": "InternLM/ResOPD",
+  "cat": 0,
+  "stars": 58,
+  "created": "2026-09-29",
+  "what": "Method to train smaller models",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "zju3dv/RealMe",
+  "cat": 0,
+  "stars": 50,
+  "created": "2026-10-22",
+  "what": "Immersive video from few captures",
+  "src": "Universities and labs",
+  "field": "Vision, video and 3D",
+  "lab": "Zhejiang University",
+  "country": "China"
+ },
+ {
+  "repo": "InternLM/Sage-Evolve",
+  "cat": 0,
+  "stars": 46,
+  "created": "2026-12-01",
+  "what": "Framework for self-improving training",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "bytedance/Invariant-kernel",
+  "cat": 0,
+  "stars": 44,
+  "created": "2026-12",
+  "what": "GPU code for AI training",
+  "src": "Big companies",
+  "company": "ByteDance"
+ },
+ {
+  "repo": "allenai/Vernier",
+  "cat": 7,
+  "stars": 39,
+  "created": "2026-11-21",
+  "what": "Detailed surface weather from observations",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Allen Institute for AI",
+  "country": "USA"
+ },
+ {
+  "repo": "InternLM/Sage-SciPerception",
+  "cat": 7,
+  "stars": 32,
+  "created": "2026-11-06",
+  "what": "Reads crystals, spectra and sequences",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "mbzuai-oryx/WorldGuide",
+  "cat": 0,
+  "stars": 27,
+  "created": "2026-10-02",
+  "what": "Video model that follows a task",
+  "src": "Universities and labs",
+  "field": "Vision, video and 3D",
+  "lab": "MBZUAI",
+  "country": "UAE"
+ },
+ {
+  "repo": "allenai/novelty-eval",
+  "cat": 1,
+  "stars": 23,
+  "created": "2026-10-22",
+  "what": "Tests how AI judges new research ideas",
+  "src": "Universities and labs",
+  "field": "Agents and learning",
+  "lab": "Allen Institute for AI",
+  "country": "USA"
+ },
+ {
+  "repo": "zju3dv/RoboRecast",
+  "cat": 32,
+  "stars": 16,
+  "created": "2026-11-24",
+  "what": "Creates new training examples for robots",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "Zhejiang University",
+  "country": "China"
+ },
+ {
+  "repo": "mbzuai-oryx/EarthAlign",
+  "cat": 7,
+  "stars": 15,
+  "created": "2026-10-03",
+  "what": "Links Earth data with language",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "MBZUAI",
+  "country": "UAE"
+ },
+ {
+  "repo": "FlagOpen/HumanCOIN",
+  "cat": 32,
+  "stars": 13,
+  "created": "2026-11-17",
+  "what": "Video data of human actions",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "BAAI (FlagOpen)",
+  "country": "China"
+ },
+ {
+  "repo": "mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
+  "cat": 0,
+  "stars": 10,
+  "created": "2026-12-16",
+  "what": "Training plan for self-improving models",
+  "src": "Universities and labs",
+  "field": "AI models and reasoning",
+  "lab": "MBZUAI",
+  "country": "UAE"
+ },
+ {
+  "repo": "DLR-RM/drop-height-calculator",
+  "cat": 32,
+  "stars": 8,
+  "created": "2026-10-23",
+  "what": "How hard a fall robot joints can take",
+  "src": "Universities and labs",
+  "field": "Robotics",
+  "lab": "DLR (space agency)",
+  "country": "Germany"
+ },
+ {
+  "repo": "mit-han-lab/DPD",
+  "cat": 3,
+  "stars": 7,
+  "created": "2026-11-20",
+  "what": "Faster model serving",
+  "src": "Universities and labs",
+  "field": "Computing efficiency",
+  "lab": "MIT HAN Lab",
+  "country": "USA"
+ },
+ {
+  "repo": "llnl/bu-nm-rom",
+  "cat": 7,
+  "stars": 5,
+  "created": "2026-11-25",
+  "what": "Smaller models of physical systems",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Lawrence Livermore lab",
+  "country": "USA"
+ },
+ {
+  "repo": "AI4Bharat/indic-llm-eval-suite",
+  "cat": 3,
+  "stars": 5,
+  "created": "2026-10-06",
+  "what": "Model tests for Indian languages (from its name)",
+  "src": "Universities and labs",
+  "field": "Languages",
+  "lab": "AI4Bharat (IIT Madras)",
+  "country": "India"
+ },
+ {
+  "repo": "broadinstitute/pysceptre",
+  "cat": 7,
+  "stars": 3,
+  "created": "2026-09-21",
+  "what": "Statistics for single-cell gene editing",
+  "src": "Universities and labs",
+  "field": "Biology and health",
+  "lab": "Broad Institute",
+  "country": "USA"
+ },
+ {
+  "repo": "lanl/sensoformer",
+  "cat": 7,
+  "stars": 3,
+  "created": "2026-11-15",
+  "what": "AI models for particle accelerators",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Los Alamos lab",
+  "country": "USA"
+ },
+ {
+  "repo": "epfl-lara/proof-reduction-competition",
+  "cat": 7,
+  "stars": 3,
+  "created": "2026-10-02",
+  "what": "Winning entry to shorten math proofs",
+  "src": "Universities and labs",
+  "field": "Math, proofs and code",
+  "lab": "EPFL",
+  "country": "Switzerland"
+ },
+ {
+  "repo": "InternLM/AdvancedMathBench",
+  "cat": 7,
+  "stars": 3,
+  "created": "2026-09-29",
+  "what": "Math test for AI (from its name)",
+  "src": "Universities and labs",
+  "field": "Math, proofs and code",
+  "lab": "Shanghai AI Laboratory",
+  "country": "China"
+ },
+ {
+  "repo": "ORNL/oscar",
+  "cat": 8,
+  "stars": 3,
+  "created": "2026-11-02",
+  "what": "Monitoring of radiation detectors",
+  "src": "Universities and labs",
+  "field": "Security and safety",
+  "lab": "Oak Ridge lab",
+  "country": "USA"
+ },
+ {
+  "repo": "allenai/kernel-fun",
+  "cat": 3,
+  "stars": 2,
+  "created": "2026-09-09",
+  "what": "Faster GPU building blocks",
+  "src": "Universities and labs",
+  "field": "Computing efficiency",
+  "lab": "Allen Institute for AI",
+  "country": "USA"
+ },
+ {
+  "repo": "nasa/BridgeRNA",
+  "cat": 7,
+  "stars": 2,
+  "created": "2026-12-08",
+  "what": "Gene expression model for human and mouse",
+  "src": "Universities and labs",
+  "field": "Biology and health",
+  "lab": "NASA",
+  "country": "USA"
+ },
+ {
+  "repo": "lanl/DeepReservoir-Navajo",
+  "cat": 7,
+  "stars": 2,
+  "created": "2026-10-27",
+  "what": "Manages a hydropower reservoir",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Los Alamos lab",
+  "country": "USA"
+ },
+ {
+  "repo": "lanl/kilonova-multimodal-emulator",
+  "cat": 7,
+  "stars": 2,
+  "created": "2026-11-20",
+  "what": "Simulated data of star collisions",
+  "src": "Universities and labs",
+  "field": "Physics, earth and space",
+  "lab": "Los Alamos lab",
+  "country": "USA"
+ },
+ {
+  "repo": "llnl/pyctos",
+  "cat": 7,
+  "stars": 2,
+  "created": "2026-09-10",
+  "what": "Generates tests for Python code",
+  "src": "Universities and labs",
+  "field": "Math, proofs and code",
+  "lab": "Lawrence Livermore lab",
+  "country": "USA"
+ },
+ {
+  "repo": "broadinstitute/cleansweep",
+  "cat": 7,
+  "stars": 1,
+  "created": "2026-12-03",
+  "what": "Finds DNA differences between strains",
+  "src": "Universities and labs",
+  "field": "Biology and health",
+  "lab": "Broad Institute",
+  "country": "USA"
+ },
+ {
+  "repo": "llm-jp/JFANToM",
+  "cat": 3,
+  "stars": 1,
+  "created": "2026-10-06",
+  "what": "Japanese dialogue understanding test",
+  "src": "Universities and labs",
+  "field": "Languages",
+  "lab": "LLM-jp",
+  "country": "Japan"
+ },
+ {
+  "repo": "epfl-lara/leanflow-web",
+  "cat": 7,
+  "stars": 0,
+  "created": "2026-10-13",
+  "what": "Browser workspace for proofs",
+  "src": "Universities and labs",
+  "field": "Math, proofs and code",
+  "lab": "EPFL",
+  "country": "Switzerland"
+ },
+ {
+  "repo": "llm-jp/jasset",
+  "cat": 3,
+  "stars": 0,
+  "created": "2026-10-28",
+  "what": "Japanese text in images",
+  "src": "Universities and labs",
+  "field": "Languages",
+  "lab": "LLM-jp",
+  "country": "Japan"
+ },
+ {
+  "repo": "qcri/Child-ASR-Adaptation",
+  "cat": 3,
+  "stars": 0,
+  "created": "2026-09-17",
+  "what": "Speech recognition for children, Arabic research",
+  "src": "Universities and labs",
+  "field": "Languages",
+  "lab": "QCRI",
+  "country": "Qatar"
+ },
+ {
+  "repo": "qcri/vex-ds",
+  "cat": 8,
+  "stars": 0,
+  "created": "2026-09-27",
+  "what": "Data to test vulnerability tools",
+  "src": "Universities and labs",
+  "field": "Security and safety",
+  "lab": "QCRI",
+  "country": "Qatar"
+ }
+]
