@@ -49,8 +49,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Brainstorm with the owner, play the idea back, write a short design document, get approval, then write the plan and execute it task by task. Before any 'done': name the command that proves it, run it fresh, read the whole output, only then claim.
 - It produces: docs/design/centre-of-gravity.md, approved by the owner; a task list
 - Proof: The design document with the owner's approval noted; for each claim, the command and its output
-- **Status (23 December):** Started. Design draft written by its brainstorming steps: docs/design/centre-of-gravity.md. Waiting for the owner's approval; no code before that.
-
+- **Status (23 December):** In use. Design approved by the owner on 23 December; the installed superpowers skill `executing-plans` is loaded for the build (work on a branch, rulings written down, proof before any claim).
 
 ### 5. multica-ai/andrej-karpathy-skills
 
@@ -72,8 +71,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Keep one glossary and one decision record per decision, in its formats.
 - It produces: GLOSSARY.md, docs/adr/00NN-centre-of-gravity.md
 - Proof: The decision record
-- **Status (23 December):** Waiting: the decision record is written when the owner approves the design.
-
+- **Status (23 December):** In use. Decision record 0006 written in its format.
 
 ## B. Design before code
 
@@ -85,6 +83,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Put the written design through its review stages before any code is written.
 - It produces: Review findings and a revised design document
 - Proof: Findings list with what changed for each
+- **Status (23 December):** Running. A second reviewer is applying its review method to the approved design.
 
 ### 8. VoltAgent/awesome-design-md
 
@@ -94,6 +93,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Read GitHub's design file as the reference for a site whose centre is GitHub. Write our own DESIGN.md in the same sections.
 - It produces: DESIGN.md at the project root
 - Proof: Our file, section for section against theirs
+- **Status (23 December):** Started. GitHub's design file was read for its sections (overview, colours, typography, layout, depth, shapes, components, do and don't). Ours is rewritten in those sections after the owner picks a look.
 
 ### 9. nextlevelbuilder/ui-ux-pro-max-skill
 
@@ -104,6 +104,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - It produces: The colour and type choices in DESIGN.md
 - Proof: Row references from its tables
 - Limits: Its search script is a program; I read the tables directly instead.
+- **Status (23 December):** Started. Its colour and type tables were read (colour rows 7, 81 and 83; type rows 3, 9 and 13 were the candidates). Not applied yet: the final choice follows the owner's pick.
 
 ### 10. garrytan/gstack
 
@@ -114,6 +115,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - It produces: Three variants shown side by side; the owner's choice recorded
 - Proof: The three pictures and the choice
 - Limits: Its own browser program is not run; my test viewer takes its place.
+- **Status (23 December):** Used in part. Three looks were made and the owner's taste written down, as its first three steps ask. Its own tools were not run and only its section headings were read.
 
 ### 11. anthropics/skills
 
@@ -123,6 +125,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Ground the design in the subject, plan, review against the brief, build, then cut what does not earn its place.
 - It produces: The chosen variant, refined
 - Proof: Its self-critique list, answered
+- **Status (23 December):** In use. The installed `frontend-design` skill was loaded and followed for the three looks: plan, review against the brief, build, critique from pictures.
 
 ### 12. Nutlope/hallmark
 

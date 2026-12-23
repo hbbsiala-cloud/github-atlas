@@ -53,7 +53,7 @@
   "produces": "docs/design/centre-of-gravity.md, approved by the owner; a task list",
   "proof": "The design document with the owner's approval noted; for each claim, the command and its output",
   "needs": "",
-  "status": "Started. Design draft written by its brainstorming steps: docs/design/centre-of-gravity.md. Waiting for the owner's approval; no code before that."
+  "status": "In use. Design approved by the owner on 23 December; the installed superpowers skill `executing-plans` is loaded for the build (work on a branch, rulings written down, proof before any claim)."
  },
  {
   "order": 5,
@@ -81,7 +81,7 @@
   "produces": "GLOSSARY.md, docs/adr/00NN-centre-of-gravity.md",
   "proof": "The decision record",
   "needs": "",
-  "status": "Waiting: the decision record is written when the owner approves the design."
+  "status": "In use. Decision record 0006 written in its format."
  },
  {
   "order": 7,
@@ -95,7 +95,7 @@
   "produces": "Review findings and a revised design document",
   "proof": "Findings list with what changed for each",
   "needs": "",
-  "status": "prepared"
+  "status": "Running. A second reviewer is applying its review method to the approved design."
  },
  {
   "order": 8,
@@ -109,7 +109,7 @@
   "produces": "DESIGN.md at the project root",
   "proof": "Our file, section for section against theirs",
   "needs": "",
-  "status": "prepared"
+  "status": "Started. GitHub's design file was read for its sections (overview, colours, typography, layout, depth, shapes, components, do and don't). Ours is rewritten in those sections after the owner picks a look."
  },
  {
   "order": 9,
@@ -123,7 +123,7 @@
   "produces": "The colour and type choices in DESIGN.md",
   "proof": "Row references from its tables",
   "needs": "Its search script is a program; I read the tables directly instead.",
-  "status": "prepared"
+  "status": "Started. Its colour and type tables were read (colour rows 7, 81 and 83; type rows 3, 9 and 13 were the candidates). Not applied yet: the final choice follows the owner's pick."
  },
  {
   "order": 10,
@@ -137,7 +137,7 @@
   "produces": "Three variants shown side by side; the owner's choice recorded",
   "proof": "The three pictures and the choice",
   "needs": "Its own browser program is not run; my test viewer takes its place.",
-  "status": "prepared"
+  "status": "Used in part. Three looks were made and the owner's taste written down, as its first three steps ask. Its own tools were not run and only its section headings were read."
  },
  {
   "order": 11,
@@ -151,7 +151,7 @@
   "produces": "The chosen variant, refined",
   "proof": "Its self-critique list, answered",
   "needs": "",
-  "status": "prepared"
+  "status": "In use. The installed `frontend-design` skill was loaded and followed for the three looks: plan, review against the brief, build, critique from pictures."
  },
  {
   "order": 12,

@@ -1,6 +1,6 @@
 # Design: the centre of gravity
 
-Status: DRAFT 2, waiting for the owner's approval. Written 23 December 2026 by following obra/superpowers `brainstorming`. Draft 1 was reviewed by an independent reader working from ECC's architect, planner and evaluator role files; its 11 findings are answered here and in `docs/evidence/review-design-2026-12-23.md`. No code is written before approval.
+Status: APPROVED by the owner on 23 December 2026 (draft 2). His answers to the calls are at the end. Written by following obra/superpowers `brainstorming`; reviewed by an independent reader working from ECC's role files (`docs/evidence/review-design-2026-12-23.md`).
 
 ## What the owner asked, played back
 - One clear place for everything about AI projects on GitHub.
@@ -68,12 +68,13 @@ Nothing is deleted from the repository; hidden parts can come back.
 - Every ring item is a real button, reachable by keyboard in a sensible order, with a text name.
 - The graphite look chosen earlier (decision record 0001, `docs/DESIGN.md`) is replaced by this design; a new decision record says so.
 
-## The owner's calls
-1. **The look** is chosen from three variants at step 3 of the plan.
-2. **Feed, follow and notes:** hidden, as written above, or removed completely?
-3. **The words in the centre:** "GitHub Atlas", or another name? (GitHub asks projects not to use its name in a way that suggests it is theirs.)
-4. **Phones:** (a) the centre on top and two rows of jobs and categories that scroll sideways, nothing circling; or (b) one small circling ring of the 11 jobs, with categories as rows under it.
-5. **Timing:** show the new design first with windows that are thin for most repositories, or fill "what people say" first (it needs a program run and takes longer)?
+## The owner's answers (23 December 2026)
+1. **The look:** to be chosen from the three variants in `docs/design/variants/`.
+2. **Feed, follow and notes:** hidden, not removed.
+3. **The words in the centre:** he proposed "Center of Gravity" and left the final choice to the work. Ruling: "Center of Gravity", with the line "AI on GitHub, in one place" where a description is needed. It says what the site is and does not suggest the site belongs to GitHub. The repository keeps its name for now.
+4. **Phones:** left to the work, with one remark: jobs and categories belong close together, because each job has its own categories. Ruling: on a phone the centre sits on top with the category colours around it as a picture; jobs are a row that scrolls sideways; the picked job's categories are listed right under it; one button opens all 34 categories. Reason, measured: eleven names at a readable 12 pixels do not fit around a ring on a screen 400 pixels wide.
+5. **Timing:** show the new design first; fill missing opinions afterwards.
+- His remark on jobs and categories also changed the wide layout: every category now sits next to the job it serves most, so a job and its categories are neighbours on the rings.
 
 ## Not in this design
 Accounts, comments, new data sources.

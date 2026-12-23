@@ -4,9 +4,9 @@
 - Repository root: this folder (`hbbsiala-cloud/github-atlas`, branch `main`).
 - Standard startup path: read `AGENTS.md`, then `sh init.sh`.
 - Standard verification path: `sh init.sh`, then look at `site/dist/index.html` in dark, light and a narrow window.
-- Current highest-priority work: the centre-of-gravity redesign. Read `task_plan.md`, then `docs/design/centre-of-gravity.md` and `plans/centre-of-gravity.md`. Phase A of `docs/USE-PLAN.md` is done. Next: the owner approves the design (plan step 1).
+- Current highest-priority work: the centre-of-gravity redesign. Read `task_plan.md`, then `docs/design/centre-of-gravity.md` and `plans/centre-of-gravity.md`. Phase A of `docs/USE-PLAN.md` is done. The owner approved the design on 23 December. Work is on the branch `centre-of-gravity`. Next: the owner chooses one of three looks in `docs/design/variants/`.
 - Set aside by the owner: social features (`note-001`, feed work). Do not extend them.
-- Current blocker: the design waits for the owner's approval. The owner allowed four named programs to be run (see `AGENTS.md`).
+- Current blocker: the look waits for the owner's choice. The owner allowed four named programs to be run (see `AGENTS.md`).
 
 ## 2026-12-23, session 6: colour back, repos used with visible effect
 - Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
@@ -78,3 +78,10 @@
 - Evidence captured: `docs/evidence/ecc-harness-audit-before.txt`, `-after.txt`, `ecc-install-plan-minimal-dry-run.json`, `docs/evidence/review-design-2026-12-23.md`.
 - Known risk or unresolved issue: the scorecard's remaining points mostly ask for ECC to be fully installed, for hooks and for GitHub templates; none were added. The security rule 'read every line that will execute' was not met for ECC: I read every place where the two programs run a command, write a file or could use the network, and relied on the isolated run for the rest.
 - Next best step: plan step 1, the owner's approval of the design.
+
+## Session 10 (23 December 2026, night)
+- Goal: the owner approved the design ("I accept all recommendations", hide the feed, name and phone layout left to the work, show the new design first) and asked whether the work is saved in an organised way.
+- Completed: approval and rulings recorded; decision record 0006; branch `centre-of-gravity` created; three looks of the first screen drawn from real data, wide and phone (`docs/design/variants/`); a plain map of the project added to `README.md`.
+- Verification run: `sh init.sh`; the six pictures were looked at; outer-ring slots measure 74 pixels (rule: at least 32) and job discs are at least 26.5 degrees apart after a fix for overlapping discs.
+- Known risk or unresolved issue: the pictures use a stand-in font; no motion and no window exist yet; `docs/DESIGN.md` still describes the old graphite look.
+- Next best step: the owner's choice of look.

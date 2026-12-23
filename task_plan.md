@@ -17,5 +17,13 @@ One clear place for AI on GitHub: we are the centre, jobs and categories circle 
 - [ ] D. Fill in the information (20 to 23)
 - [ ] E. Check everything (24 to 29)
 
+## Rulings (decisions I took where the owner left the choice to the work)
+- Name in the centre: "Center of Gravity". Cost if wrong: one text change.
+- Phones: jobs as a row, the picked job's categories under it, the ring as a picture. Cost if wrong: rebuild of the phone layout only.
+- Each category is placed beside one job, spread so no job is crowded. Cost if wrong: a change of order in one function.
+- Build work is on the branch `centre-of-gravity`, not on `main`, so the public site stays as it is until the first screen is verified.
+- `docs/DESIGN.md` and the contrast measurements wait for the owner's choice of look, because the colour pairs depend on it.
+- gstack's design tools and superpowers' workspace scripts were not used; their steps were followed by hand.
+
 ## Next Step
-The owner reads `docs/design/centre-of-gravity.md` and approves or changes it. Then plan step 2.
+The owner chooses one of the three looks in `docs/design/variants/` (or asks for changes). Then: answer the second design review, rewrite `docs/DESIGN.md` for the chosen look, and start plan step 4 (records).
