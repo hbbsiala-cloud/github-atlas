@@ -10,18 +10,23 @@ Status: APPROVED by the owner on 23 December 2026 (draft 2). His answers to the 
 - The social extras (feed, follow, notes) were added too early and are set aside.
 
 ## First screen
-- **Centre:** the Atlas mark with one line under it: how many repositories, and when the facts were last refreshed.
+- **Centre:** the words "Center of Gravity" with one line under it: how many repositories, and when the facts were last refreshed.
 - **Inner ring: 11 jobs.** **Outer ring: 34 categories**, each in its own colour.
 - **Every ring item has the same size of slot**, big enough to press (at least 32 pixels) and to read its name. How many repositories a category holds is shown as a number and as the thickness of its coloured band, not as the width of its slot. (Sized by count, the smallest category, Backup with 2 repositories, would be about 7 pixels wide.)
-- **If 34 names do not fit one ring** at a readable size, the categories go on two rings. Step 3 of the plan tests this with real names before anything is built.
-- **Motion:** the rings turn slowly and stop when the pointer or keyboard focus is on them. People who ask their device for less motion get still rings.
+- **Where each category sits:** beside its main job. Every category has exactly one main job, written by hand in `data/jobs.json` under `main` so the owner can check and change it (for example: Design and media sits with Designer or creator; Social media with Social media manager). A job can still list more categories than its main ones; those show in its window, not on the ring. "Other and unclear" has no job.
+- **One ring is enough:** tested with the real names, 34 equal slots measure 74 pixels each on a ring 800 pixels across.
+- **Which layout a screen gets** (the rule covers height as well as width):
+  - at least 1100 pixels wide and 900 high: the full ring with the names written around it;
+  - at least 900 wide, but lower than 900: the whole ring on the left with numbers on the jobs, and every job and category named in a list on the right (drawn at 1280 by 720, where names written around the ring would shrink to about 7 pixels);
+  - narrower than 900: the phone layout below.
+- **Motion:** both rings turn together as one piece, slowly, so a category never leaves its job. They stop when the pointer or keyboard focus is on them, and a pause button is always visible (touch screens have no pointer to rest). A name never turns upside down: it flips as it crosses the top or the bottom. People who ask their device for less motion get still rings.
 - **A switch above the rings** with three positions, and a search box that is always visible:
   - **Both** (the start position): jobs inside, categories outside.
   - **Jobs:** only the job ring, larger.
   - **Categories:** only the category ring or rings, larger.
 
 ## What happens when you pick something
-Everything that can be picked opens a window over the page.
+Everything that can be picked opens a window. On a wide screen the window is a panel at the side, so the lit-up rings stay in view; on a phone it covers the screen. One window is open at a time: a new pick replaces it, and the back button returns to the one before. Every window has a visible close button.
 - **A job:** its categories light up on the rings and the others fade. The window shows the job, its categories, and its strongest repositories.
 - **A category:** the window shows a one-line description, its repositories ordered by strength of evidence, and three filters: what people say, security check, and created in 2026 or earlier.
 - **A repository:** the window shows its record:
@@ -34,6 +39,16 @@ Everything that can be picked opens a window over the page.
   7. two buttons: open on GitHub, and copy a brief for my AI.
 - A window closes with Escape or the back button, and every window has its own link.
 - Four categories belong to no job today (50 repositories). Three get a job: lists go to developer and everyday user, finance to founder and data analyst, hardware and robotics to scientist and developer. "Other and unclear" stays reachable through Categories and search only.
+
+## Phones
+- On top: the search box and a List button, then the centre with the 34 category colours around it as a picture (not for pressing).
+- "Your job": the 11 jobs in one row that scrolls sideways; the edge fades to show there is more.
+- Under it: the picked job's categories as rows, main ones first, each with its colour, name and count. Before a job is picked, the rows show the largest categories.
+- One button opens all 34 categories. The three-position switch is not shown on phones: the job row and this button do its work.
+
+## Colour rules (measured on 23 December, before the look is chosen)
+- Words sit on a category colour only where white or dark ink reaches a contrast of 4.5 to 1. Four of the 34 colours reach neither (lowest 4.12), so names sit beside the colour, never on it.
+- A coloured shape must stand out from the page at 3 to 1. Today 8 colours fail on the night background, 2 on white and 4 on pale blue. After the owner picks a look, those shades are adjusted for that background and `pipeline/contrast.py` checks every category colour on every run.
 
 ## How full the windows will be on day one
 Stated plainly, of 575 repositories today:

@@ -10,8 +10,9 @@ Method: anthropics `frontend-design` (plan the palette, type and layout, review 
 
 ## What all three share
 - 34 equal slots on the outer ring, 74 pixels each at this size (the rule was at least 32), names at 13 pixels.
-- Each category sits beside the job it serves most; the number is its repository count.
-- Text on a colour is white or dark, whichever is easier to read on that colour.
+- Each category sits beside its main job (the table is `main` in `data/jobs.json`, written by hand; change it there and run the script again). The number is its repository count.
+- Text on a colour is white or dark, whichever is easier to read; where neither is readable enough, the text sits beside the colour.
+- Each look is drawn three times: wide (1240 by 1240), laptop (1280 by 720, with the names in a list beside the ring) and phone (400 wide).
 
 | | A. Night orrery | B. Daylight colour wheel | C. Bubbles and threads |
 |---|---|---|---|
@@ -26,4 +27,6 @@ Method: anthropics `frontend-design` (plan the palette, type and layout, review 
 
 Checked against the usual machine-made looks: none uses a cream page with a clay accent, a black page with one acid accent, or rows of identical cards. A is the closest to a known pattern (dark with a bright centre); it is kept because a night sky belongs to the subject.
 
-Files: `a-night-wide.png`, `b-wheel-wide.png`, `c-bubbles-wide.png`, the three `*-phone.png`, and `phones-side-by-side.png`.
+Known fault: some category colours are too faint against one background or another (8 on night, 2 on white, 4 on pale blue). They are adjusted once a look is chosen.
+
+Files: the three `*-wide.png`, `*-laptop.png` and `*-phone.png`, plus `laptops-stacked.png` and `phones-side-by-side.png`.

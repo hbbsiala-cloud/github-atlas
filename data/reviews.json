@@ -386,6 +386,41 @@
      "how": "Writing them is a plan task (in the documents; nothing is built yet)"
     }
    ]
+  },
+  {
+   "name": "Centre-of-gravity design, second review (elephant-goldfish method, 23 December)",
+   "items": [
+    {
+     "what": "Approved answers and the phone layout were missing from the document",
+     "state": "fixed",
+     "how": "Status, answers and a Phones section written; phone pictures show search, List and a fading job row"
+    },
+    {
+     "what": "No rule for where a category sits; the pictures claimed 'the job it serves most' but the generator balanced",
+     "state": "fixed",
+     "how": "One main job per category, written by hand in data/jobs.json for the owner to check"
+    },
+    {
+     "what": "Pass rule ignored screen height; names shrink to about 7 pixels on a laptop",
+     "state": "fixed",
+     "how": "Three layouts by width and height; laptop pictures at 1280 by 720"
+    },
+    {
+     "what": "Motion rules incomplete",
+     "state": "fixed",
+     "how": "Rings turn as one piece, pause button, names never upside down"
+    },
+    {
+     "what": "Window rules incomplete",
+     "state": "fixed",
+     "how": "Side panel when wide, close button, one window at a time"
+    },
+    {
+     "what": "Category colours fail contrast in places",
+     "state": "open",
+     "how": "Measured: 4 colours cannot carry text; 8, 2 and 4 colours are too faint on the three backgrounds. Shades are adjusted after the owner picks a look"
+    }
+   ]
   }
  ]
 }

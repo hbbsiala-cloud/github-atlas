@@ -83,7 +83,7 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Put the written design through its review stages before any code is written.
 - It produces: Review findings and a revised design document
 - Proof: Findings list with what changed for each
-- **Status (23 December):** Running. A second reviewer is applying its review method to the approved design.
+- **Status (23 December):** Used once. A second reviewer followed its review stages 6, 7 and 9 on the design and found 3 high and 3 medium faults; five are fixed and one waits for the look (docs/evidence/review-design-2-2026-12-23.md). Its stages 5 and 8 and its fix loops were not used.
 
 ### 8. VoltAgent/awesome-design-md
 

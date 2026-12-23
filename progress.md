@@ -85,3 +85,4 @@
 - Verification run: `sh init.sh`; the six pictures were looked at; outer-ring slots measure 74 pixels (rule: at least 32) and job discs are at least 26.5 degrees apart after a fix for overlapping discs.
 - Known risk or unresolved issue: the pictures use a stand-in font; no motion and no window exist yet; `docs/DESIGN.md` still describes the old graphite look.
 - Next best step: the owner's choice of look.
+- Second design review (elephant-goldfish method) came back: 3 high, 3 medium. Checked each claim. Fixed: main job per category written by hand (`data/jobs.json`), layouts by width and height with laptop pictures, phone pictures with search and List, motion and window rules, contrast constant. Open: category shades too faint on some backgrounds, adjusted after the look is chosen. Record: `docs/evidence/review-design-2-2026-12-23.md`.
