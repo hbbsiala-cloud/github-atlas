@@ -10,11 +10,11 @@
 
 ## Broken or unverified
 - Known defect: none known that blocks use. The hidden feed, follow and notes code is still in the page and cannot run.
-- Unverified path: a screen reader; a real phone; forced colours; the page as published (the branch is not published); a second scoring after the fixes.
+- Unverified path: a screen reader; a real phone; forced colours; the public home page seen fresh in a browser (published on 23 December as cf10d46; only a new data file was confirmed from here); a second scoring after the fixes.
 - Risk for the next session: `main` keeps receiving "Refresh live facts" commits to `data/live.json`; merge or rebase before publishing. `docs/design/centre-of-gravity.md` and `docs/PERSONA.md` describe earlier designs; `docs/DESIGN.md` and decision 7 are current.
 
 ## Next best step
-- Highest-priority unfinished feature: the owner's look at the new screen, then publishing the branch.
+- Highest-priority unfinished feature: the owner's look at the public site (published 23 December), then geo-optimizer on the public address.
 - Why it is next: nothing else can be measured on the public site (geo-optimizer, real phones) until it is published, and the owner decides when.
 - What counts as passing: the owner says publish; `sh init.sh` and the browser test pass on the merged code; the public page shows the map.
 - What must not change during that step: the rule that only GitHub's NOT_FOUND marks a repository as gone; the run rules in `docs/SECURITY.md`.

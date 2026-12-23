@@ -93,3 +93,10 @@
 - Verification run: `sh init.sh` (all checks passed); `python3 tests/browser_check.py` (35 passed, 0 failed); pictures looked at for home, job, category and repository at 1280, 1024, 400 and 320 pixels, dark and light.
 - Known risk or unresolved issue: not tested with a screen reader; not scored again by a reviewer after the fixes; the hidden feed, follow and notes code is still in the page; last30days and geo-optimizer not run; the public site is unchanged (work is on the branch); an activation tool for Windows sits among Developer tools (owner's call).
 - Next best step: the owner looks at the result and says whether to publish.
+
+## Session 12 (23 December 2026, late night)
+- Goal: the owner answered "1" to the question whether the new map should go on the public site.
+- Completed: latest facts merged into the branch; `sh init.sh` and the browser test (35 checks) passed on the merged code; pushed to `main` as cf10d46. GitHub's updater then ran on the new code and saved fresh facts (2e7d762).
+- Verification run: the public address serves `api/j/developer.md`, a file only the new build makes. The home page itself was not seen fresh from here (the fetch returned a stored copy from the afternoon).
+- Known risk or unresolved issue: not tested with a screen reader; hidden feed, follow and notes code still in the page; geo-optimizer can now be run on the public site but has not been; the owner has not yet said whether to keep Microsoft-Activation-Scripts in the catalogue.
+- Next best step: the owner looks at the public site; then geo-optimizer, then removing the hidden code.
