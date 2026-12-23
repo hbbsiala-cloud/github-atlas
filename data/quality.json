@@ -3,156 +3,382 @@
   {
    "pair": "Text on page",
    "need": 4.5,
-   "light": 16.1,
-   "dark": 15.95
+   "light": 14.73,
+   "dark": 15.08
   },
   {
    "pair": "Text on surface",
    "need": 4.5,
-   "light": 17.43,
-   "dark": 14.85
+   "light": 16.07,
+   "dark": 13.85
   },
   {
    "pair": "Text on raised surface",
    "need": 4.5,
-   "light": 14.72,
-   "dark": 13.29
+   "light": 13.58,
+   "dark": 12.22
   },
   {
    "pair": "Muted text on page",
    "need": 4.5,
-   "light": 6.29,
-   "dark": 7.38
+   "light": 5.98,
+   "dark": 8.17
   },
   {
    "pair": "Muted text on surface",
    "need": 4.5,
-   "light": 6.81,
-   "dark": 6.87
+   "light": 6.53,
+   "dark": 7.51
   },
   {
    "pair": "Muted text on raised surface",
    "need": 4.5,
-   "light": 5.75,
-   "dark": 6.15
+   "light": 5.52,
+   "dark": 6.62
   },
   {
    "pair": "Accent text on surface",
    "need": 4.5,
-   "light": 5.59,
-   "dark": 8.85
+   "light": 7.16,
+   "dark": 8.89
   },
   {
    "pair": "Accent text on page",
    "need": 4.5,
-   "light": 5.16,
-   "dark": 9.5
+   "light": 6.57,
+   "dark": 9.68
   },
   {
    "pair": "Text on accent button",
    "need": 4.5,
-   "light": 5.59,
-   "dark": 8.0
+   "light": 7.16,
+   "dark": 8.57
   },
   {
    "pair": "Good on surface",
    "need": 4.5,
    "light": 5.38,
-   "dark": 7.83
+   "dark": 7.47
   },
   {
    "pair": "Info on surface",
    "need": 4.5,
-   "light": 5.67,
-   "dark": 7.69
+   "light": 5.66,
+   "dark": 7.33
   },
   {
    "pair": "Warning on surface",
    "need": 4.5,
-   "light": 5.93,
-   "dark": 8.89
+   "light": 5.92,
+   "dark": 8.47
   },
   {
    "pair": "Danger on surface",
    "need": 4.5,
-   "light": 5.46,
-   "dark": 7.6
+   "light": 5.45,
+   "dark": 7.24
   },
   {
    "pair": "Good on page",
    "need": 4.5,
-   "light": 4.97,
-   "dark": 8.41
+   "light": 4.93,
+   "dark": 8.13
   },
   {
    "pair": "Warning on page",
    "need": 4.5,
-   "light": 5.47,
-   "dark": 9.54
+   "light": 5.43,
+   "dark": 9.22
   },
   {
    "pair": "Danger on page",
    "need": 4.5,
-   "light": 5.04,
-   "dark": 8.16
+   "light": 5.0,
+   "dark": 7.88
   },
   {
    "pair": "Info on page",
    "need": 4.5,
-   "light": 5.23,
-   "dark": 8.26
+   "light": 5.19,
+   "dark": 7.98
   },
   {
    "pair": "Control border on surface",
    "need": 3,
-   "light": 3.72,
-   "dark": 4.2
+   "light": 4.56,
+   "dark": 4.48
   },
   {
    "pair": "Control border on page",
    "need": 3,
-   "light": 3.43,
-   "dark": 4.5
+   "light": 4.18,
+   "dark": 4.88
   },
   {
    "pair": "Focus ring on page",
    "need": 3,
-   "light": 5.16,
-   "dark": 9.5
+   "light": 6.57,
+   "dark": 9.68
   },
   {
    "pair": "Focus ring on raised surface",
    "need": 3,
-   "light": 4.72,
-   "dark": 7.92
+   "light": 6.05,
+   "dark": 7.85
+  },
+  {
+   "pair": "Text on the centre",
+   "need": 4.5,
+   "light": 10.98,
+   "dark": 10.98
+  },
+  {
+   "pair": "Accent text on raised surface",
+   "need": 4.5,
+   "light": 6.05,
+   "dark": 7.85
+  },
+  {
+   "pair": "The centre stands out from the page (its fill when dark, its edge when light)",
+   "need": 3,
+   "light": 16.8,
+   "dark": 10.94
+  },
+  {
+   "pair": "Category colour on page and surface: AI models",
+   "need": 3,
+   "light": 4.16,
+   "dark": 3.69
+  },
+  {
+   "pair": "Category colour on page and surface: Agent tools",
+   "need": 3,
+   "light": 4.62,
+   "dark": 3.32
+  },
+  {
+   "pair": "Category colour on page and surface: Agent skills",
+   "need": 3,
+   "light": 4.02,
+   "dark": 3.82
+  },
+  {
+   "pair": "Category colour on page and surface: Developer tools",
+   "need": 3,
+   "light": 3.43,
+   "dark": 4.48
+  },
+  {
+   "pair": "Category colour on page and surface: Apps and system",
+   "need": 3,
+   "light": 4.36,
+   "dark": 3.52
+  },
+  {
+   "pair": "Category colour on page and surface: Design and media",
+   "need": 3,
+   "light": 3.77,
+   "dark": 4.07
+  },
+  {
+   "pair": "Category colour on page and surface: 3D and games",
+   "need": 3,
+   "light": 3.13,
+   "dark": 5.43
+  },
+  {
+   "pair": "Category colour on page and surface: Science and math",
+   "need": 3,
+   "light": 3.16,
+   "dark": 4.86
+  },
+  {
+   "pair": "Category colour on page and surface: Security",
+   "need": 3,
+   "light": 4.15,
+   "dark": 3.7
+  },
+  {
+   "pair": "Category colour on page and surface: Learning",
+   "need": 3,
+   "light": 3.23,
+   "dark": 6.47
+  },
+  {
+   "pair": "Category colour on page and surface: Social media",
+   "need": 3,
+   "light": 3.24,
+   "dark": 6.05
+  },
+  {
+   "pair": "Category colour on page and surface: Web scraping",
+   "need": 3,
+   "light": 5.13,
+   "dark": 3.14
+  },
+  {
+   "pair": "Category colour on page and surface: Digital marketing",
+   "need": 3,
+   "light": 5.76,
+   "dark": 3.18
+  },
+  {
+   "pair": "Category colour on page and surface: E-commerce",
+   "need": 3,
+   "light": 4.57,
+   "dark": 3.36
+  },
+  {
+   "pair": "Category colour on page and surface: Ads and competitor ads",
+   "need": 3,
+   "light": 3.26,
+   "dark": 4.71
+  },
+  {
+   "pair": "Category colour on page and surface: SEO and AI search",
+   "need": 3,
+   "light": 3.37,
+   "dark": 4.55
+  },
+  {
+   "pair": "Category colour on page and surface: Affiliate and dropshipping",
+   "need": 3,
+   "light": 4.93,
+   "dark": 3.11
+  },
+  {
+   "pair": "Category colour on page and surface: Agent harnesses",
+   "need": 3,
+   "light": 7.24,
+   "dark": 3.14
+  },
+  {
+   "pair": "Category colour on page and surface: Memory",
+   "need": 3,
+   "light": 5.01,
+   "dark": 3.27
+  },
+  {
+   "pair": "Category colour on page and surface: Databases and knowledge",
+   "need": 3,
+   "light": 4.51,
+   "dark": 3.4
+  },
+  {
+   "pair": "Category colour on page and surface: Browser and automation",
+   "need": 3,
+   "light": 4.74,
+   "dark": 3.24
+  },
+  {
+   "pair": "Category colour on page and surface: Sandbox and safety",
+   "need": 3,
+   "light": 5.93,
+   "dark": 3.21
+  },
+  {
+   "pair": "Category colour on page and surface: Voice and translation",
+   "need": 3,
+   "light": 6.4,
+   "dark": 3.15
+  },
+  {
+   "pair": "Category colour on page and surface: Websites and design",
+   "need": 3,
+   "light": 4.21,
+   "dark": 3.65
+  },
+  {
+   "pair": "Category colour on page and surface: Logins and payments",
+   "need": 3,
+   "light": 6.14,
+   "dark": 3.24
+  },
+  {
+   "pair": "Category colour on page and surface: Testing",
+   "need": 3,
+   "light": 4.59,
+   "dark": 3.34
+  },
+  {
+   "pair": "Category colour on page and surface: Monitoring",
+   "need": 3,
+   "light": 3.25,
+   "dark": 5.26
+  },
+  {
+   "pair": "Category colour on page and surface: Backup",
+   "need": 3,
+   "light": 6.94,
+   "dark": 3.17
+  },
+  {
+   "pair": "Category colour on page and surface: Mobile apps",
+   "need": 3,
+   "light": 5.53,
+   "dark": 3.16
+  },
+  {
+   "pair": "Category colour on page and surface: Charts and reports",
+   "need": 3,
+   "light": 4.91,
+   "dark": 3.13
+  },
+  {
+   "pair": "Category colour on page and surface: Lists and collections",
+   "need": 3,
+   "light": 4.46,
+   "dark": 3.44
+  },
+  {
+   "pair": "Category colour on page and surface: Finance",
+   "need": 3,
+   "light": 4.9,
+   "dark": 3.13
+  },
+  {
+   "pair": "Category colour on page and surface: Hardware and robotics",
+   "need": 3,
+   "light": 6.69,
+   "dark": 3.2
+  },
+  {
+   "pair": "Category colour on page and surface: Other and unclear",
+   "need": 3,
+   "light": 4.43,
+   "dark": 3.47
   }
  ],
  "tokens": {
   "light": {
-   "page": "#f6f6f3",
+   "page": "#f3f5fa",
    "surface": "#ffffff",
-   "raised": "#ecece8",
-   "line": "#d8d8d2",
-   "edge": "#85857d",
-   "text": "#1a1a18",
-   "mute": "#5c5b55",
-   "accent": "#0b7285",
+   "raised": "#e8ecf5",
+   "line": "#d2d9e8",
+   "edge": "#6b7594",
+   "text": "#18203a",
+   "mute": "#535d7a",
+   "accent": "#1f4fbf",
    "on-accent": "#ffffff",
+   "sun": "#fbbf24",
+   "on-sun": "#1a1403",
    "good": "#1f7a3a",
    "info": "#3b5bdb",
    "warn": "#8a5a00",
    "bad": "#c92a2a"
   },
   "dark": {
-   "page": "#111110",
-   "surface": "#191918",
-   "raised": "#232321",
-   "line": "#34342f",
-   "edge": "#7d7c74",
-   "text": "#ecece8",
-   "mute": "#a3a29b",
-   "accent": "#3bc9db",
-   "on-accent": "#06262b",
+   "page": "#0e1428",
+   "surface": "#151c36",
+   "raised": "#1d2646",
+   "line": "#2c3761",
+   "edge": "#7682b3",
+   "text": "#e6e9f5",
+   "mute": "#a4adc9",
+   "accent": "#7cc4fa",
+   "on-accent": "#06223a",
+   "sun": "#fbbf24",
+   "on-sun": "#1a1403",
    "good": "#56c271",
    "info": "#91a7ff",
    "warn": "#e5b03c",

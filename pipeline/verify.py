@@ -41,7 +41,7 @@ src = os.path.join(ROOT, "site", "src")
 css = open(os.path.join(src, "styles.css"), encoding="utf-8").read()
 check("fonts.googleapis" not in css and "@import" not in css, "the stylesheet loads nothing from other sites")
 check(len(re.findall(r"!important", css)) <= 5, "the stylesheet does not lean on !important")
-js = open(os.path.join(src, "app.js"), encoding="utf-8").read()
+js = open(os.path.join(src, "app.js"), encoding="utf-8").read() + open(os.path.join(src, "space.js"), encoding="utf-8").read()
 check(not re.search(r"\b20\d\d\b", js), "the page code holds no hard-coded year")
 dist = os.path.join(ROOT, "site", "dist", "index.html")
 if os.path.exists(dist):

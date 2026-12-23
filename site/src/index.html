@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>GitHub Atlas</title>
-<meta name="description" content="GitHub projects in plain words, with what people say, videos and articles, and light security-check results. An independent project.">
+<title>Center of Gravity: AI on GitHub, in one place</title>
+<meta name="description" content="{N} AI repositories from GitHub, sorted by job and by category. Each has a plain description, what people say and a light security check.">
 <meta name="color-scheme" content="dark light">
-<script>try{var t=localStorage.getItem("atlas-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem("atlas-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>/*CSS*/</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"GitHub Atlas","description":"A plain-language catalogue of GitHub projects with community verdicts and light security-check results.","keywords":["GitHub","open source","AI tools","security check"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Center of Gravity","description":"AI repositories from GitHub sorted by job and by category, with what people say and light security-check results.","keywords":["GitHub","open source","AI tools","security check"]}</script>
 </head>
 <body>
 <!--ICONS-->
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="#feed" aria-label="GitHub Atlas, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/><circle cx="18.4" cy="5.6" r="2.4" fill="var(--accent)"/></svg><h1>GitHub Atlas</h1></a>
+<a class="brand" href="#space" aria-label="Center of Gravity, home"><svg class="mark" viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="28" fill="currentColor"/><path d="M210.7 158.1A88 88 0 1 1 158.1 45.3" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round"/><circle cx="207.8" cy="90.8" r="20" fill="var(--sun)"/></svg><h1>Center of Gravity</h1></a>
 <div class="find"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search all repositories" aria-label="Search all repositories" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
 <nav class="tabs" aria-label="Sections">
-<a href="#feed">Feed</a><a href="#explore">Explore</a><a href="#picks">Picks</a><a href="#map">Map</a><a href="#for-ai">For your AI</a><a href="#built-with">Built with</a><a href="#about">About</a>
+<a href="#space">Map</a><a href="#explore">List</a><a href="#picks">Picks</a><a href="#for-ai">For your AI</a><a href="#about">About</a>
 </nav>
 <button class="iconbtn" id="keysbtn" aria-label="Keyboard shortcuts"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></button>
 <button class="iconbtn" id="themebtn" aria-label="Switch to light theme"><svg class="ic" aria-hidden="true"><use id="themeicon" href="#i-sun"/></svg></button>
@@ -26,7 +26,18 @@
 
 <main id="main" class="wrap" tabindex="-1">
 
-<section id="view-feed" aria-labelledby="h-feed">
+<section id="view-space" aria-labelledby="h-space">
+<div class="space">
+<div class="skywrap">
+<div class="sky" id="sky" role="img" aria-label="A map with the jobs around the centre. The list beside it holds the same items."><div class="dust" id="dust"></div><svg class="rings" id="rings" viewBox="0 0 100 100" aria-hidden="true"></svg><div id="bodies"></div><a class="core" id="core" href="#space" tabindex="-1"></a>
+<button class="btn quiet" id="pausebtn" aria-pressed="false"><svg class="ic" aria-hidden="true"><use id="pauseicon" href="#i-pause"/></svg><span id="pauselabel">Stop the sky turning</span></button></div>
+</div>
+<div class="guide" id="guide"><!--STATIC--></div>
+</div>
+<p class="sr" id="where" aria-live="polite"></p>
+</section>
+
+<section id="view-feed" hidden aria-labelledby="h-feed">
 <div class="cols"><div>
 <div class="viewhead"><h2 id="h-feed">Feed</h2><span class="small" id="feednote"></span></div>
 <div class="seg" id="feedkinds" role="group" aria-label="Kind of post"></div>
@@ -123,17 +134,16 @@
 </div></footer>
 
 <nav class="dock" aria-label="Sections">
-<a href="#feed"><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg>Feed</a>
-<a href="#explore"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>Explore</a>
+<a href="#space"><svg class="ic" aria-hidden="true"><use href="#i-orbit"/></svg>Map</a>
+<a href="#explore"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg>List</a>
 <a href="#picks"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Picks</a>
-<a href="#map"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>Map</a>
 <a href="#about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg>About</a>
 </nav>
 
-<dialog id="dlg" aria-labelledby="dlg-title"><div class="sheet" id="sheet"></div></dialog>
+<dialog id="dlg"></dialog>
 <dialog id="keys" aria-labelledby="keys-title"><div class="keys">
 <h2 id="keys-title">Keyboard shortcuts</h2>
-<dl><dt><kbd>/</kbd></dt><dd>Search all repositories</dd><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Move down and up the list</dd><dt><kbd>Enter</kbd></dt><dd>Open the highlighted repository</dd><dt><kbd>f</kbd></dt><dd>Follow or unfollow it</dd><dt><kbd>t</kbd></dt><dd>Switch light and dark</dd><dt><kbd>?</kbd></dt><dd>Show this list</dd><dt><kbd>Esc</kbd></dt><dd>Close</dd></dl>
+<dl><dt><kbd>/</kbd></dt><dd>Search all repositories</dd><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Move down and up the list</dd><dt><kbd>Enter</kbd></dt><dd>Open the highlighted repository</dd><dt><kbd>t</kbd></dt><dd>Switch light and dark</dd><dt><kbd>?</kbd></dt><dd>Show this list</dd><dt><kbd>Esc</kbd></dt><dd>On the map: go back one step</dd></dl>
 <p><button class="btn" id="keys-x">Close</button></p></div></dialog>
 <noscript><div class="crash">This page needs JavaScript to show the catalogue. The same data is in plain files: <a href="llms.txt">llms.txt</a> and <a href="api/projects.json">api/projects.json</a>.</div></noscript>
 <script type="application/json" id="data">/*DATA*/</script>

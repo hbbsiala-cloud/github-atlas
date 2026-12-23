@@ -24,7 +24,59 @@
    20,
    25,
    28
-  ]
+  ],
+  "family": "Build",
+  "about": "You write software. Tools to code, test, remember and automate.",
+  "icon": "code"
+ },
+ {
+  "name": "Scientist or researcher",
+  "cats": [
+   7,
+   0,
+   19,
+   29,
+   32
+  ],
+  "main": [
+   7,
+   0,
+   32
+  ],
+  "family": "Build",
+  "about": "You study and test ideas. Models, research tools and hardware.",
+  "icon": "flask-conical"
+ },
+ {
+  "name": "Security-minded",
+  "cats": [
+   8,
+   21,
+   27
+  ],
+  "main": [
+   8,
+   21
+  ],
+  "family": "Build",
+  "about": "You want to stay safe. Security checks and safe places to run agents.",
+  "icon": "shield-check"
+ },
+ {
+  "name": "Data analyst",
+  "cats": [
+   29,
+   19,
+   11
+  ],
+  "main": [
+   29,
+   19,
+   11
+  ],
+  "family": "Build",
+  "about": "You work with data. Scraping, databases, charts and reports.",
+  "icon": "chart-column"
  },
  {
   "name": "Marketer",
@@ -40,7 +92,10 @@
    12,
    15,
    14
-  ]
+  ],
+  "family": "Grow a business",
+  "about": "You bring customers. Tools for campaigns, search and ads.",
+  "icon": "megaphone"
  },
  {
   "name": "Online seller",
@@ -54,50 +109,10 @@
    13,
    16,
    24
-  ]
- },
- {
-  "name": "Designer or creator",
-  "cats": [
-   5,
-   23,
-   22,
-   6,
-   29
   ],
-  "main": [
-   5,
-   23,
-   6
-  ]
- },
- {
-  "name": "Teacher or student",
-  "cats": [
-   9,
-   7,
-   22,
-   29
-  ],
-  "main": [
-   9,
-   22
-  ]
- },
- {
-  "name": "Scientist or researcher",
-  "cats": [
-   7,
-   0,
-   19,
-   29,
-   32
-  ],
-  "main": [
-   7,
-   0,
-   32
-  ]
+  "family": "Grow a business",
+  "about": "You sell online. Tools for shops, products and payments.",
+  "icon": "shopping-cart"
  },
  {
   "name": "Founder",
@@ -113,7 +128,10 @@
    1,
    26,
    31
-  ]
+  ],
+  "family": "Grow a business",
+  "about": "You run a small company. Agents, monitoring and money tools.",
+  "icon": "rocket"
  },
  {
   "name": "Social media manager",
@@ -125,32 +143,44 @@
   ],
   "main": [
    10
-  ]
+  ],
+  "family": "Grow a business",
+  "about": "You run social accounts. Tools to plan, write and measure posts.",
+  "icon": "share-2"
  },
  {
-  "name": "Security-minded",
+  "name": "Designer or creator",
   "cats": [
-   8,
-   21,
-   27
+   5,
+   23,
+   22,
+   6,
+   29
   ],
   "main": [
-   8,
-   21
-  ]
+   5,
+   23,
+   6
+  ],
+  "family": "Create and learn",
+  "about": "You make things people look at. Tools for images, video, sites and 3D.",
+  "icon": "palette"
  },
  {
-  "name": "Data analyst",
+  "name": "Teacher or student",
   "cats": [
-   29,
-   19,
-   11
+   9,
+   7,
+   22,
+   29
   ],
   "main": [
-   29,
-   19,
-   11
-  ]
+   9,
+   22
+  ],
+  "family": "Create and learn",
+  "about": "You teach or learn. Courses, guides, voice and translation.",
+  "icon": "graduation-cap"
  },
  {
   "name": "Everyday user",
@@ -164,6 +194,9 @@
    4,
    27,
    30
-  ]
+  ],
+  "family": "Create and learn",
+  "about": "You want useful things for daily life. Apps, backups and lists of the best.",
+  "icon": "house"
  }
 ]

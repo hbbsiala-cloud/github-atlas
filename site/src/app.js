@@ -1,5 +1,5 @@
 "use strict";
-/* GitHub Atlas page code. Plain JavaScript, no framework. Every value that comes from data
+/* Center of Gravity page code. Plain JavaScript, no framework. Every value that comes from data
    goes through esc() before it reaches HTML; links go through okLink(); colours through hex(). */
 addEventListener("error", () => {
   if (document.querySelector(".crash")) return;
@@ -98,26 +98,26 @@ const followCount = () => { $("onlyfollow").querySelector("span").textContent = 
 document.addEventListener("click", e => { const b = e.target.closest("[data-f]"); if (b) { e.preventDefault(); toggleFollow(b.dataset.f); } });
 
 /* ---------- state and routing ---------- */
-const state = { tab: "feed", feedKind: "latest", feedFollow: false, feedLimit: 40, onlyFollow: false, q: "", job: "", cats: [], verdict: "", sec: "", lang: "", lic: "", push: "", era: "", sort: "best", maker: "", group: "", groupName: "", view: "rows", limit: PAGE };
+const state = { tab: "space", feedKind: "latest", feedFollow: false, feedLimit: 40, onlyFollow: false, q: "", job: "", cats: [], verdict: "", sec: "", lang: "", lic: "", push: "", era: "", sort: "best", maker: "", group: "", groupName: "", view: "rows", limit: PAGE };
 try { if (localStorage.getItem("atlas-view") == "cards") state.view = "cards"; } catch (e) {}
-const TABS = new Map([["feed", "view-feed"], ["explore", "view-list"], ["picks", "view-list"], ["map", "view-map"], ["for-ai", "view-ai"], ["built-with", "view-built"], ["about", "view-about"]]);
-const TITLES = { feed: "Feed", explore: "Explore", picks: "Picks", map: "Map", "for-ai": "For your AI", "built-with": "Built with", about: "About" };
+const TABS = new Map([["space", "view-space"], ["feed", "view-feed"], ["explore", "view-list"], ["picks", "view-list"], ["map", "view-map"], ["for-ai", "view-ai"], ["built-with", "view-built"], ["about", "view-about"]]);
+const TITLES = { space: "Map", feed: "Feed", explore: "List", picks: "Picks", map: "Map", "for-ai": "For your AI", "built-with": "Built with", about: "About" };
 let hashMoves = 0, openP = null;
 function go(tab) { if (location.hash == "#" + tab) route(); else location.hash = "#" + tab; }
 function showTab() {
   const tab = state.tab;
   for (const id of new Set(TABS.values())) $(id).hidden = id != TABS.get(tab);
   document.querySelectorAll(".tabs a,.dock a").forEach(a => { const t = a.getAttribute("href").slice(1); (t == tab || (t == "about" && a.closest(".dock") && (tab == "for-ai" || tab == "built-with"))) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
-  $("h-list").textContent = tab == "picks" ? "Picks" : "Explore";
-  document.title = TITLES[tab] + " · GitHub Atlas";
+  $("h-list").textContent = tab == "picks" ? "Picks" : "List";
+  document.title = TITLES[tab] + " - Center of Gravity";
   if (TABS.get(tab) == "view-list") render();
 }
 function route() {
   let h = location.hash.slice(1); if (h == "top-picks") h = "picks";
-  if (h.startsWith("p-") && bySlug.has(h.slice(2))) { openSheet(bySlug.get(h.slice(2))); return; }
-  if ($("dlg").open) $("dlg").close();
-  const tab = TABS.has(h) ? h : "feed";
+  const place = spacePlace(h);                          // a job, a category or a repository on the map; null for the other pages
+  const tab = place ? "space" : TABS.has(h) ? h : "space";
   if (tab != state.tab) { state.tab = tab; state.limit = PAGE; showTab(); scrollTo(0, 0); }
+  if (tab == "space") drawSpace(place || { kind: "home" });
 }
 addEventListener("hashchange", () => { hashMoves++; route(); });
 document.querySelector(".skip").addEventListener("click", e => { e.preventDefault(); $("main").focus(); $("main").scrollIntoView(); });
@@ -241,26 +241,8 @@ async function copyText(text, msg, okText) {
   try { await navigator.clipboard.writeText(text); msg.textContent = okText; }
   catch (e) { msg.textContent = "Copying is blocked here. Select the text below and copy it."; let t = msg.nextElementSibling; if (!t || t.tagName != "TEXTAREA") { t = document.createElement("textarea"); t.readOnly = true; t.setAttribute("aria-label", "Text to copy"); t.style.marginTop = "8px"; msg.after(t); } t.value = text; t.select(); }
 }
-let sheetFromApp = false, formDirty = false;
-function openSheet(p) {
-  const d = $("dlg");
-  if (!d.open) sheetFromApp = hashMoves > 0;
-  openP = p; formDirty = false; $("sheet").innerHTML = sheet(p); drawExpList(); drawExpForm(); liveButton(p);
-  $("briefbtn").onclick = () => copyText(brief(p), $("briefmsg"), "Copied. Paste it into your AI.");
-  document.title = p.repo + " · GitHub Atlas";
-  if (!d.open) d.showModal(); else $("dlg-x").focus();
-  d.scrollTop = 0;
-}
-$("dlg").addEventListener("close", () => {
-  openP = null; document.title = TITLES[state.tab] + " · GitHub Atlas";
-  if (!location.hash.startsWith("#p-")) return;           // closed by the Back button: nothing more to do
-  if (sheetFromApp) history.back(); else history.replaceState(null, "", "#" + state.tab);
-});
-$("dlg").addEventListener("click", e => {
-  if (e.target.closest("#dlg-x") || e.target === $("dlg")) { $("dlg").close(); return; }
-  const a = e.target.closest('a[href^="#p-"]');             // moving between repositories keeps one history entry
-  if (a) { e.preventDefault(); location.replace(a.getAttribute("href")); }
-});
+let formDirty = false;
+
 
 /* ---------- experiences: the Claude page keeps a shared store; the public site reads approved GitHub issues ---------- */
 let db = null, uid = null, exp = Object.create(null), mine = {}, mineLoaded = false, notesFailed = false;
@@ -443,7 +425,7 @@ $("onlyfollow").onclick = () => { state.onlyFollow = !state.onlyFollow; state.li
 $("feedkinds").onclick = e => { const b = e.target.closest("button"); if (!b) return; const k = b.dataset.k; if (k == "follow") state.feedFollow = !state.feedFollow; else state.feedKind = k; state.feedLimit = 40; drawFeed(); document.querySelector(`#feedkinds [data-k="${k}"]`)?.focus(); };
 $("feedmore").onclick = () => { state.feedLimit += 80; drawFeed(); };
 const line = p => "- " + p.repo + " (" + cats[p.cat].name + "): " + p.what + " | people say: " + (p.v ? cap(p.v.label) : "not searched") + " | security: " + secState(p).label + " | https://github.com/" + p.repo;
-$("cp-md").onclick = () => copyText("# GitHub Atlas catalogue\nA passed security check is a light check of one version, not proof of safety.\n\n" + projects.map(line).join("\n"), $("cp-msg"), "Copied " + projects.length + " repositories. Paste them into your AI.");
+$("cp-md").onclick = () => copyText("# Center of Gravity catalogue\nA passed security check is a light check of one version, not proof of safety.\n\n" + projects.map(line).join("\n"), $("cp-msg"), "Copied " + projects.length + " repositories. Paste them into your AI.");
 $("cp-json").onclick = () => copyText(JSON.stringify(projects.map(p => ({ repo: p.repo, url: "https://github.com/" + p.repo, category: cats[p.cat].name, what: p.what, stars: starsOf(p), language: langOf(p) || null, licence: licOf(p) || null, created: p.created, people_say: p.v ? cap(p.v.label) : null, security: secState(p).label, version_checked: p.s ? p.s.sha : null, links: p.links.filter(c => !c.auto).map(c => ({ kind: c.kind, url: c.url })) }))), $("cp-msg"), "Copied as JSON.");
 $("cp-follow").onclick = () => { const l = projects.filter(p => follow.has(p.slug)); if (!l.length) { $("cp-msg").textContent = "You follow no repository yet. Open one and press Follow."; return; } copyText(l.map(brief).join("\n\n---\n\n"), $("cp-msg"), "Copied " + l.length + " briefs."); };
 $("mapblocks").onclick = e => { const b = e.target.closest("button"); if (!b) return; clearFilters(); state.cats = [+b.dataset.c]; go("explore"); };
@@ -469,6 +451,7 @@ addEventListener("keydown", e => {
   if (e.key == "/") { e.preventDefault(); $("q").focus(); $("q").select(); }
   else if (e.key == "?") $("keys").showModal();
   else if (e.key == "t") flipTheme();
+  else if (e.key == "Escape" && state.tab == "space") spaceUp();
   else if (list && e.key == "j") move(1);
   else if (list && e.key == "k") move(-1);
   else if (cur && cur.dataset.s && e.key == "Enter" && !t.closest("a,button")) location.hash = "#p-" + cur.dataset.s;
@@ -478,5 +461,6 @@ addEventListener("keydown", e => {
 addEventListener("claude:export", e => e.detail.setRows("#list", projects.map(p => ({ Repository: p.repo, Link: "https://github.com/" + p.repo, Category: cats[p.cat].name, Stars: starsOf(p), Language: langOf(p), Licence: licOf(p), Created: p.created, "What it does": p.what, "What people say": p.v ? cap(p.v.label) : "Not searched", Security: secState(p).label, "Version checked": p.s ? p.s.sha.slice(0, 7) : "" }))));
 const narrow = matchMedia("(max-width:960px)"), foldFilters = () => { $("filters").open = !narrow.matches; };
 foldFilters(); narrow.addEventListener("change", foldFilters);
+/*SPACE*/
 paintTheme(); drawStatic(); status(); showTab(); route(); connect();
 try { const h = window.claude && window.claude.hot; if (h) { h.snapshot(() => ({ q: state.q, job: state.job, cats: state.cats, need: $("need").value })); h.ready(d => { if (!d) return; state.q = String(d.q || ""); state.job = String(d.job || ""); state.cats = Array.isArray(d.cats) ? d.cats.filter(i => Number.isInteger(i) && cats[i]) : []; $("q").value = state.q; if (d.need) $("need").value = String(d.need); render(); }); } } catch (e) {}

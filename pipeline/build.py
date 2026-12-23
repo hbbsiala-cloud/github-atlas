@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Build the website from the data files. No network, no AI. Usage: python3 pipeline/build.py"""
-import hashlib, json, os, re, shutil, time
+import hashlib, html as htmllib, json, os, re, shutil, sys, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from colour import category_shades
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda n: json.load(open(os.path.join(ROOT, "data", n + ".json"), encoding="utf-8"))
 
 def main():
     data = {k: D(k) for k in ("projects", "verdicts", "security", "jobs", "live", "changelog", "content", "test_sheets")}
     cats = D("categories")
+    for c, shades in zip(cats, category_shades(cats)): c.update(shades)   # each colour as shown on the dark page and on the light page
     page = {"cats": cats, "jobs": data["jobs"], "projects": data["projects"], "say": data["verdicts"],
             "sec": data["security"], "live": data["live"], "changelog": data["changelog"],
             "content": data["content"], "sheets": data["test_sheets"],
@@ -16,17 +19,30 @@ def main():
     # the page is written as four source files and published as one
     src = lambda n: open(os.path.join(ROOT, "site", "src", n), encoding="utf-8").read()
     html = src("index.html")
-    for marker, name in (("/*CSS*/", "styles.css"), ("<!--ICONS-->", "icons.svg"), ("/*JS*/", "app.js")):
+    app = src("app.js")
+    assert app.count("/*SPACE*/") == 1, "app.js must contain the place for the map code exactly once"
+    parts = (("/*CSS*/", src("styles.css") + "\n" + src("space.css")), ("<!--ICONS-->", src("icons.svg")), ("/*JS*/", app.replace("/*SPACE*/", src("space.js"))))
+    for marker, part in parts:
         assert html.count(marker) == 1, "index.html must contain %s exactly once" % marker
-        part = src(name)
-        assert "</script" not in part.lower() and "</style" not in part.lower() and "/*DATA*/" not in part, name + " must not close a tag or hold the data marker"
+        assert "</script" not in part.lower() and "</style" not in part.lower() and "/*DATA*/" not in part, marker + " part must not close a tag or hold the data marker"
         html = html.replace(marker, part)
+    # the same content as plain HTML, for readers without JavaScript and for search tools; the page code replaces it
+    e = htmllib.escape; count = lambda ids: sum(1 for p in data["projects"] if p["cat"] in ids)
+    static = ['<h2 id="h-space">AI on GitHub, in one place</h2>', '<p class="lead">%d repositories, sorted by job and by category.</p>' % len(data["projects"])]
+    for j in data["jobs"]:
+        static.append('<h3>%s (%d repositories)</h3><p>%s</p><ul>%s</ul>' % (e(j["name"]), count(j["cats"]), e(j["about"]),
+                      "".join("<li>%s: %s (%d)</li>" % (e(cats[i]["name"]), e(cats[i]["blurb"]), count([i])) for i in j["main"])))
+    static.append('<p>Every repository as plain text: <a href="llms.txt">llms.txt</a>.</p>')
+    assert html.count("<!--STATIC-->") == 1 and html.count("{N}") == 1
+    html = html.replace("<!--STATIC-->", "\n".join(static)).replace("{N}", str(len(data["projects"])))
+    desc = re.search(r'<meta name="description" content="([^"]*)"', html).group(1); title = re.search(r"<title>(.*?)</title>", html).group(1)
+    assert 135 <= len(desc) <= 155 and 40 <= len(title) <= 55, "title %d and description %d characters (seo-skills: 40 to 55 and 135 to 155)" % (len(title), len(desc))
     assert html.count("/*DATA*/") == 1, "page must contain the data marker exactly once"
     dist = os.path.join(ROOT, "site", "dist")
     os.makedirs(os.path.join(dist, "data"), exist_ok=True)
     site = D("site")
-    head = ('<link rel="canonical" href="%s">\n<meta property="og:title" content="GitHub Atlas">\n<meta property="og:type" content="website">\n<meta property="og:url" content="%s">\n'
-            '<meta property="og:description" content="GitHub projects in plain words, with what people say, videos and articles, and light security-check results.">\n<meta name="description"') % (site["url"], site["url"])
+    head = ('<link rel="canonical" href="%s">\n<meta property="og:title" content="Center of Gravity">\n<meta property="og:type" content="website">\n<meta property="og:url" content="%s">\n'
+            '<meta property="og:description" content="AI repositories from GitHub, sorted by job and by category, with what people say and a light security check.">\n<meta name="description"') % (site["url"], site["url"])
     html = html.replace('<meta name="description"', head, 1)
     open(os.path.join(dist, "index.html"), "w", encoding="utf-8").write(html.replace("/*DATA*/", blob))
     open(os.path.join(dist, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>%s</loc><lastmod>%s</lastmod></url></urlset>\n' % (site["url"], time.strftime("%Y-%m-%d", time.gmtime())))
@@ -38,14 +54,14 @@ def main():
         shutil.copy(notices, os.path.join(dist, "NOTICE.md"))
     shutil.copy(os.path.join(ROOT, "data", "live.json"), os.path.join(dist, "data", "live.json"))
     # llms.txt: a plain map of the site for AI search tools (idea from geo-seo-claude)
-    lines = ["# GitHub Atlas", "", "> GitHub projects in plain words, with what people say and light security-check results.", "",
+    lines = ["# Center of Gravity", "", "> AI repositories from GitHub, sorted by job and by category, with what people say and light security-check results.", "",
              "A pass in the security check means no obvious warning signs in one version. It is not proof of safety.", "", "## Projects", ""]
     for p in sorted(data["projects"], key=lambda p: -p["stars"]):
         v = data["verdicts"].get(p["repo"]); s = data["security"].get(p["repo"])
         extra = "; ".join(x for x in (v and "people say: " + v["label"], s and "security: " + ("passed light check" if s["result"] == "passed" else "on hold")) if x)
         lines.append("- [%s](https://github.com/%s): %s (%s)%s" % (p["repo"], p["repo"], p["what"], cats[p["cat"]]["name"], " [" + extra + "]" if extra else ""))
     open(os.path.join(dist, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
-    feed = {"version": "https://jsonfeed.org/version/1.1", "title": "GitHub Atlas: what changed",
+    feed = {"version": "https://jsonfeed.org/version/1.1", "title": "Center of Gravity: what changed",
             "items": [{"id": hashlib.sha1((c["date"] + c["text"]).encode()).hexdigest()[:16], "date_published": c["date"] + "T00:00:00Z", "content_text": c["text"]} for c in data["changelog"]]}
     json.dump(feed, open(os.path.join(dist, "feed.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(dist, "robots.txt"), "w").write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % D("site")["url"])

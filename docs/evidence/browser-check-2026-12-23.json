@@ -1,0 +1,106 @@
+{
+ "passed": 25,
+ "failed": [],
+ "checks": {
+  "home: 11 jobs and 33 category dots in the sky": {
+   "pass": true,
+   "detail": "11 jobs, 33 dots"
+  },
+  "home: the list holds the same 11 jobs": {
+   "pass": true,
+   "detail": ""
+  },
+  "home: nothing in the sky takes keyboard focus": {
+   "pass": true,
+   "detail": ""
+  },
+  "home: headline, sentence and choices visible without scrolling at 1280 by 720": {
+   "pass": true,
+   "detail": ""
+  },
+  "pointer: clicking a job in the sky travels to it, with motion": {
+   "pass": true,
+   "detail": "#j-developer"
+  },
+  "after travel: focus is on the new title": {
+   "pass": true,
+   "detail": ""
+  },
+  "after travel: the place is announced": {
+   "pass": true,
+   "detail": "Developer. 7 main categories."
+  },
+  "keyboard: Tab from the title lands on the first row of the list": {
+   "pass": true,
+   "detail": ""
+  },
+  "keyboard: Enter on a row travels, without motion": {
+   "pass": true,
+   "detail": "#c-developer-tools"
+  },
+  "category: at most 8 named stars": {
+   "pass": true,
+   "detail": "8"
+  },
+  "keyboard: Escape goes back one step": {
+   "pass": true,
+   "detail": ""
+  },
+  "browser Back returns to the category": {
+   "pass": true,
+   "detail": ""
+  },
+  "repository: record opens in the guide, not in a window": {
+   "pass": true,
+   "detail": ""
+  },
+  "repository: trail has four steps": {
+   "pass": true,
+   "detail": ""
+  },
+  "a hostile address shows home and writes nothing into the page": {
+   "pass": true,
+   "detail": ""
+  },
+  "no script error on any view": {
+   "pass": true,
+   "detail": ""
+  },
+  "a visitor whose system asks for light gets the light page": {
+   "pass": true,
+   "detail": ""
+  },
+  "reduced motion: the sky does not turn and the stop button is not needed": {
+   "pass": true,
+   "detail": ""
+  },
+  "the stop button pauses the turning sky and says so": {
+   "pass": true,
+   "detail": ""
+  },
+  "phone: no sideways scrolling": {
+   "pass": true,
+   "detail": "400"
+  },
+  "phone job view: no sideways scrolling": {
+   "pass": true,
+   "detail": ""
+  },
+  "narrow-320: no sideways scrolling": {
+   "pass": true,
+   "detail": "320"
+  },
+  "narrow-320 job view: no sideways scrolling": {
+   "pass": true,
+   "detail": ""
+  },
+  "zoomed to 200% (640 by 360): no sideways scrolling and the title is on screen": {
+   "pass": true,
+   "detail": ""
+  },
+  "JavaScript off: jobs and categories are readable as text": {
+   "pass": true,
+   "detail": ""
+  }
+ }
+}
