@@ -1,20 +1,22 @@
 /* The map. The sky is a square; everything inside is placed and sized in units of its width (cqw),
    so it keeps its proportions on any screen. Only transform and opacity are animated. */
-.space{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:32px;align-items:start;padding:20px 0 48px}
-.skywrap{position:sticky;top:calc(var(--head) + 40px);display:grid;justify-items:center}
-#pausebtn{position:absolute;left:0;bottom:0;z-index:1}
-.sky{position:relative;container-type:inline-size;aspect-ratio:1;width:min(100%,calc(100dvh - var(--head) - 84px));min-width:280px}
+.space{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(380px,36vw,460px));gap:32px;align-items:start;padding:20px 0 48px}
+.skywrap{position:sticky;top:calc(var(--head) + 36px);display:grid;justify-items:center}
+#pausebtn{justify-self:start}
+.skycap{display:none}
+.sky{position:relative;container-type:inline-size;aspect-ratio:1;width:min(100%,calc(100dvh - var(--head) - 112px));min-width:280px}
 .dust{position:absolute;inset:0;color:var(--text);opacity:.6;animation:turn 300s linear infinite}
 .dust svg{width:100%;height:100%;fill:currentColor}
 .sky.still .dust{animation-play-state:paused}
 @keyframes turn{to{transform:rotate(360deg)}}
 .rings{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--line);stroke-width:.25}
 .rings line{stroke-dasharray:.6 1}
-.rings .rest{fill:var(--mute);stroke:none;opacity:.7}
 
 .core{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-content:center;justify-items:center;gap:.5cqw;width:22cqw;height:22cqw;padding:1.6cqw;border-radius:50%;background:var(--sun);color:var(--on-sun);text-align:center;text-decoration:none;line-height:1.2;border:2px solid var(--on-sun);overflow:hidden}
 .core b{font-size:clamp(12px,2.5cqw,18px);font-weight:600;overflow-wrap:anywhere}
-.core span{font-size:clamp(12px,1.9cqw,13px)}
+.core span{font-size:clamp(12px,1.9cqw,13px);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.core .bk{display:flex;align-items:center;gap:3px;color:inherit;opacity:.85}
+.core .bk .ic{width:13px;height:13px}
 .core .ic{width:3.4cqw;height:3.4cqw}
 .at-cat .core,.at-repo .core{background:var(--surface);color:var(--text);border:.9cqw solid var(--c)}
 .at-repo .core span{color:var(--mute)}
@@ -27,14 +29,14 @@
 .b.job .ic{width:3.6cqw;height:3.6cqw;min-width:14px;min-height:14px}
 .b.job{margin-top:1.6cqw}
 .b.moon{width:auto}
-.b.moon::before{content:"";position:absolute;inset:-7px}
 .b.moon .d,.b.planet .d{background:var(--c)}
 .b.planet .d{box-shadow:0 0 0 .7cqw color-mix(in srgb,var(--c) 28%,transparent)}
 .b.planet{margin-top:2.2cqw}
 .b.star{margin-top:1.8cqw}
-.b.star .d{background:var(--text);box-shadow:0 0 0 .6cqw color-mix(in srgb,var(--text) 18%,transparent)}
+.b.star .d{background:var(--c)}
+.b.star.praised .d{outline:2px solid var(--text);outline-offset:3px}
 .b.star .l{font-family:var(--mono);font-weight:400}
-.b.hot .d,.b:focus-visible .d{outline:2px solid var(--accent);outline-offset:3px}
+.b.hot .d,.b.star.hot .d{outline:2px solid var(--accent);outline-offset:3px}
 .b.hot .l{color:var(--accent)}
 .fam{position:absolute;translate:-50% -50%;max-width:11cqw;font-size:clamp(12px,1.9cqw,13px);line-height:1.15;color:var(--mute);text-align:center;pointer-events:none}
 .moving .b{animation:arrive 220ms var(--out) both}
@@ -48,13 +50,12 @@
 
 .guide{min-width:0}
 .guide h2{font-size:26px;font-weight:600;line-height:1.2;display:flex;align-items:center;gap:10px}
-.guide h2:focus{outline:none}
+.guide h2:focus:not(:focus-visible){outline:none}
 .guide .lead{margin-top:8px;color:var(--mute);max-width:52ch}
 .guide .seg{margin-top:16px}
-.guide .seg .btn[aria-current]{border-color:var(--accent);color:var(--accent)}
 .guide h3{margin:26px 0 6px;font-size:14px;font-weight:600;color:var(--mute);letter-spacing:0}
 .trail ol{display:flex;flex-wrap:wrap;gap:4px 0;list-style:none;padding:0;margin:0 0 12px;font-size:14px;color:var(--mute)}
-.trail li+li::before{content:"/";margin:0 8px;color:var(--edge)}
+.trail li+li::before{content:"\203A";margin:0 8px;color:var(--edge)}
 .trail a{color:var(--accent);text-underline-offset:3px}
 .trail [aria-current]{color:var(--text);overflow-wrap:anywhere}
 .plist{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
@@ -77,8 +78,9 @@
 .guide .sheethead{position:static;background:none;padding-top:0}
 .guide #dlg-x,.guide #explist,.guide #expform,.guide .sheet h3:has(+ #explist),.guide .sheet .actions [data-f]{display:none}
 
-@container (max-width:519px){
+@container (max-width:459px){
   .b.job .l,.fam{display:none}
+  .b.moon{pointer-events:none}
   .b{width:25cqw}
   .b .l{max-width:24cqw}
   .core{width:28cqw;height:28cqw}
@@ -89,13 +91,9 @@
 @media (max-width:899px){
   .space{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:8px}
   .skywrap{position:static}
-  .skywrap{padding-bottom:44px}
-  #pausebtn{top:100%;bottom:auto}
-  .sky{width:min(100%,440px)}
+  .skycap{display:block;justify-self:start;margin:4px 0 2px;font-size:18px;font-weight:600}
+  .sky{width:min(100%,440px,calc(100dvh - var(--head) - 150px))}
   .guide h2{font-size:22px}
 }
-@media (prefers-reduced-motion:reduce){
-  .dust{animation:none}
-  .moving .b,.moving .core{animation:fade 160ms linear both;animation-delay:0s!important}
-}
+@media (pointer:coarse){.b.moon{pointer-events:none}}
 @media print{.skywrap{display:none}.space{display:block}}

@@ -1,5 +1,5 @@
 {
- "passed": 26,
+ "passed": 28,
  "failed": [],
  "checks": {
   "home: 11 jobs and 33 category dots in the sky": {
@@ -10,7 +10,7 @@
    "pass": true,
    "detail": ""
   },
-  "home: nothing in the sky takes keyboard focus": {
+  "home: nothing in the sky takes keyboard focus, and no button sits inside the picture": {
    "pass": true,
    "detail": ""
   },
@@ -65,6 +65,14 @@
   "no script error on any view": {
    "pass": true,
    "detail": ""
+  },
+  "single-key shortcuts can be turned off": {
+   "pass": true,
+   "detail": ""
+  },
+  "1024 wide: job names are still shown in the sky": {
+   "pass": true,
+   "detail": "580"
   },
   "a visitor whose system asks for light gets the light page": {
    "pass": true,

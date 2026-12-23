@@ -32,7 +32,7 @@ def main():
     e = htmllib.escape; count = lambda ids: sum(1 for p in data["projects"] if p["cat"] in ids)
     static = ['<h2 id="h-space">AI on GitHub, in one place</h2>', '<p class="lead">%d repositories, sorted by job and by category.</p>' % len(data["projects"])]
     for j in data["jobs"]:
-        static.append('<h3>%s (%d repositories)</h3><p>%s</p><ul>%s</ul>' % (e(j["name"]), count(j["cats"]), e(j["about"]),
+        static.append('<h3>%s (%d repositories)</h3><p>%s</p><ul>%s</ul>' % (e(j["name"]), count(j["main"]), e(j["about"]),
                       "".join("<li>%s: %s (%d)</li>" % (e(cats[i]["name"]), e(cats[i]["blurb"]), count([i])) for i in j["main"])))
     static.append('<p>Every repository as plain text: <a href="llms-full.txt">llms-full.txt</a>. A short guide for AI tools: <a href="llms.txt">llms.txt</a>.</p>')
     assert html.count("<!--STATIC-->") == 1 and html.count("{N}") == 1

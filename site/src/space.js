@@ -8,9 +8,10 @@ const jobBy = new Map(jobs.map(j => [sl(j.name), j])), catBy = new Map(cats.map(
 const mainJob = c => jobs.find(j => j.main.includes(c.id));
 const inCat = c => projects.filter(p => p.cat == c.id);
 const catCount = new Map(cats.map(c => [c.id, inCat(c).length]));
-const jobCount = j => j.cats.reduce((n, id) => n + catCount.get(id), 0);
+const jobCount = j => j.main.reduce((n, id) => n + catCount.get(id), 0);   // a job counts its own main categories, so the jobs add up without counting anything twice
 const praised = p => vLevel(p) == 1 ? 0 : vLevel(p) == 2 ? 1 : 2;   // TOP, then PROMISING; a warning or "too early" earns no lift
 const best = (a, b) => praised(a) - praised(b) || starsOf(b) - starsOf(a);
+const starSize = p => (2 + Math.max(0, Math.log10(Math.max(100, starsOf(p))) - 2) * 1.1).toFixed(2);   // 1 thousand stars and 250 thousand stars look clearly different
 const short = (p, set) => set.filter(o => o.name == p.name).length > 1 ? p.repo : p.name;   // two repositories can share a name
 const FAMILIES = [...new Set(jobs.map(j => j.family))];
 const DEPTH = { home: 0, job: 1, cat: 2, repo: 3 };
@@ -64,11 +65,6 @@ function homeNodes() {
   }
   return { nodes: out, lines, fams };
 }
-function dustDots(n, seed) {                              // decoration only: small still dots that stand for the repositories not named in the sky
-  let s = seed; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647, out = [];
-  for (let i = 0; i < n; i++) { const [x, y] = at(rnd() * 360, 39 + rnd() * 8); out.push(`<circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${(.28 + rnd() * .3).toFixed(2)}"/>`); }
-  return out.join("");
-}
 
 /* ---- the panel: the readable list that holds everything the sky shows, and more ---- */
 const trail = pl => {
@@ -117,7 +113,7 @@ function drawSpace(pl) {
     const h = homeNodes(); nodes = h.nodes;
     extra = `<circle cx="50" cy="50" r="33.5"/><circle cx="50" cy="50" r="46.5"/>${h.lines.join("")}`;
     core = `<b>Center of Gravity</b><span>${many(projects.length, "repository", "repositories")}</span>`;
-    label = `A map with ${jobs.length} jobs in three groups around the centre, and their categories on the outer ring.`;
+    label = `A map with ${jobs.length} jobs in three groups around the centre. Small coloured dots on the outer ring stand for each job's categories. The list beside it holds the jobs; choose By category there to list the categories.`;
     say = pl.by ? "All categories, grouped by job." : "Home. " + jobs.length + " jobs in three groups.";
     nodes.fams = h.fams;
   } else if (pl.kind == "job") {
@@ -125,32 +121,33 @@ function drawSpace(pl) {
     nodes = j.main.map((id, i) => { const c = cats[id]; return { ...spots[i], k: "c-" + sl(c.name), href: "#c-" + sl(c.name), name: c.name, sub: many(catCount.get(id), "repository", "repositories"), cls: "planet", tint: tint(c), size: (6 + Math.sqrt(catCount.get(id)) * .95).toFixed(2), label: `${esc(c.name)}<span class="mono">${catCount.get(id)}</span>` }; });
     extra = `<circle cx="50" cy="50" r="30"/>`;
     core = `${ic(j.icon)}<b>${esc(j.name)}</b><span>${many(jobCount(j), "repository", "repositories")}</span>`;
-    label = `${j.name} in the centre with its ${many(j.main.length, "main category", "main categories")} around it.`; say = `${j.name}. ${many(j.main.length, "main category", "main categories")}.`;
+    label = `${j.name} in the centre with its ${many(j.main.length, "main category", "main categories")} around it. The list beside it holds the same items.`; say = `${j.name}. ${many(j.main.length, "main category", "main categories")}.`;
   } else if (pl.kind == "cat") {
     const c = pl.cat, all = inCat(c).sort(best), top = all.slice(0, 8), spots = ring(top.length, 30);
-    nodes = top.map((p, i) => ({ ...spots[i], k: "p-" + p.slug, href: "#p-" + p.slug, name: p.repo, sub: fmt(starsOf(p)) + " stars", cls: "star", size: (2.2 + Math.log10(Math.max(10, starsOf(p))) * .62).toFixed(2), label: esc(short(p, top)) }));
-    extra = `<circle cx="50" cy="50" r="30"/><g class="rest">${dustDots(all.length - top.length, 7 + c.id)}</g>`;
+    nodes = top.map((p, i) => ({ ...spots[i], k: "p-" + p.slug, href: "#p-" + p.slug, name: p.repo, sub: p.what, cls: "star" + (praised(p) < 2 ? " praised" : ""), tint: tint(c), size: starSize(p), label: esc(short(p, top)) }));
+    extra = `<circle cx="50" cy="50" r="30"/>`;
     core = `<b>${esc(c.name)}</b><span>${many(all.length, "repository", "repositories")}</span>`;
     $("core").style.cssText = tint(c);
-    label = `${c.name} in the centre with its ${top.length} strongest repositories around it.`; say = `${c.name}. ${many(all.length, "repository", "repositories")}.`;
+    label = `${c.name} in the centre with ${top.length} of its repositories around it: reviewed ones first, then the most starred. The list beside it holds all of them.`; say = `${c.name}. ${many(all.length, "repository", "repositories")}.`;
     upTo = hrefOf(parentOf(pl));
   } else {
     const p = pl.p, near = [...new Set([...related(p), ...projects.filter(o => o.owner == p.owner && o !== p), ...inCat(cats[p.cat]).filter(o => o !== p).sort(best)])].slice(0, 6), spots = ring(near.length, 30);
-    nodes = near.map((o, i) => ({ ...spots[i], k: "p-" + o.slug, href: "#p-" + o.slug, name: o.repo, sub: fmt(starsOf(o)) + " stars", cls: "star", size: (2.2 + Math.log10(Math.max(10, starsOf(o))) * .62).toFixed(2), label: esc(short(o, near)) }));
+    nodes = near.map((o, i) => ({ ...spots[i], k: "p-" + o.slug, href: "#p-" + o.slug, name: o.repo, sub: o.what, cls: "star" + (praised(o) < 2 ? " praised" : ""), tint: tint(cats[o.cat]), size: starSize(o), label: esc(short(o, near)) }));
     extra = near.length ? `<circle cx="50" cy="50" r="30"/>` : "";
     core = `<span>${esc(p.owner)}</span><b class="mono">${esc(p.name)}</b><span>${fmt(starsOf(p))} stars</span>`;
     $("core").style.cssText = tint(cats[p.cat]);
-    label = `${p.repo} in the centre${near.length ? ` with ${many(near.length, "repository", "repositories")} around it that are similar, by the same owner or in the same category` : ""}.`; say = p.repo + ".";
+    label = `${p.repo} in the centre${near.length ? ` with ${many(near.length, "repository", "repositories")} around it that are similar, by the same owner or in the same category` : ""}. The list beside it holds the record.`; say = p.repo + ".";
     upTo = hrefOf(parentOf(pl));
   }
   if (pl.kind == "home" || pl.kind == "job") $("core").style.cssText = "";
   const moving = !first && moved && performance.now() - lastPointer < 900;    // keyboard moves and first paint get no animation (emilkowalski: frequency rule)
   $("sky").className = "sky at-" + pl.kind + (moving ? " moving" : "") + ($("sky").classList.contains("still") ? " still" : "");
-  $("sky").setAttribute("aria-label", label + " The list beside it holds the same items.");
+  $("sky").setAttribute("aria-label", label);
   $("rings").innerHTML = extra;
   $("bodies").innerHTML = nodes.map((o, i) => node(o, i, dir)).join("") + (nodes.fams || []).map(f => `<span class="fam" style="left:${f.xy[0].toFixed(2)}%;top:${f.xy[1].toFixed(2)}%">${esc(f.name)}</span>`).join("");
+  if (pl.kind != "home") core = `<span class="bk">${ic("arrow-left")}Back</span>` + core;
   $("core").innerHTML = core; $("core").dataset.rest = core; $("core").href = upTo;
-  $("core").title = pl.kind == "home" ? "" : "Go back one step";
+  $("skycap").textContent = pl.kind == "home" ? "" : pl.kind == "job" ? pl.job.name : pl.kind == "cat" ? pl.cat.name : pl.p.repo;
   const panel = $("guide");
   if (pl.kind == "repo") {
     panel.innerHTML = trail(pl) + `<div class="sheet" id="sheet">${sheet(pl.p)}</div>`;
@@ -180,6 +177,7 @@ vs.addEventListener("pointerdown", () => { lastPointer = performance.now(); });
 vs.addEventListener("click", e => {
   const f = e.target.closest("[data-flt]"); if (!f || !here || here.kind != "cat") return;
   catFilter[f.dataset.flt] = !catFilter[f.dataset.flt]; f.setAttribute("aria-pressed", catFilter[f.dataset.flt]); $("catlist").innerHTML = catList(here.cat);
+  $("where").textContent = many($("catlist").querySelectorAll(".prow").length, "repository", "repositories") + " shown.";
 });
 
 /* ---- the slow turning sky: one decoration layer, with an off switch that is remembered ---- */
@@ -190,7 +188,7 @@ vs.addEventListener("click", e => {
   let off = false; try { off = localStorage.getItem("cog-still") == "1"; } catch (e) {}
   const paint = () => {
     $("sky").classList.toggle("still", off); $("pausebtn").setAttribute("aria-pressed", off);
-    $("pauselabel").textContent = off ? "Let the sky turn" : "Stop the sky turning"; $("pauseicon").setAttribute("href", off ? "#i-play" : "#i-pause");
+    $("pauselabel").textContent = off ? "Let the stars turn" : "Stop the stars turning"; $("pauseicon").setAttribute("href", off ? "#i-play" : "#i-pause");
     $("pausebtn").hidden = still.matches;
   };
   $("pausebtn").onclick = () => { off = !off; try { localStorage.setItem("cog-still", off ? "1" : "0"); } catch (e) {} paint(); };
