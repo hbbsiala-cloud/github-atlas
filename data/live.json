@@ -1,1650 +1,4876 @@
 {
- "checked": "2026-12-23T12:21:57Z",
- "mode": "git",
+ "checked": "2026-12-23T16:05:29Z",
+ "mode": "api",
  "repos": {
   "anthropics/rattle": {
-   "head": "3237c1496b"
+   "stars": 32158,
+   "pushed": "2026-12-17",
+   "head": "3237c1496b",
+   "licence": "Apache-2.0"
   },
   "Niko1221/Strata": {
-   "head": "715c2c3b1d"
+   "stars": 68279,
+   "pushed": "2026-12-23",
+   "head": "715c2c3b1d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.2.40",
+    "date": "2026-12-23",
+    "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.40"
+   }
   },
   "NandhaKishorM/laya": {
-   "head": "94d7f2cbff"
+   "stars": 36492,
+   "pushed": "2026-12-22",
+   "head": "94d7f2cbff",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.6.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0"
+   }
   },
   "deepseek-ai/DeepInfer": {
-   "head": "cdd32f0ce5"
+   "stars": 28212,
+   "pushed": "2026-12-16",
+   "head": "cdd32f0ce5",
+   "licence": "Apache-2.0"
   },
   "Edge0-AI/Edge0": {
-   "head": "4d83fa7af3"
+   "stars": 11660,
+   "pushed": "2026-12-01",
+   "head": "4d83fa7af3",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.3.2",
+    "date": "2026-11-28",
+    "url": "https://github.com/Edge0-AI/Edge0/releases/tag/v0.3.2"
+   }
   },
   "jaredpalmer/kev": {
-   "head": "c81e69a959"
+   "stars": 10950,
+   "pushed": "2026-12-23",
+   "head": "c81e69a959",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "kev-1.0",
+    "date": "2026-10-01",
+    "url": "https://github.com/jaredpalmer/kev/releases/tag/kev-1.0"
+   }
   },
   "alesha-pro/llm.asm": {
-   "head": "bef7bf02b4"
+   "stars": 9435,
+   "pushed": "2026-12-23",
+   "head": "27dd4b655f",
+   "licence": "NOASSERTION"
   },
   "jesdga95/basalt": {
-   "head": "9fdf5aa9d8"
+   "stars": 9555,
+   "pushed": "2026-12-23",
+   "head": "3033a4906c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.11.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/jesdga95/basalt/releases/tag/v0.11.0"
+   }
   },
   "huggingface/pybot": {
-   "head": "7d63c7fbeb"
+   "stars": 1355,
+   "pushed": "2026-11-16",
+   "head": "7d63c7fbeb",
+   "licence": "Apache-2.0"
   },
   "ccch1mneyyy/dsh-Go": {
    "gone": true
   },
   "yetone/magpie": {
-   "head": "ce91a29fda"
+   "stars": 51598,
+   "pushed": "2026-12-23",
+   "head": "e154da4852",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.7220",
+    "date": "2026-12-23",
+    "url": "https://github.com/yetone/magpie/releases/tag/v0.1.7220"
+   }
   },
   "walidboulanouar/freefall": {
-   "head": "9c4912dd4a"
+   "stars": 41300,
+   "pushed": "2026-12-23",
+   "head": "9c4912dd4a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+   }
   },
   "deepseek-ai/dsh-superagent-prototype": {
-   "head": "8c32a9dc5d"
+   "stars": 25703,
+   "pushed": "2026-11-03",
+   "head": "8c32a9dc5d",
+   "licence": "MIT"
   },
   "browser-use/jev-ultrafast": {
-   "head": "86e0096bf0"
+   "stars": 25117,
+   "pushed": "2026-11-30",
+   "head": "86e0096bf0",
+   "licence": "MIT"
   },
   "microsoft/FreeHand": {
-   "head": "1c8c647b2e"
+   "stars": 14347,
+   "pushed": "2026-12-23",
+   "head": "b551535ec2",
+   "licence": "MIT"
   },
   "wangzan101/Mika": {
-   "head": "cf4a1eecc6"
+   "stars": 12059,
+   "pushed": "2026-12-23",
+   "head": "46389560ab",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.1.72",
+    "date": "2026-12-22",
+    "url": "https://github.com/wangzan101/Mika/releases/tag/v0.1.72"
+   }
   },
   "Fei-Craft/DS-Bot": {
-   "head": "e818174f1d"
+   "stars": 10940,
+   "pushed": "2026-12-23",
+   "head": "e818174f1d",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.15",
+    "date": "2026-12-20",
+    "url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.15"
+   }
   },
   "mdiri-ai/SoduWork": {
-   "head": "88d14fb713"
+   "stars": 10434,
+   "pushed": "2026-12-23",
+   "head": "7ca56e777b",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.14.2",
+    "date": "2026-12-10",
+    "url": "https://github.com/mdiri-ai/SoduWork/releases/tag/v1.14.2"
+   }
   },
   "microsoft/TokenEconomizer": {
-   "head": "7cdeb26438"
+   "stars": 9659,
+   "pushed": "2026-12-18",
+   "head": "7cdeb26438",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-10-26",
+    "url": "https://github.com/microsoft/TokenEconomizer/releases/tag/v0.1.0"
+   }
   },
   "heydamir/unslop": {
-   "head": "7b01aa91a3"
+   "stars": 33175,
+   "pushed": "2026-12-18",
+   "head": "7b01aa91a3",
+   "licence": "CC-BY-4.0"
   },
   "janestreet/agent_skills": {
-   "head": "45a7e47ad1"
+   "stars": 21414,
+   "pushed": "2026-11-30",
+   "head": "45a7e47ad1",
+   "licence": "MIT"
   },
   "kajisho5/ffmpeg-skill": {
-   "head": "6e452fe4f3"
+   "stars": 18590,
+   "pushed": "2026-12-23",
+   "head": "6e452fe4f3",
+   "licence": "MIT",
+   "release": {
+    "tag": "v4.40.43",
+    "date": "2026-12-19",
+    "url": "https://github.com/kajisho5/ffmpeg-skill/releases/tag/v4.40.43"
+   }
   },
   "Jakeschincariol/instagram-agent-skill": {
-   "head": "d03c56bb59"
+   "stars": 14155,
+   "pushed": "2026-09-13",
+   "head": "d03c56bb59",
+   "licence": "MIT"
   },
   "Jakeschincariol/youtube-agent-skill": {
-   "head": "a2feb21049"
+   "stars": 11173,
+   "pushed": "2026-09-16",
+   "head": "a2feb21049",
+   "licence": "MIT"
   },
   "kaankiziltug/logo-design-skill": {
-   "head": "9e92d677c1"
+   "stars": 9890,
+   "pushed": "2026-12-07",
+   "head": "9e92d677c1",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.4.5",
+    "date": "2026-10-20",
+    "url": "https://github.com/kaankiziltug/logo-design-skill/releases/tag/v1.4.5"
+   }
   },
   "github/lever": {
-   "head": "cdee04ac3d"
+   "stars": 312,
+   "pushed": "2026-12-16",
+   "head": "cdee04ac3d",
+   "licence": "MIT"
   },
   "NVlabs/Skill2Env": {
-   "head": "8cef4aeeb1"
+   "stars": 250,
+   "pushed": "2026-12-22",
+   "head": "8cef4aeeb1",
+   "licence": "Apache-2.0"
   },
   "storytold/craft-anything": {
-   "head": "1b08a293b8"
+   "stars": 55211,
+   "pushed": "2026-12-23",
+   "head": "7d7a8dc8af",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.7.0",
+    "date": "2026-12-08",
+    "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0"
+   }
   },
   "google/elephant-goldfish-model": {
-   "head": "b60338cdfb"
+   "stars": 28057,
+   "pushed": "2026-12-22",
+   "head": "b60338cdfb",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/google/elephant-goldfish-model/releases/tag/v0.2.0"
+   }
   },
   "libracoder/kiri": {
-   "head": "f9c62f2755"
+   "stars": 18841,
+   "pushed": "2026-12-23",
+   "head": "f9c62f2755",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.3.4",
+    "date": "2026-12-22",
+    "url": "https://github.com/libracoder/kiri/releases/tag/v0.3.4"
+   }
   },
   "erkamyaman/rust-anything": {
-   "head": "4794121998"
+   "stars": 18147,
+   "pushed": "2026-12-23",
+   "head": "4a1bacbe45",
+   "licence": "MIT",
+   "release": {
+    "tag": "v6.3.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/erkamyaman/rust-anything/releases/tag/v6.3.0"
+   }
   },
   "l0ng-ai/openidea": {
-   "head": "bbdde22335"
+   "stars": 16694,
+   "pushed": "2026-12-23",
+   "head": "5cd89e3a64",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.1.62",
+    "date": "2026-12-21",
+    "url": "https://github.com/l0ng-ai/openidea/releases/tag/v0.1.62"
+   }
   },
   "rokartur/rscode": {
-   "head": "336994f327"
+   "stars": 15284,
+   "pushed": "2026-12-23",
+   "head": "048931a507",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.151.0.5",
+    "date": "2026-12-21",
+    "url": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.5"
+   }
   },
   "anomalyco/rune": {
-   "head": "6e57ad774e"
+   "stars": 14196,
+   "pushed": "2026-12-23",
+   "head": "6e57ad774e",
+   "licence": "MIT"
   },
   "aws/aws-emulator": {
-   "head": "dc9cc800f0"
+   "stars": 11111,
+   "pushed": "2026-12-23",
+   "head": "0749643a68",
+   "licence": "CC0-1.0",
+   "release": {
+    "tag": "v1.0.1371",
+    "date": "2026-12-23",
+    "url": "https://github.com/aws/aws-emulator/releases/tag/v1.0.1371"
+   }
   },
   "zai-org/ZCode": {
-   "head": "82a618d439"
+   "stars": 9269,
+   "pushed": "2026-12-07",
+   "head": "82a618d439",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v4.0.0",
+    "date": "2026-11-23",
+    "url": "https://github.com/zai-org/ZCode/releases/tag/v4.0.0"
+   }
   },
   "indexable-inc/blaze": {
-   "head": "25dc7f0a1c"
+   "stars": 3467,
+   "pushed": "2026-12-23",
+   "head": "8e2af4704b",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.20261222.2",
+    "date": "2026-12-23",
+    "url": "https://github.com/indexable-inc/blaze/releases/tag/v0.20261222.2"
+   }
   },
   "Gathin23/cleanyourtv": {
-   "head": "2e51b2920d"
+   "stars": 66249,
+   "pushed": "2026-12-21",
+   "head": "2e51b2920d",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v3.8.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0"
+   }
   },
   "KnifeLemon/Filee": {
-   "head": "4d070840fc"
+   "stars": 38786,
+   "pushed": "2026-12-23",
+   "head": "22ebfd51d5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.7.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/KnifeLemon/Filee/releases/tag/v2.7.0"
+   }
   },
   "Ray-lea/Argus": {
-   "head": "6fb011937c"
+   "stars": 34182,
+   "pushed": "2026-12-23",
+   "head": "96e4fb65a4",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.9.2",
+    "date": "2026-12-21",
+    "url": "https://github.com/Ray-lea/Argus/releases/tag/v0.9.2"
+   }
   },
   "anefzaoui/misterdownloadmanager": {
-   "head": "c5dd9cf947"
+   "stars": 26746,
+   "pushed": "2026-12-23",
+   "head": "4d684b8049",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v0.6.1",
+    "date": "2026-12-20",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager/releases/tag/v0.6.1"
+   }
   },
   "storytold/pdfcraft": {
-   "head": "edc23bddb6"
+   "stars": 24304,
+   "pushed": "2026-12-23",
+   "head": "edc23bddb6",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.23.2",
+    "date": "2026-12-02",
+    "url": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2"
+   }
   },
   "Koimsurai/Arke": {
-   "head": "a272bf9bec"
+   "stars": 24951,
+   "pushed": "2026-12-23",
+   "head": "a272bf9bec",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.14.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/Koimsurai/Arke/releases/tag/v0.14.2"
+   }
   },
   "storytold/wordcraft": {
-   "head": "971dbbeb8b"
+   "stars": 19616,
+   "pushed": "2026-12-23",
+   "head": "971dbbeb8b",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.21.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/storytold/wordcraft/releases/tag/v0.21.0"
+   }
   },
   "ersinkoc/phonebox": {
-   "head": "47f4a5093c"
+   "stars": 19364,
+   "pushed": "2026-12-23",
+   "head": "60c56842a8",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.13.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/ersinkoc/phonebox/releases/tag/v0.13.0"
+   }
   },
   "gelenmedya/rustyfiles": {
-   "head": "df196c8f97"
+   "stars": 19666,
+   "pushed": "2026-12-23",
+   "head": "f0520df2c1",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.3.3",
+    "date": "2026-12-22",
+    "url": "https://github.com/gelenmedya/rustyfiles/releases/tag/v1.3.3"
+   }
   },
   "pengchujin/aerial-tv": {
-   "head": "311b19bfc0"
+   "stars": 15305,
+   "pushed": "2026-12-23",
+   "head": "311b19bfc0",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.35",
+    "date": "2026-12-23",
+    "url": "https://github.com/pengchujin/aerial-tv/releases/tag/v2.35"
+   }
   },
   "storytold/photocraft": {
-   "head": "2c3091609b"
+   "stars": 85689,
+   "pushed": "2026-12-23",
+   "head": "27daf5bb78",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.24.6",
+    "date": "2026-12-10",
+    "url": "https://github.com/storytold/photocraft/releases/tag/v0.24.6"
+   }
   },
   "lemomo-ai/lemo-opuscar": {
-   "head": "439b98af08"
+   "stars": 32432,
+   "pushed": "2026-11-26",
+   "head": "439b98af08",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v2.0.0",
+    "date": "2026-11-12",
+    "url": "https://github.com/lemomo-ai/lemo-opuscar/releases/tag/v2.0.0"
+   }
   },
   "JuneYaooo/rea-video": {
-   "head": "80deb2b46c"
+   "stars": 21335,
+   "pushed": "2026-12-22",
+   "head": "80deb2b46c",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-11-11",
+    "url": "https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0"
+   }
   },
   "storytold/filmcraft": {
-   "head": "323d3456cd"
+   "stars": 20250,
+   "pushed": "2026-12-22",
+   "head": "323d3456cd",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.21.1",
+    "date": "2026-12-07",
+    "url": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1"
+   }
   },
   "robbietilton/Compositor": {
-   "head": "56447ac7a2"
+   "stars": 19388,
+   "pushed": "2026-12-22",
+   "head": "56447ac7a2",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.1.1",
+    "date": "2026-12-22",
+    "url": "https://github.com/robbietilton/Compositor/releases/tag/v2.1.1"
+   }
   },
   "storytold/lightcraft": {
-   "head": "08e5ca39d0"
+   "stars": 17185,
+   "pushed": "2026-12-23",
+   "head": "56edb9d531",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.23.0",
+    "date": "2026-12-13",
+    "url": "https://github.com/storytold/lightcraft/releases/tag/v0.23.0"
+   }
   },
   "storytold/vectorcraft": {
-   "head": "a655aa73fd"
+   "stars": 12716,
+   "pushed": "2026-12-23",
+   "head": "67dfe5da33",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.27.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/storytold/vectorcraft/releases/tag/v0.27.0"
+   }
   },
   "lnkiai/m3e-canvas": {
-   "head": "05619efc47"
+   "stars": 11259,
+   "pushed": "2026-12-01",
+   "head": "05619efc47",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-11-23",
+    "url": "https://github.com/lnkiai/m3e-canvas/releases/tag/v1.0.0"
+   }
   },
   "openfilm/openfilm": {
-   "head": "36d086b18d"
+   "stars": 11154,
+   "pushed": "2026-12-23",
+   "head": "fe34b2b53d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.5.8",
+    "date": "2026-12-18",
+    "url": "https://github.com/openfilm/openfilm/releases/tag/v0.5.8"
+   }
   },
   "Leonxlnx/cinetic": {
-   "head": "3f7836b6b7"
+   "stars": 11254,
+   "pushed": "2026-12-19",
+   "head": "3f7836b6b7",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.0.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+   }
   },
   "wrong-nebula/sculta": {
-   "head": "3fbe916523"
+   "stars": 36664,
+   "pushed": "2026-12-23",
+   "head": "88c2e18c26",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v0.4.7",
+    "date": "2026-12-14",
+    "url": "https://github.com/wrong-nebula/sculta/releases/tag/v0.4.7"
+   }
   },
   "Droid-Deck/DroidDeck": {
-   "head": "9c8dfc0dc4"
+   "stars": 25629,
+   "pushed": "2026-12-23",
+   "head": "3fcbe6862b",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "0.8.0085",
+    "date": "2026-12-11",
+    "url": "https://github.com/Droid-Deck/DroidDeck/releases/tag/0.8.0085"
+   }
   },
   "tangency-labs/solidcraft": {
-   "head": "eac23bc95d"
+   "stars": 22697,
+   "pushed": "2026-12-23",
+   "head": "6ceaa0cdf6",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.70.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.70.0"
+   }
   },
   "patch-gg/pixelfx": {
-   "head": "5294518ce7"
+   "stars": 13835,
+   "pushed": "2026-11-13",
+   "head": "5294518ce7",
+   "licence": "MIT"
   },
   "rehan-remade/universal-modder": {
-   "head": "a34eae7573"
+   "stars": 10316,
+   "pushed": "2026-12-23",
+   "head": "a34eae7573",
+   "licence": "MIT"
   },
   "storytold/cadcraft": {
-   "head": "5e9f0a0fea"
+   "stars": 9241,
+   "pushed": "2026-12-23",
+   "head": "3505d6ab3f",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.22.1",
+    "date": "2026-12-17",
+    "url": "https://github.com/storytold/cadcraft/releases/tag/v0.22.1"
+   }
   },
   "nexu-io/opengame": {
-   "head": "5040131040"
+   "stars": 7531,
+   "pushed": "2026-12-23",
+   "head": "5040131040",
+   "licence": "Apache-2.0"
   },
   "EL4CTEO/blender-skills": {
-   "head": "04fbfe6f4e"
+   "stars": 7195,
+   "pushed": "2026-12-23",
+   "head": "04fbfe6f4e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.1.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/EL4CTEO/blender-skills/releases/tag/v2.1.2"
+   }
   },
   "azakhary/humanoit": {
-   "head": "ab8ca9cfab"
+   "stars": 7121,
+   "pushed": "2026-12-23",
+   "head": "933db0b9be",
+   "licence": "MIT"
   },
   "shinyobjectz/raea": {
-   "head": "731edb8a0b"
+   "stars": 6526,
+   "pushed": "2026-12-23",
+   "head": "731edb8a0b",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-12-13",
+    "url": "https://github.com/shinyobjectz/raea/releases/tag/v0.2.0"
+   }
   },
   "openai/math": {
-   "head": "25d68c071b"
+   "stars": 21996,
+   "pushed": "2026-12-20",
+   "head": "25d68c071b",
+   "licence": "Apache-2.0"
   },
   "xiaoyang111222/cn-math-taxonomy": {
-   "head": "a95ffbaf2f"
+   "stars": 11467,
+   "pushed": "2026-12-23",
+   "head": "a95ffbaf2f",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "url": "https://github.com/xiaoyang111222/cn-math-taxonomy/releases/tag/v2026.12.11"
+   }
   },
   "elvarofficial/teardown": {
-   "head": "a91262ac11"
+   "stars": 5409,
+   "pushed": "2026-11-25",
+   "head": "a91262ac11",
+   "licence": "MIT"
   },
   "google/anneal": {
-   "head": "67c96c46aa"
+   "stars": 4841,
+   "pushed": "2026-12-22",
+   "head": "67c96c46aa",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "ci-engine-36e62be82a5c",
+    "date": "2026-12-16",
+    "url": "https://github.com/google/anneal/releases/tag/ci-engine-36e62be82a5c"
+   }
   },
   "ashemag/human-atlas": {
-   "head": "1c38bf35c2"
+   "stars": 4765,
+   "pushed": "2026-09-06",
+   "head": "1c38bf35c2",
+   "licence": "MIT"
   },
   "academa-labs/manimgx": {
-   "head": "1fb4dd7327"
+   "stars": 3138,
+   "pushed": "2026-12-21",
+   "head": "1fb4dd7327",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.1",
+    "date": "2026-10-07",
+    "url": "https://github.com/academa-labs/manimgx/releases/tag/v0.1.1"
+   }
   },
   "openai/NavierStokesAndEuler": {
-   "head": "f9e8bc5b38"
+   "stars": 2169,
+   "pushed": "2026-09-10",
+   "head": "f9e8bc5b38",
+   "licence": "Apache-2.0"
   },
   "anthropics/fermats-last-theorem": {
-   "head": "6e837e7535"
+   "stars": 1354,
+   "pushed": "2026-09-24",
+   "head": "6e837e7535",
+   "licence": "Apache-2.0"
   },
   "RosettaCommons/RFD4-Proteina": {
-   "head": "f9c7483ecd"
+   "stars": 671,
+   "pushed": "2026-12-13",
+   "head": "f9c7483ecd",
+   "licence": "BSD-3-Clause"
   },
   "PacesaLab/BindCraft2": {
-   "head": "6725b08be7"
+   "stars": 498,
+   "pushed": "2026-12-14",
+   "head": "6725b08be7",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.4",
+    "date": "2026-10-19",
+    "url": "https://github.com/PacesaLab/BindCraft2/releases/tag/v1.0.4"
+   }
   },
   "Lee-xeo/Claude-Cage": {
-   "head": "49c675c8a0"
+   "stars": 12452,
+   "pushed": "2026-12-23",
+   "head": "96b3b99b7b",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.2.8",
+    "date": "2026-12-22",
+    "url": "https://github.com/Lee-xeo/Claude-Cage/releases/tag/v0.2.8"
+   }
   },
   "gary23w/f-ck_data_brokers": {
-   "head": "0a14e8a792"
+   "stars": 11487,
+   "pushed": "2026-12-23",
+   "head": "42916ea823",
+   "licence": "MIT"
   },
   "Eynnzerr/TelemetryCleaner": {
-   "head": "c057ec15de"
+   "stars": 11172,
+   "pushed": "2026-12-16",
+   "head": "c057ec15de",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.7",
+    "date": "2026-12-16",
+    "url": "https://github.com/Eynnzerr/TelemetryCleaner/releases/tag/v1.7"
+   }
   },
   "anthropics/oss-scanner": {
-   "head": "2a4d38ff36"
+   "stars": 2080,
+   "pushed": "2026-12-23",
+   "head": "fd7711806c",
+   "licence": "Apache-2.0"
   },
   "huggingface/safeagents": {
-   "head": "56950508b6"
+   "stars": 470,
+   "pushed": "2026-12-21",
+   "head": "56950508b6",
+   "licence": "Apache-2.0"
   },
   "aws/credential-daemon": {
-   "head": "f499ab1408"
+   "stars": 217,
+   "pushed": "2026-12-22",
+   "head": "f499ab1408",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-14",
+    "url": "https://github.com/aws/credential-daemon/releases/tag/v0.4.0"
+   }
   },
   "aws/policy-visualizer": {
-   "head": "be4efdd42d"
+   "stars": 119,
+   "pushed": "2026-12-17",
+   "head": "be4efdd42d",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-11-24",
+    "url": "https://github.com/aws/policy-visualizer/releases/tag/v1.0.0"
+   }
   },
   "eternity4719/HowToLiveBetter": {
-   "head": "c19aac97cb"
+   "stars": 79962,
+   "pushed": "2026-12-23",
+   "head": "008e5d20ca",
+   "licence": "CC-BY-4.0",
+   "release": {
+    "tag": "epub-latest",
+    "date": "2026-09-18",
+    "url": "https://github.com/eternity4719/HowToLiveBetter/releases/tag/epub-latest"
+   }
   },
   "amosblomqvist/learnharness": {
-   "head": "0f4252e283"
+   "stars": 18983,
+   "pushed": "2026-12-20",
+   "head": "0f4252e283",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.9.3",
+    "date": "2026-12-21",
+    "url": "https://github.com/amosblomqvist/learnharness/releases/tag/v0.9.3"
+   }
   },
   "cdyforever/how-to-live-better": {
+   "stars": 15666,
+   "pushed": "2026-12-22",
    "head": "243d6dcc9c"
   },
   "github/copilot-app-for-beginners": {
-   "head": "933a5cd4be"
+   "stars": 217,
+   "pushed": "2026-12-22",
+   "head": "933a5cd4be",
+   "licence": "MIT"
   },
   "KKKKhazix/AIHOT": {
-   "head": "3a1e048e88"
+   "stars": 12495,
+   "pushed": "2026-12-23",
+   "head": "574463302e",
+   "licence": "MIT"
   },
   "ScrapeCreators/social-media-research-skills": {
-   "head": "20905eda7c"
+   "stars": 10028,
+   "pushed": "2026-12-11",
+   "head": "20905eda7c",
+   "licence": "MIT"
   },
   "ZJU-REAL/Easel": {
-   "head": "93bf975c46"
+   "stars": 5563,
+   "pushed": "2026-12-21",
+   "head": "93bf975c46",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-10-12",
+    "url": "https://github.com/ZJU-REAL/Easel/releases/tag/v0.3.0"
+   }
   },
   "cporter202/social-media-scraping-apis": {
+   "stars": 3042,
+   "pushed": "2026-11-30",
    "head": "210352cfef"
   },
   "brightbeanxyz/brightbean-studio": {
-   "head": "24eebade40"
+   "stars": 2755,
+   "pushed": "2026-12-17",
+   "head": "24eebade40",
+   "licence": "AGPL-3.0"
   },
   "trypostit/trypost": {
-   "head": "c28b7e1791"
+   "stars": 1734,
+   "pushed": "2026-12-23",
+   "head": "48f59545ef",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.1.1",
+    "date": "2026-12-21",
+    "url": "https://github.com/trypostit/trypost/releases/tag/v2.1.1"
+   }
   },
   "blacktwist/social-media-skills": {
-   "head": "4f85b07069"
+   "stars": 721,
+   "pushed": "2026-11-05",
+   "head": "4f85b07069",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-05-01",
+    "url": "https://github.com/blacktwist/social-media-skills/releases/tag/v1.3.0"
+   }
   },
   "social-media-skills/skills": {
-   "head": "f28cef2b70"
+   "stars": 661,
+   "pushed": "2026-10-15",
+   "head": "f28cef2b70",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.1",
+    "date": "2026-07-18",
+    "url": "https://github.com/social-media-skills/skills/releases/tag/v1.0.1"
+   }
   },
   "gitroomhq/postiz-agent": {
-   "head": "b6e9573bae"
+   "stars": 632,
+   "pushed": "2026-12-22",
+   "head": "b6e9573bae",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v2.0.38",
+    "date": "2026-12-22",
+    "url": "https://github.com/gitroomhq/postiz-agent/releases/tag/v2.0.38"
+   }
   },
   "Anakin-Inc/anakin": {
-   "head": "a842fc2f1f"
+   "stars": 3733,
+   "pushed": "2026-08-18",
+   "head": "a842fc2f1f",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.1.1",
+    "date": "2026-03-23",
+    "url": "https://github.com/Anakin-Inc/anakin/releases/tag/v0.1.1"
+   }
   },
   "Mahanaicoach/google-maps-scraper-kit": {
-   "head": "afd698eb24"
+   "stars": 2893,
+   "pushed": "2026-12-04",
+   "head": "afd698eb24",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.3.2",
+    "date": "2026-11-10",
+    "url": "https://github.com/Mahanaicoach/google-maps-scraper-kit/releases/tag/v2.3.2"
+   }
   },
   "fastcrw/crw": {
-   "head": "005f621359"
+   "stars": 1411,
+   "pushed": "2026-12-23",
+   "head": "5624f0ee7b",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.61.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/fastcrw/crw/releases/tag/v0.61.0"
+   }
   },
   "ScrapingBee/ai-web-scraper": {
+   "stars": 1410,
+   "pushed": "2026-03-13",
    "head": "4003126495"
   },
   "ythx-101/x-tweet-fetcher": {
-   "head": "e1a668d2ae"
+   "stars": 1036,
+   "pushed": "2026-11-12",
+   "head": "e1a668d2ae",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.0.0",
+    "date": "2026-07-05",
+    "url": "https://github.com/ythx-101/x-tweet-fetcher/releases/tag/v3.0.0"
+   }
   },
   "gee-fox/geefox": {
-   "head": "39d63527d9"
+   "stars": 681,
+   "pushed": "2026-12-22",
+   "head": "39d63527d9",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.0.8",
+    "date": "2026-12-21",
+    "url": "https://github.com/gee-fox/geefox/releases/tag/v0.0.8"
+   }
   },
   "ScrapingBee/google-reviews-scraper": {
+   "stars": 600,
+   "pushed": "2026-02-20",
    "head": "4dfb870e40"
   },
   "coreyhaines31/marketingskills": {
-   "head": "52e78c716a"
+   "stars": 67983,
+   "pushed": "2026-12-22",
+   "head": "52e78c716a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.14.65",
+    "date": "2026-12-22",
+    "url": "https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.65"
+   }
   },
   "Ryze-AI-Adgent/marketing-engineering-skills": {
+   "stars": 10135,
+   "pushed": "2026-12-03",
    "head": "07b47516f7"
   },
   "ParthJadhav/app-store-screenshots": {
-   "head": "6c45ef6368"
+   "stars": 8355,
+   "pushed": "2026-12-22",
+   "head": "6c45ef6368",
+   "licence": "MIT"
   },
   "Jakeschincariol/founder-skill": {
-   "head": "fd9385b0cf"
+   "stars": 7024,
+   "pushed": "2026-10-07",
+   "head": "fd9385b0cf",
+   "licence": "MIT"
   },
   "nowork-studio/notfair-plugin": {
-   "head": "9a489f5120"
+   "stars": 4434,
+   "pushed": "2026-12-14",
+   "head": "9a489f5120",
+   "licence": "MIT"
   },
   "ericosiu/ai-marketing-skills": {
-   "head": "def96745ae"
+   "stars": 3988,
+   "pushed": "2026-12-23",
+   "head": "def96745ae",
+   "licence": "MIT"
   },
   "AgriciDaniel/claude-blog": {
-   "head": "c513e548d0"
+   "stars": 3199,
+   "pushed": "2026-12-15",
+   "head": "c513e548d0",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.4.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/AgriciDaniel/claude-blog/releases/tag/v2.4.1"
+   }
   },
   "zubair-trabzada/ai-marketing-claude": {
-   "head": "e5aa0ea4c5"
+   "stars": 3063,
+   "pushed": "2026-03-02",
+   "head": "e5aa0ea4c5",
+   "licence": "MIT"
   },
   "appeeky/aso-skills": {
-   "head": "ed3ede48e2"
+   "stars": 2452,
+   "pushed": "2026-12-01",
+   "head": "ed3ede48e2",
+   "licence": "MIT"
   },
   "elvisun/newsjack": {
-   "head": "48e6e82083"
+   "stars": 1764,
+   "pushed": "2026-12-12",
+   "head": "48e6e82083",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.26",
+    "date": "2026-11-25",
+    "url": "https://github.com/elvisun/newsjack/releases/tag/v0.1.26"
+   }
   },
   "dansugc/reverse-engineer-marketing": {
-   "head": "d7b2d97f6d"
+   "stars": 1681,
+   "pushed": "2026-12-14",
+   "head": "d7b2d97f6d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.2.0",
+    "date": "2026-12-10",
+    "url": "https://github.com/dansugc/reverse-engineer-marketing/releases/tag/v0.2.0"
+   }
   },
   "warmbly/warmbly": {
-   "head": "348c0aef50"
+   "stars": 1289,
+   "pushed": "2026-12-23",
+   "head": "4e310e0782",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.9.38",
+    "date": "2026-12-23",
+    "url": "https://github.com/warmbly/warmbly/releases/tag/v0.9.38"
+   }
   },
   "boringmarketer/boring-marketing-skills": {
-   "head": "bd5aaedab4"
+   "stars": 1129,
+   "pushed": "2026-11-17",
+   "head": "bd5aaedab4",
+   "licence": "MIT"
   },
   "liyupi/ai-promo-video-maker": {
-   "head": "279ba5178c"
+   "stars": 560,
+   "pushed": "2026-10-09",
+   "head": "279ba5178c",
+   "licence": "MIT"
   },
   "feichanggege/ecommerce-visual-copywriting-skill": {
-   "head": "002b9f0f8e"
+   "stars": 1893,
+   "pushed": "2026-12-22",
+   "head": "002b9f0f8e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.0.0",
+    "date": "2026-09-17",
+    "url": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill/releases/tag/v3.0.0"
+   }
   },
   "nexscope-ai/eCommerce-Skills": {
-   "head": "55c38c0fcc"
+   "stars": 1833,
+   "pushed": "2026-12-04",
+   "head": "55c38c0fcc",
+   "licence": "MIT"
   },
   "xixihhhh/clipforge": {
-   "head": "5f4634c25b"
+   "stars": 1747,
+   "pushed": "2026-12-18",
+   "head": "5f4634c25b",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.13.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/xixihhhh/clipforge/releases/tag/v0.13.0"
+   }
   },
   "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit": {
-   "head": "cec98a9cab"
+   "stars": 1669,
+   "pushed": "2026-10-18",
+   "head": "cec98a9cab",
+   "licence": "MIT"
   },
   "filtalgo/Filtmall-Shopping-Skill": {
-   "head": "387fe83112"
+   "stars": 1203,
+   "pushed": "2026-12-22",
+   "head": "387fe83112",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v3.0.4",
+    "date": "2026-12-22",
+    "url": "https://github.com/filtalgo/Filtmall-Shopping-Skill/releases/tag/v3.0.4"
+   }
   },
   "nexscope-ai/Amazon-Skills": {
-   "head": "2bcb8cb019"
+   "stars": 984,
+   "pushed": "2026-11-11",
+   "head": "2bcb8cb019",
+   "licence": "MIT"
   },
   "Shopify/Shopify-AI-Toolkit": {
-   "head": "edc77e4378"
+   "stars": 677,
+   "pushed": "2026-12-17",
+   "head": "edc77e4378",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.7.4",
+    "date": "2026-12-17",
+    "url": "https://github.com/Shopify/Shopify-AI-Toolkit/releases/tag/v2.7.4"
+   }
   },
   "wzj177/ecommerce-image-suite": {
-   "head": "2d508bd990"
+   "stars": 520,
+   "pushed": "2026-08-27",
+   "head": "2d508bd990",
+   "licence": "Apache-2.0"
   },
   "xjli360/sealeap-amazon-skills": {
-   "head": "9b84c9dbcb"
+   "stars": 503,
+   "pushed": "2026-12-06",
+   "head": "9b84c9dbcb",
+   "licence": "MIT"
   },
   "bighadj22/Wocart": {
-   "head": "93a3ee017e"
+   "stars": 447,
+   "pushed": "2026-12-23",
+   "head": "eac24f2bd9",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v9.4.1",
+    "date": "2026-11-11",
+    "url": "https://github.com/bighadj22/Wocart/releases/tag/v9.4.1"
+   }
   },
   "Ryze-AI-Adgent/shopify-mcp": {
-   "head": "3262e634f5"
+   "stars": 269,
+   "pushed": "2026-12-03",
+   "head": "3262e634f5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.2.1",
+    "date": "2026-12-03",
+    "url": "https://github.com/Ryze-AI-Adgent/shopify-mcp/releases/tag/v1.2.1"
+   }
   },
   "xianyu110/ecommerce-image-skills": {
-   "head": "f4566fdc81"
+   "stars": 251,
+   "pushed": "2026-10-08",
+   "head": "f4566fdc81",
+   "licence": "MIT"
   },
   "mvanhorn/last30days-skill": {
-   "head": "d95277f2d6"
+   "stars": 87012,
+   "pushed": "2026-12-23",
+   "head": "d95277f2d6",
+   "licence": "MIT",
+   "release": {
+    "tag": "v5.1.2",
+    "date": "2026-12-21",
+    "url": "https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2"
+   }
   },
   "everyinfra/everyinfra-agent-plugins": {
-   "head": "09eb64365a"
+   "stars": 2175,
+   "pushed": "2026-12-23",
+   "head": "09eb64365a",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-10-21",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/releases/tag/v0.4.0"
+   }
   },
   "zarazhangrui/youtube-digest": {
-   "head": "bb2f7b1aed"
+   "stars": 1905,
+   "pushed": "2026-08-27",
+   "head": "bb2f7b1aed",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.2.0",
+    "date": "2026-08-25",
+    "url": "https://github.com/zarazhangrui/youtube-digest/releases/tag/v1.2.0"
+   }
   },
   "ZeroPointRepo/youtube-skills": {
-   "head": "4f7994b94e"
+   "stars": 1293,
+   "pushed": "2026-11-03",
+   "head": "4f7994b94e",
+   "licence": "MIT"
   },
   "clipy-recorder/video-to-markdown": {
-   "head": "a775820042"
+   "stars": 788,
+   "pushed": "2026-12-06",
+   "head": "a775820042",
+   "licence": "Apache-2.0"
   },
   "JimmySadek/video-fetcher-to-markdown": {
-   "head": "b21f70557c"
+   "stars": 563,
+   "pushed": "2026-12-07",
+   "head": "b21f70557c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.1.0",
+    "date": "2026-12-07",
+    "url": "https://github.com/JimmySadek/video-fetcher-to-markdown/releases/tag/v2.1.0"
+   }
   },
   "ScrapingBee/youtube-scraper-api": {
+   "stars": 188,
+   "pushed": "2026-06-17",
    "head": "cbe76b610c"
   },
   "guimatheus92/mcp-video-analyzer": {
-   "head": "f753ec511e"
+   "stars": 155,
+   "pushed": "2026-12-23",
+   "head": "f753ec511e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.12.1",
+    "date": "2026-11-30",
+    "url": "https://github.com/guimatheus92/mcp-video-analyzer/releases/tag/v0.12.1"
+   }
   },
   "cv-cat/catbus": {
-   "head": "bb994501c4"
+   "stars": 741,
+   "pushed": "2026-12-23",
+   "head": "bb994501c4",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-11-05",
+    "url": "https://github.com/cv-cat/catbus/releases/tag/v0.3.0"
+   }
   },
   "pbeenigg/LittleCrawler": {
-   "head": "7e27bb6f8c"
+   "stars": 768,
+   "pushed": "2026-08-09",
+   "head": "7e27bb6f8c",
+   "licence": "MIT"
   },
   "vakra-dev/reader": {
-   "head": "2e535374cf"
+   "stars": 588,
+   "pushed": "2026-10-06",
+   "head": "2e535374cf",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.3.2",
+    "date": "2026-07-01",
+    "url": "https://github.com/vakra-dev/reader/releases/tag/v0.3.2"
+   }
   },
   "irinabuht12-oss/google-ads-meta-ads-mcp": {
-   "head": "a4911a848c"
+   "stars": 9843,
+   "pushed": "2026-10-27",
+   "head": "a4911a848c",
+   "licence": "MIT"
   },
   "mathiaschu/meta-ads-analyzer": {
-   "head": "9088472dda"
+   "stars": 484,
+   "pushed": "2026-02-26",
+   "head": "9088472dda",
+   "licence": "MIT"
   },
   "TheMattBerman/meta-ads-kit": {
-   "head": "c2349395fb"
+   "stars": 371,
+   "pushed": "2026-12-07",
+   "head": "c2349395fb",
+   "licence": "MIT"
   },
   "Ryze-AI-Adgent/meta-ads-skills": {
-   "head": "d0584d5f42"
+   "stars": 279,
+   "pushed": "2026-12-03",
+   "head": "d0584d5f42",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.2.0",
+    "date": "2026-12-03",
+    "url": "https://github.com/Ryze-AI-Adgent/meta-ads-skills/releases/tag/v1.2.0"
+   }
   },
   "dgtldept/claude-marketing": {
-   "head": "eda04b5b19"
+   "stars": 273,
+   "pushed": "2026-12-15",
+   "head": "eda04b5b19",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.9.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/dgtldept/claude-marketing/releases/tag/v1.9.1"
+   }
   },
   "langchain-ai/paid-media-agent": {
-   "head": "7cc391c452"
+   "stars": 153,
+   "pushed": "2026-12-07",
+   "head": "7cc391c452",
+   "licence": "Apache-2.0"
   },
   "promisingcoder/MetaAdsCollector": {
-   "head": "4af8c8c17e"
+   "stars": 141,
+   "pushed": "2026-12-15",
+   "head": "4af8c8c17e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.7.3",
+    "date": "2026-12-04",
+    "url": "https://github.com/promisingcoder/MetaAdsCollector/releases/tag/v1.7.3"
+   }
   },
   "Ryze-AI-Adgent/meta-ad-library-mcp": {
-   "head": "8d2b2ebe9e"
+   "stars": 139,
+   "pushed": "2026-12-03",
+   "head": "8d2b2ebe9e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.2.0",
+    "date": "2026-12-03",
+    "url": "https://github.com/Ryze-AI-Adgent/meta-ad-library-mcp/releases/tag/v1.2.0"
+   }
   },
   "ScrapeAtlas/social-media-agent-skills": {
-   "head": "025861c135"
+   "stars": 127,
+   "pushed": "2026-12-05",
+   "head": "025861c135",
+   "licence": "MIT"
   },
   "athm793/meta-ads-scraper": {
-   "head": "737feeed5e"
+   "stars": 81,
+   "pushed": "2026-08-01",
+   "head": "737feeed5e",
+   "licence": "Apache-2.0"
   },
   "mrpaidsocial/Meta-Ads-Spy-Claude-Code-Airtable": {
+   "stars": 67,
+   "pushed": "2026-04-24",
    "head": "3b63997e8a"
   },
   "AgriciDaniel/claude-seo": {
-   "head": "f599db7b1f"
+   "stars": 36679,
+   "pushed": "2026-12-23",
+   "head": "f599db7b1f",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.0.0",
+    "date": "2026-12-14",
+    "url": "https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0"
+   }
   },
   "every-app/open-seo": {
-   "head": "0c8af8d291"
+   "stars": 31231,
+   "pushed": "2026-12-21",
+   "head": "0c8af8d291",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.37",
+    "date": "2026-12-21",
+    "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.37"
+   }
   },
   "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
-   "head": "8a417253da"
+   "stars": 13118,
+   "pushed": "2026-12-03",
+   "head": "8a417253da",
+   "licence": "MIT"
   },
   "zubair-trabzada/geo-seo-claude": {
-   "head": "989cae01e8"
+   "stars": 12453,
+   "pushed": "2026-12-23",
+   "head": "989cae01e8",
+   "licence": "MIT"
   },
   "yaojingang/GEOFlow": {
-   "head": "0742bbfca6"
+   "stars": 4357,
+   "pushed": "2026-12-23",
+   "head": "0742bbfca6",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v3.2.1",
+    "date": "2026-11-10",
+    "url": "https://github.com/yaojingang/GEOFlow/releases/tag/v3.2.1"
+   }
   },
   "Illyism/seo-skills": {
-   "head": "2a9cbc690e"
+   "stars": 2680,
+   "pushed": "2026-12-15",
+   "head": "2a9cbc690e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.5.2",
+    "date": "2026-12-14",
+    "url": "https://github.com/Illyism/seo-skills/releases/tag/v1.5.2"
+   }
   },
   "everyinfra/seo-skills": {
-   "head": "8002f7e238"
+   "stars": 2119,
+   "pushed": "2026-12-23",
+   "head": "8002f7e238",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.48.5",
+    "date": "2026-12-14",
+    "url": "https://github.com/everyinfra/seo-skills/releases/tag/v0.48.5"
+   }
   },
   "tsingyuai/growth-lab": {
-   "head": "dea8b1121b"
+   "stars": 1924,
+   "pushed": "2026-11-13",
+   "head": "dea8b1121b",
+   "licence": "Apache-2.0"
   },
   "Auriti-Labs/geo-optimizer-skill": {
-   "head": "a7db2bc7d1"
+   "stars": 1537,
+   "pushed": "2026-12-21",
+   "head": "a7db2bc7d1",
+   "licence": "MIT",
+   "release": {
+    "tag": "v4.34.1",
+    "date": "2026-12-21",
+    "url": "https://github.com/Auriti-Labs/geo-optimizer-skill/releases/tag/v4.34.1"
+   }
   },
   "tigerless-labs/seo-ops": {
+   "stars": 992,
+   "pushed": "2026-12-16",
    "head": "e3b898d301"
   },
   "crawlseo/crawlseo": {
-   "head": "7f06948973"
+   "stars": 753,
+   "pushed": "2026-12-23",
+   "head": "7f06948973",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-08",
+    "url": "https://github.com/crawlseo/crawlseo/releases/tag/v0.4.0"
+   }
   },
   "Affitor/affiliate-skills": {
-   "head": "f4cb063a0e"
+   "stars": 873,
+   "pushed": "2026-10-19",
+   "head": "f4cb063a0e",
+   "licence": "MIT"
   },
   "superjack2050/1688-cli": {
-   "head": "5585466a2e"
+   "stars": 177,
+   "pushed": "2026-08-27",
+   "head": "5585466a2e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.45",
+    "date": "2026-06-16",
+    "url": "https://github.com/superjack2050/1688-cli/releases/tag/v0.1.45"
+   }
   },
   "bhottu/cultiv-tiktok-ai-affiliate-platform": {
-   "head": "967efab9b0"
+   "stars": 104,
+   "pushed": "2026-11-25",
+   "head": "967efab9b0",
+   "licence": "MIT"
   },
   "southernspark-nfxh/aliexpress-auto-listing-skill": {
-   "head": "76dc734472"
+   "stars": 51,
+   "pushed": "2026-08-07",
+   "head": "76dc734472",
+   "licence": "NOASSERTION"
   },
   "Jakeschincariol/ecom-skill": {
-   "head": "464775ec58"
+   "stars": 45,
+   "pushed": "2026-12-06",
+   "head": "464775ec58",
+   "licence": "MIT"
   },
   "malikad778/nexus-inventory": {
-   "head": "60f44c1e69"
+   "stars": 32,
+   "pushed": "2026-05-07",
+   "head": "60f44c1e69",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.1",
+    "date": "2026-02-24",
+    "url": "https://github.com/malikad778/nexus-inventory/releases/tag/v1.0.1"
+   }
   },
   "TommySun630/awesome-tiktok-shop": {
-   "head": "1e2b12f4b6"
+   "stars": 24,
+   "pushed": "2026-11-23",
+   "head": "1e2b12f4b6",
+   "licence": "CC0-1.0"
   },
   "dsers/dsers-mcp-server": {
-   "head": "b570e9f882"
+   "stars": 23,
+   "pushed": "2026-12-01",
+   "head": "b570e9f882",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.8.3",
+    "date": "2026-05-08",
+    "url": "https://github.com/dsers/dsers-mcp-server/releases/tag/v1.8.3"
+   }
   },
   "crevideo/crevideo-reach": {
-   "head": "399a7323b3"
+   "stars": 13,
+   "pushed": "2026-12-11",
+   "head": "399a7323b3",
+   "licence": "MIT"
   },
   "zach22-1999/amazon-skills": {
-   "head": "db1f7d108e"
+   "stars": 286,
+   "pushed": "2026-10-15",
+   "head": "db1f7d108e",
+   "licence": "MIT"
   },
   "Umair706/amazon-omniscient": {
-   "head": "6154250f85"
+   "stars": 66,
+   "pushed": "2026-10-03",
+   "head": "6154250f85",
+   "licence": "NOASSERTION"
   },
   "mattpocock/skills": {
-   "head": "9ea1c1c10c"
+   "stars": 356006,
+   "pushed": "2026-12-23",
+   "head": "688f28b1ff",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.3.2",
+    "date": "2026-10-29",
+    "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+   }
   },
   "Leonxlnx/taste-skill": {
-   "head": "bada7b70eb"
+   "stars": 132766,
+   "pushed": "2026-12-23",
+   "head": "bada7b70eb",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.6.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0"
+   }
   },
   "JuliusBrussee/caveman": {
-   "head": "95227c7c98"
+   "stars": 128403,
+   "pushed": "2026-12-23",
+   "head": "95227c7c98",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v5.1.0",
+    "date": "2026-11-30",
+    "url": "https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0"
+   }
   },
   "addyosmani/agent-skills": {
-   "head": "702dac3bb2"
+   "stars": 126423,
+   "pushed": "2026-12-22",
+   "head": "702dac3bb2",
+   "licence": "MIT",
+   "release": {
+    "tag": "0.6.21",
+    "date": "2026-12-22",
+    "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.21"
+   }
   },
   "tt-a1i/archify": {
-   "head": "bca5338f3e"
+   "stars": 113629,
+   "pushed": "2026-12-23",
+   "head": "bca5338f3e",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v3.4.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/tt-a1i/archify/releases/tag/v3.4.0"
+   }
   },
   "blader/humanizer": {
-   "head": "772ddef05e"
+   "stars": 83823,
+   "pushed": "2026-12-19",
+   "head": "772ddef05e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v5.0.2",
+    "date": "2026-12-19",
+    "url": "https://github.com/blader/humanizer/releases/tag/v5.0.2"
+   }
   },
   "obsidianmd/obsidian-skills": {
-   "head": "43d0e1faa2"
+   "stars": 59714,
+   "pushed": "2026-12-14",
+   "head": "43d0e1faa2",
+   "licence": "MIT",
+   "release": {
+    "tag": "1.2.4",
+    "date": "2026-12-14",
+    "url": "https://github.com/obsidianmd/obsidian-skills/releases/tag/1.2.4"
+   }
   },
   "affaan-m/ECC": {
-   "head": "c2b761e6b5"
+   "stars": 327301,
+   "pushed": "2026-12-23",
+   "head": "88e768f596",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.2.3",
+    "date": "2026-10-01",
+    "url": "https://github.com/affaan-m/ECC/releases/tag/v2.2.3"
+   }
   },
   "tinyhumansai/openhuman": {
-   "head": "737e798ed9"
+   "stars": 43299,
+   "pushed": "2026-12-15",
+   "head": "737e798ed9",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v0.64.15",
+    "date": "2026-10-09",
+    "url": "https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15"
+   }
   },
   "nanocoai/nanoclaw": {
-   "head": "b0137b4633"
+   "stars": 31349,
+   "pushed": "2026-12-23",
+   "head": "e501c28f82",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2026.11.0",
+    "date": "2026-11-20",
+    "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0"
+   }
   },
   "xai-org/grok-build": {
-   "head": "2bdd1d6a63"
+   "stars": 28384,
+   "pushed": "2026-09-29",
+   "head": "2bdd1d6a63",
+   "licence": "Apache-2.0"
   },
   "walkinglabs/learn-harness-engineering": {
-   "head": "fe2c4ebd20"
+   "stars": 27491,
+   "pushed": "2026-11-24",
+   "head": "fe2c4ebd20",
+   "licence": "MIT"
   },
   "1jehuang/jcode": {
-   "head": "a3071040be"
+   "stars": 23891,
+   "pushed": "2026-12-23",
+   "head": "c08761453a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.11.7",
+    "date": "2026-12-19",
+    "url": "https://github.com/1jehuang/jcode/releases/tag/v1.11.7"
+   }
   },
   "dataelement/dsh-desktop": {
-   "head": "8f5c53ca1c"
+   "stars": 21105,
+   "pushed": "2026-12-23",
+   "head": "8f5c53ca1c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.16.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/dataelement/dsh-desktop/releases/tag/v0.16.0"
+   }
   },
   "multica-ai/multica": {
-   "head": "5c2e70b646"
+   "stars": 61509,
+   "pushed": "2026-12-23",
+   "head": "8727fa2e7b",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.17.2",
+    "date": "2026-12-23",
+    "url": "https://github.com/multica-ai/multica/releases/tag/v0.17.2"
+   }
   },
   "HKUDS/nanobot": {
-   "head": "c6bbf0cd56"
+   "stars": 50944,
+   "pushed": "2026-12-23",
+   "head": "1891697f89",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.5.1",
+    "date": "2026-12-14",
+    "url": "https://github.com/HKUDS/nanobot/releases/tag/v0.5.1"
+   }
   },
   "DeusData/codebase-memory-mcp": {
-   "head": "48e8877b3a"
+   "stars": 50300,
+   "pushed": "2026-12-23",
+   "head": "48e8877b3a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.13.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/DeusData/codebase-memory-mcp/releases/tag/v0.13.0"
+   }
   },
   "rohitg00/agentmemory": {
-   "head": "dd6dcb96de"
+   "stars": 31064,
+   "pushed": "2026-12-23",
+   "head": "43a6748da1",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.9.39",
+    "date": "2026-12-20",
+    "url": "https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39"
+   }
   },
   "TencentCloud/TencentDB-Agent-Memory": {
-   "head": "8dd01fedd2"
+   "stars": 31638,
+   "pushed": "2026-12-23",
+   "head": "8dd01fedd2",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v2.0.4",
+    "date": "2026-11-19",
+    "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory/releases/tag/v2.0.4"
+   }
   },
   "akitaonrails/ai-memory": {
-   "head": "0bf9525424"
+   "stars": 17277,
+   "pushed": "2026-12-23",
+   "head": "4f4a1dfe7a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.8.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/akitaonrails/ai-memory/releases/tag/v3.8.0"
+   }
   },
   "AgriciDaniel/claude-obsidian": {
-   "head": "fa71569952"
+   "stars": 17294,
+   "pushed": "2026-12-23",
+   "head": "fa71569952",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.1.1",
+    "date": "2026-12-17",
+    "url": "https://github.com/AgriciDaniel/claude-obsidian/releases/tag/v3.1.1"
+   }
   },
   "volcengine/OpenViking": {
-   "head": "c27d74143b"
+   "stars": 44019,
+   "pushed": "2026-12-23",
+   "head": "887bc79b0d",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.5.10",
+    "date": "2026-12-21",
+    "url": "https://github.com/volcengine/OpenViking/releases/tag/v0.5.10"
+   }
   },
   "t8y2/dbx": {
-   "head": "f72df0ab40"
+   "stars": 34406,
+   "pushed": "2026-12-23",
+   "head": "a73f7f4352",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.6.84",
+    "date": "2026-12-21",
+    "url": "https://github.com/t8y2/dbx/releases/tag/v0.6.84"
+   }
   },
   "xerj-org/xerj": {
-   "head": "4206aa7764"
+   "stars": 28042,
+   "pushed": "2026-12-23",
+   "head": "4206aa7764",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.0.0-rc.107",
+    "date": "2026-12-13",
+    "url": "https://github.com/xerj-org/xerj/releases/tag/v1.0.0-rc.107"
+   }
   },
   "hydra-db/hydradb": {
-   "head": "a3fe61a4bb"
+   "stars": 13151,
+   "pushed": "2026-12-18",
+   "head": "a3fe61a4bb",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.6.0",
+    "date": "2026-12-15",
+    "url": "https://github.com/hydra-db/hydradb/releases/tag/v0.6.0"
+   }
   },
   "malisper/pgrust": {
-   "head": "df8a9bb44e"
+   "stars": 6920,
+   "pushed": "2026-11-18",
+   "head": "df8a9bb44e",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.4-beta",
+    "date": "2026-10-22",
+    "url": "https://github.com/malisper/pgrust/releases/tag/v0.4-beta"
+   }
   },
   "Graphify-Labs/graphify": {
-   "head": "2229fd5871"
+   "stars": 164285,
+   "pushed": "2026-12-20",
+   "head": "2229fd5871",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.9.132",
+    "date": "2026-12-20",
+    "url": "https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.132"
+   }
   },
   "KnowifyLab/Understand-Anything": {
-   "head": "92b209661b"
+   "stars": 97461,
+   "pushed": "2026-12-23",
+   "head": "865ea11844",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.10.6",
+    "date": "2026-12-17",
+    "url": "https://github.com/KnowifyLab/Understand-Anything/releases/tag/v2.10.6"
+   }
   },
   "RyanCodrai/turbovec": {
-   "head": "c3b043b992"
+   "stars": 17600,
+   "pushed": "2026-10-07",
+   "head": "c3b043b992",
+   "licence": "MIT"
   },
   "nashsu/llm_wiki": {
-   "head": "e08cfce65a"
+   "stars": 22422,
+   "pushed": "2026-10-21",
+   "head": "e08cfce65a",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.6.13",
+    "date": "2026-10-22",
+    "url": "https://github.com/nashsu/llm_wiki/releases/tag/v0.6.13"
+   }
   },
   "vercel-labs/agent-browser": {
-   "head": "4afc37cda8"
+   "stars": 56741,
+   "pushed": "2026-12-23",
+   "head": "4afc37cda8",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.45.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1"
+   }
   },
   "jackwener/OpenCLI": {
-   "head": "58cef04302"
+   "stars": 33743,
+   "pushed": "2026-12-23",
+   "head": "58cef04302",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v2.2.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.2.0"
+   }
   },
   "Tencent/BrowserSkill": {
-   "head": "575f42cfee"
+   "stars": 11204,
+   "pushed": "2026-12-23",
+   "head": "575f42cfee",
+   "licence": "MIT",
+   "release": {
+    "tag": "cli-v0.7.1",
+    "date": "2026-12-18",
+    "url": "https://github.com/Tencent/BrowserSkill/releases/tag/cli-v0.7.1"
+   }
   },
   "KKKKhazix/agent-autoloop": {
-   "head": "33df7dc0c2"
+   "stars": 7591,
+   "pushed": "2026-12-23",
+   "head": "33df7dc0c2",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.14.2",
+    "date": "2026-12-23",
+    "url": "https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.14.2"
+   }
   },
   "Forward-Future/loopy": {
-   "head": "75966cbd57"
+   "stars": 3298,
+   "pushed": "2026-09-11",
+   "head": "75966cbd57",
+   "licence": "MIT"
   },
   "n8n-io/nod": {
-   "head": "e108577988"
+   "stars": 7940,
+   "pushed": "2026-12-23",
+   "head": "51fe6b582a",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "nod-v0.11.3",
+    "date": "2026-12-23",
+    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3"
+   }
   },
   "TencentCloud/CubeSandbox": {
-   "head": "2fc1ba0cd7"
+   "stars": 13709,
+   "pushed": "2026-12-23",
+   "head": "2fc1ba0cd7",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.9.1",
+    "date": "2026-12-23",
+    "url": "https://github.com/TencentCloud/CubeSandbox/releases/tag/v0.9.1"
+   }
   },
   "mattpocock/sandcastle": {
-   "head": "0ac728e799"
+   "stars": 9636,
+   "pushed": "2026-12-23",
+   "head": "0ac728e799",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.20.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/mattpocock/sandcastle/releases/tag/v0.20.0"
+   }
   },
   "nolabs-ai/nono": {
-   "head": "d51bd46bab"
+   "stars": 5561,
+   "pushed": "2026-12-23",
+   "head": "d51bd46bab",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.84.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/nolabs-ai/nono/releases/tag/v0.84.0"
+   }
   },
   "microsoft/agent-governance-toolkit": {
-   "head": "fff735d1c5"
+   "stars": 6853,
+   "pushed": "2026-12-23",
+   "head": "fff735d1c5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v4.1.0",
+    "date": "2026-06-09",
+    "url": "https://github.com/microsoft/agent-governance-toolkit/releases/tag/v4.1.0"
+   }
   },
   "Dicklesworthstone/destructive_command_guard": {
-   "head": "657e9a8baf"
+   "stars": 6457,
+   "pushed": "2026-12-22",
+   "head": "657e9a8baf",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.18.1",
+    "date": "2026-12-06",
+    "url": "https://github.com/Dicklesworthstone/destructive_command_guard/releases/tag/v0.18.1"
+   }
   },
   "cloudflare/security-audit-skill": {
-   "head": "ff8913ca90"
+   "stars": 89802,
+   "pushed": "2026-12-17",
+   "head": "ff8913ca90",
+   "licence": "MIT"
   },
   "QwenLM/Qwen3-TTS": {
-   "head": "022e286b98"
+   "stars": 15420,
+   "pushed": "2026-03-17",
+   "head": "022e286b98",
+   "licence": "Apache-2.0"
   },
   "OpenMOSS/MOSS-TTS": {
-   "head": "6d24d68d3c"
+   "stars": 4487,
+   "pushed": "2026-11-28",
+   "head": "6d24d68d3c",
+   "licence": "Apache-2.0"
   },
   "matthartman/ghost-pepper": {
-   "head": "5a5b53aadb"
+   "stars": 3241,
+   "pushed": "2026-07-27",
+   "head": "5a5b53aadb",
+   "release": {
+    "tag": "v2.4.4",
+    "date": "2026-07-27",
+    "url": "https://github.com/matthartman/ghost-pepper/releases/tag/v2.4.4"
+   }
   },
   "wquguru/cicada": {
-   "head": "dbf1b4f474"
+   "stars": 4848,
+   "pushed": "2026-12-21",
+   "head": "dbf1b4f474",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.11.0",
+    "date": "2026-11-29",
+    "url": "https://github.com/wquguru/cicada/releases/tag/v1.11.0"
+   }
   },
   "wxyhgk/retain-pdf": {
-   "head": "f358e60618"
+   "stars": 2800,
+   "pushed": "2026-12-11",
+   "head": "f358e60618",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2026.11.23",
+    "date": "2026-11-23",
+    "url": "https://github.com/wxyhgk/retain-pdf/releases/tag/v2026.11.23"
+   }
   },
   "nexu-io/open-design": {
-   "head": "7971011f71"
+   "stars": 113206,
+   "pushed": "2026-12-23",
+   "head": "10d1412092",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "open-design-v0.27.4",
+    "date": "2026-12-09",
+    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4"
+   }
   },
   "CoreBunch/Instatic": {
-   "head": "337b8c59e6"
+   "stars": 9231,
+   "pushed": "2026-12-23",
+   "head": "337b8c59e6",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/CoreBunch/Instatic/releases/tag/v1.0.0"
+   }
   },
   "nateherkai/scroll-craft": {
-   "head": "75d81f74e8"
+   "stars": 6669,
+   "pushed": "2026-09-30",
+   "head": "75d81f74e8",
+   "licence": "MIT"
   },
   "Manavarya09/design-extract": {
-   "head": "a6e4414607"
+   "stars": 5391,
+   "pushed": "2026-12-09",
+   "head": "a6e4414607",
+   "licence": "MIT",
+   "release": {
+    "tag": "v13.3.2",
+    "date": "2026-09-23",
+    "url": "https://github.com/Manavarya09/design-extract/releases/tag/v13.3.2"
+   }
   },
   "mikehasa/golive-skill": {
-   "head": "8fd3d8e968"
+   "stars": 1726,
+   "pushed": "2026-10-11",
+   "head": "8fd3d8e968",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.0-alpha.9",
+    "date": "2026-10-11",
+    "url": "https://github.com/mikehasa/golive-skill/releases/tag/v0.1.0-alpha.9"
+   }
   },
   "a7s-AI/a7s-builder": {
-   "head": "6c9b0008a5"
+   "stars": 829,
+   "pushed": "2026-12-23",
+   "head": "6c9b0008a5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.6.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/A7s-AI/a7s-builder/releases/tag/v1.6.0"
+   }
   },
   "xiaodou-official/xiaodou-open-platform": {
-   "head": "5da4fe214f"
+   "stars": 738,
+   "pushed": "2026-12-23",
+   "head": "475629ec95",
+   "licence": "NOASSERTION"
   },
   "youpi-pg/YouPI-PG": {
+   "stars": 3370,
+   "pushed": "2026-12-21",
    "head": "405327c27d"
   },
   "EL4CTEO/fast-anything": {
-   "head": "c598c37406"
+   "stars": 8193,
+   "pushed": "2026-12-22",
+   "head": "c598c37406",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v3.2.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/EL4CTEO/fast-anything/releases/tag/v3.2.0"
+   }
   },
   "pierridotite/mobile-agent-testers": {
-   "head": "77c3888ff1"
+   "stars": 5272,
+   "pushed": "2026-12-23",
+   "head": "b0f8393568",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.3.1",
+    "date": "2026-12-18",
+    "url": "https://github.com/pierridotite/mobile-agent-testers/releases/tag/v0.3.1"
+   }
   },
   "alibaba/open-code-review": {
-   "head": "a5f10efa14"
+   "stars": 60257,
+   "pushed": "2026-12-23",
+   "head": "a5f10efa14",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.15.1",
+    "date": "2026-12-23",
+    "url": "https://github.com/alibaba/open-code-review/releases/tag/v1.15.1"
+   }
   },
   "Tracer-Cloud/opensre": {
-   "head": "edca09fb8d"
+   "stars": 18453,
+   "pushed": "2026-12-23",
+   "head": "edca09fb8d",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.1.2026.12.23",
+    "date": "2026-12-23",
+    "url": "https://github.com/Tracer-Cloud/opensre/releases/tag/v0.1.2026.12.23"
+   }
   },
   "getagentseal/codeburn": {
-   "head": "d355902ac2"
+   "stars": 12167,
+   "pushed": "2026-12-23",
+   "head": "d355902ac2",
+   "licence": "MIT",
+   "release": {
+    "tag": "desktop-v0.9.29",
+    "date": "2026-12-14",
+    "url": "https://github.com/getagentseal/codeburn/releases/tag/desktop-v0.9.29"
+   }
   },
   "FailproofAI/failproofai": {
-   "head": "268f715aed"
+   "stars": 10573,
+   "pushed": "2026-12-23",
+   "head": "268f715aed",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.23",
+    "date": "2026-12-15",
+    "url": "https://github.com/FailproofAI/failproofai/releases/tag/v1.0.23"
+   }
   },
   "Pouzor/homelable": {
-   "head": "aa67ef0296"
+   "stars": 6072,
+   "pushed": "2026-12-21",
+   "head": "aa67ef0296",
+   "licence": "MIT",
+   "release": {
+    "tag": "v4.0.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/Pouzor/homelable/releases/tag/v4.0.0"
+   }
   },
   "kingcharleslzy-ai/dsh-purge": {
-   "head": "1ef536a6df"
+   "stars": 21377,
+   "pushed": "2026-12-23",
+   "head": "e32fecb7dc",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.8.23",
+    "date": "2026-12-23",
+    "url": "https://github.com/kingcharleslzy-ai/dsh-purge/releases/tag/v1.8.23"
+   }
   },
   "ovexro/dockpanel": {
-   "head": "b01a9de056"
+   "stars": 1105,
+   "pushed": "2026-12-23",
+   "head": "81550d9dfd",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.273.1",
+    "date": "2026-12-23",
+    "url": "https://github.com/ovexro/dockpanel/releases/tag/v2.273.1"
+   }
   },
   "Appllama/appllama-skills": {
-   "head": "7682d2c382"
+   "stars": 6425,
+   "pushed": "2026-11-21",
+   "head": "7682d2c382",
+   "licence": "MIT"
   },
   "callstack/agent-device": {
-   "head": "64732244f8"
+   "stars": 5865,
+   "pushed": "2026-12-23",
+   "head": "937cb0fea0",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.22.10",
+    "date": "2026-12-22",
+    "url": "https://github.com/callstack/agent-device/releases/tag/v0.22.10"
+   }
   },
   "obsidianmd/pele": {
-   "head": "3a2f075ee0"
+   "stars": 5107,
+   "pushed": "2026-10-31",
+   "head": "3a2f075ee0",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "1.13.0",
+    "date": "2026-10-31",
+    "url": "https://github.com/obsidianmd/pele/releases/tag/1.13.0"
+   }
   },
   "larashero3-dotcom/lieflat-charts": {
-   "head": "4b4e75bde1"
+   "stars": 7245,
+   "pushed": "2026-11-12",
+   "head": "4b4e75bde1",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.2.0",
+    "date": "2026-08-14",
+    "url": "https://github.com/larashero3-dotcom/lieflat-charts/releases/tag/v1.2.0"
+   }
   },
   "microsoft/flint-chart": {
-   "head": "9d795c4aa9"
+   "stars": 4655,
+   "pushed": "2026-12-23",
+   "head": "9d795c4aa9",
+   "licence": "MIT",
+   "release": {
+    "tag": "1.2",
+    "date": "2026-12-06",
+    "url": "https://github.com/microsoft/flint-chart/releases/tag/1.2"
+   }
   },
   "tiann/iDroid": {
-   "head": "4ea48d7cc0"
+   "stars": 19683,
+   "pushed": "2026-12-23",
+   "head": "648bf35baa",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v0.12.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/tiann/iDroid/releases/tag/v0.12.0"
+   }
   },
   "LewisOrton/tailremote": {
-   "head": "f35f2523b9"
+   "stars": 14386,
+   "pushed": "2026-12-21",
+   "head": "f35f2523b9",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.4.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/LewisOrton/tailremote/releases/tag/v2.4.0"
+   }
   },
   "HKUDS/Game-Anything": {
-   "head": "e77034eb7a"
+   "stars": 9128,
+   "pushed": "2026-12-23",
+   "head": "3046b7a347",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.4",
+    "date": "2026-12-21",
+    "url": "https://github.com/HKUDS/Game-Anything/releases/tag/v0.1.4"
+   }
   },
   "ACE-Music/ACE-Music-V1-Flash": {
-   "head": "afebd8e1a4"
+   "stars": 7887,
+   "pushed": "2026-12-23",
+   "head": "afebd8e1a4",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.4.0"
+   }
   },
   "saadkamal/opensky": {
-   "head": "74d5ffc89b"
+   "stars": 7741,
+   "pushed": "2026-12-23",
+   "head": "20b21ac1b8",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.9.12",
+    "date": "2026-12-23",
+    "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.12"
+   }
   },
   "lymvista/DeskDive": {
-   "head": "b92c296f8a"
+   "stars": 5727,
+   "pushed": "2026-12-23",
+   "head": "f785829409",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.2",
+    "date": "2026-12-21",
+    "url": "https://github.com/lymvista/DeskDive/releases/tag/v0.4.2"
+   }
   },
   "doorlessai/explainer-video": {
-   "head": "54a75ec737"
+   "stars": 5700,
+   "pushed": "2026-12-20",
+   "head": "54a75ec737",
+   "licence": "MIT"
   },
   "openai/mcpfs": {
-   "head": "48b359f59f"
+   "stars": 4201,
+   "pushed": "2026-12-01",
+   "head": "48b359f59f",
+   "licence": "Apache-2.0"
   },
   "mrnote-ai/MRNote": {
-   "head": "1118114454"
+   "stars": 4186,
+   "pushed": "2026-12-20",
+   "head": "1118114454",
+   "licence": "AGPL-3.0"
   },
   "Misakago/langcore-live2d-studio": {
-   "head": "159cac39fd"
+   "stars": 3970,
+   "pushed": "2026-12-23",
+   "head": "159cac39fd",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.0.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/Misakago/langcore-live2d-studio/releases/tag/v2.0.0"
+   }
   },
   "anshpay/simbox": {
-   "head": "ea7872a39a"
+   "stars": 3757,
+   "pushed": "2026-12-23",
+   "head": "44fab46e8b",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.4.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/anshpay/simbox/releases/tag/v0.4.2"
+   }
   },
   "xikhar/pixelcore": {
-   "head": "8c77ab403d"
+   "stars": 3507,
+   "pushed": "2026-12-19",
+   "head": "8c77ab403d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-12-19",
+    "url": "https://github.com/xikhar/pixelcore/releases/tag/v0.3.0"
+   }
   },
   "RitOnchain/awesome-free-ai-apis": {
-   "head": "be44c5d654"
+   "stars": 3369,
+   "pushed": "2026-12-10",
+   "head": "be44c5d654",
+   "licence": "NOASSERTION"
   },
   "Bndrwe/bob": {
-   "head": "fa751c5804"
+   "stars": 3372,
+   "pushed": "2026-12-23",
+   "head": "fa751c5804",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.1.1",
+    "date": "2026-12-22",
+    "url": "https://github.com/Bndrwe/bob/releases/tag/v1.1.1"
+   }
   },
   "wheresryan22/anatomy": {
-   "head": "1482e8469b"
+   "stars": 32820,
+   "pushed": "2026-10-18",
+   "head": "1482e8469b",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.1.0",
+    "date": "2026-10-12",
+    "url": "https://github.com/wheresryan22/anatomy/releases/tag/v1.1.0"
+   }
   },
   "tigerless-labs/agent-memory": {
-   "head": "fedeb53f95"
+   "stars": 3019,
+   "pushed": "2026-12-16",
+   "head": "fedeb53f95",
+   "licence": "MIT"
   },
   "kividbio/kividb": {
-   "head": "f4103719e8"
+   "stars": 1124,
+   "pushed": "2026-12-23",
+   "head": "a6e9a5ac01",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/kividbio/kividb/releases/tag/v1.3.0"
+   }
   },
   "relatedb/relate": {
-   "head": "c60e3faf55"
+   "stars": 955,
+   "pushed": "2026-12-23",
+   "head": "c60e3faf55",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "relate-extensions-storage-codec-structured-0.1.0",
+    "date": "2026-12-15",
+    "url": "https://github.com/relatedb/relate/releases/tag/relate-extensions-storage-codec-structured-0.1.0"
+   }
   },
   "perplexityai/SPACE": {
-   "head": "0a7e859626"
+   "stars": 2205,
+   "pushed": "2026-12-23",
+   "head": "552934815d",
+   "licence": "Apache-2.0"
   },
   "davidondrej/cloudroom": {
-   "head": "21a2bdc5df"
+   "stars": 2910,
+   "pushed": "2026-12-22",
+   "head": "21a2bdc5df",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "gui-v217",
+    "date": "2026-12-22",
+    "url": "https://github.com/davidondrej/cloudroom/releases/tag/gui-v217"
+   }
   },
   "replit/datacat": {
-   "head": "3091882287"
+   "stars": 759,
+   "pushed": "2026-12-17",
+   "head": "3091882287",
+   "licence": "Apache-2.0"
   },
   "CopilotKit/openfuse": {
-   "head": "40b772eea1"
+   "stars": 6729,
+   "pushed": "2026-12-22",
+   "head": "40b772eea1",
+   "licence": "MIT"
   },
   "goodnight000/api-anything": {
-   "head": "2915e11b9e"
+   "stars": 4652,
+   "pushed": "2026-12-23",
+   "head": "01a6af27e2",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.8.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/goodnight000/api-anything/releases/tag/v0.8.0"
+   }
   },
   "scrolltide/ai-studio-skill": {
-   "head": "c8c10b236c"
+   "stars": 1816,
+   "pushed": "2026-12-22",
+   "head": "c8c10b236c",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.1.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/scrolltide/ai-studio-skill/releases/tag/v1.1.0"
+   }
   },
   "tarpetos/mimvox": {
-   "head": "8d9246be5f"
+   "stars": 2716,
+   "pushed": "2026-12-23",
+   "head": "fe5763460a",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.13.3",
+    "date": "2026-12-20",
+    "url": "https://github.com/tarpetos/mimvox/releases/tag/v0.13.3"
+   }
   },
   "bilibili/Index-Translate": {
-   "head": "6fcf0b8ade"
+   "stars": 2327,
+   "pushed": "2026-12-18",
+   "head": "6fcf0b8ade",
+   "licence": "Apache-2.0"
   },
   "brianlee0113/hire-your-mck": {
-   "head": "a246c09152"
+   "stars": 2141,
+   "pushed": "2026-12-20",
+   "head": "a246c09152",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.5.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/brianlee0113/hire-your-mck/releases/tag/v1.5.0"
+   }
   },
   "abdiraimov-otabek/dashboard-design-skill": {
-   "head": "16253ae8fd"
+   "stars": 1655,
+   "pushed": "2026-12-09",
+   "head": "16253ae8fd",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.3.1",
+    "date": "2026-12-03",
+    "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill/releases/tag/v2.3.1"
+   }
   },
   "margelo/nitro-ui": {
-   "head": "0d38db59a5"
+   "stars": 1903,
+   "pushed": "2026-12-23",
+   "head": "0d38db59a5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.7.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/margelo/nitro-ui/releases/tag/v0.7.0"
+   }
   },
   "zhuyansen/new-term-radar": {
-   "head": "370ef41d97"
+   "stars": 2302,
+   "pushed": "2026-12-14",
+   "head": "370ef41d97",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.8.0",
+    "date": "2026-11-26",
+    "url": "https://github.com/zhuyansen/new-term-radar/releases/tag/v0.8.0"
+   }
   },
   "morluto/rea": {
-   "head": "e85fbfe854"
+   "stars": 508666,
+   "pushed": "2026-12-23",
+   "head": "4103019859",
+   "licence": "MIT",
+   "release": {
+    "tag": "rea-agents-7.2.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0"
+   }
   },
   "deepseek-ai/deepseek-harness": {
-   "head": "c6539ebc89"
+   "stars": 299185,
+   "pushed": "2026-12-23",
+   "head": "e018ed8b99",
+   "licence": "MIT"
   },
   "multica-ai/andrej-karpathy-skills": {
+   "stars": 242822,
+   "pushed": "2026-04-20",
    "head": "2c60614193"
   },
   "DietrichGebert/ponytail": {
-   "head": "c01848810e"
+   "stars": 218688,
+   "pushed": "2026-12-14",
+   "head": "c01848810e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v5.4.0",
+    "date": "2026-12-12",
+    "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0"
+   }
   },
   "stablyai/orca": {
-   "head": "6d3f50647b"
+   "stars": 207285,
+   "pushed": "2026-12-23",
+   "head": "77eccdd311",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.4.321",
+    "date": "2026-12-23",
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321"
+   }
   },
   "ultraworkers/claw-code": {
-   "head": "9d38a34e3e"
+   "stars": 194144,
+   "pushed": "2026-12-23",
+   "head": "60591ee82a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.257",
+    "date": "2026-12-23",
+    "url": "https://github.com/ultraworkers/claw-code/releases/tag/v0.1.257"
+   }
   },
   "garrytan/gstack": {
-   "head": "3f81f414b7"
+   "stars": 145511,
+   "pushed": "2026-12-23",
+   "head": "e75134cd3d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.113.3.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/garrytan/gstack/releases/tag/v1.113.3.0"
+   }
   },
   "VoltAgent/awesome-design-md": {
-   "head": "990a5dcc99"
+   "stars": 144786,
+   "pushed": "2026-12-21",
+   "head": "990a5dcc99",
+   "licence": "MIT"
   },
   "debpalash/VoiceStudio": {
-   "head": "373e97a3ff"
+   "stars": 134575,
+   "pushed": "2026-12-23",
+   "head": "e2c6e42c94",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.6.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2"
+   }
   },
   "paperclipai/paperclip": {
-   "head": "043c3bdde5"
+   "stars": 123905,
+   "pushed": "2026-12-23",
+   "head": "1d86331d4c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2026.1221.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0"
+   }
   },
   "Panniantong/Agent-Reach": {
-   "head": "1571cbd75e"
+   "stars": 123158,
+   "pushed": "2026-12-22",
+   "head": "1571cbd75e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.6.3",
+    "date": "2026-12-22",
+    "url": "https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3"
+   }
   },
   "heygen-com/hyperframes": {
-   "head": "cb0ab1baae"
+   "stars": 112696,
+   "pushed": "2026-12-23",
+   "head": "3d1ae5b114",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.10.65",
+    "date": "2026-12-23",
+    "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.65"
+   }
   },
   "pingdotgg/t3code": {
-   "head": "e97c1c7da0"
+   "stars": 109552,
+   "pushed": "2026-12-23",
+   "head": "4e92abc0ca",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.17",
+    "date": "2026-12-19",
+    "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.17"
+   }
   },
   "karpathy/autoresearch": {
+   "stars": 102795,
+   "pushed": "2026-03-26",
    "head": "228791fb49"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-   "head": "90ab08e226"
+   "stars": 101217,
+   "pushed": "2026-12-23",
+   "head": "39814daa74",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v3.2.6",
+    "date": "2026-12-23",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.6"
+   }
   },
   "odysseus-dev/odysseus": {
-   "head": "a529df6304"
+   "stars": 96542,
+   "pushed": "2026-12-22",
+   "head": "a529df6304",
+   "licence": "AGPL-3.0"
   },
   "koala73/worldmonitor": {
-   "head": "a182b71542"
+   "stars": 96083,
+   "pushed": "2026-12-23",
+   "head": "6a684da7f7",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.11.11",
+    "date": "2026-12-07",
+    "url": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.11"
+   }
   },
   "cheaper-inference/OmniRoute": {
-   "head": "b665a9e786"
+   "stars": 95859,
+   "pushed": "2026-12-23",
+   "head": "a55d2016da",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.8.55",
+    "date": "2026-12-06",
+    "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55"
+   }
   },
   "rtk-ai/rtk": {
-   "head": "a73d9bb754"
+   "stars": 90910,
+   "pushed": "2026-12-23",
+   "head": "a73d9bb754",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.4.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.4.0"
+   }
   },
   "OpenMontageInc/OpenMontage": {
-   "head": "4daa056605"
+   "stars": 90618,
+   "pushed": "2026-12-18",
+   "head": "4daa056605",
+   "licence": "AGPL-3.0"
   },
   "career-ops-hq/career-ops": {
-   "head": "bbbdcc62eb"
+   "stars": 90227,
+   "pushed": "2026-12-23",
+   "head": "bbbdcc62eb",
+   "licence": "MIT",
+   "release": {
+    "tag": "career-ops-v2.0.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/career-ops-hq/career-ops/releases/tag/career-ops-v2.0.0"
+   }
   },
   "rohitg00/ai-engineering-from-scratch": {
-   "head": "33726353c8"
+   "stars": 83984,
+   "pushed": "2026-12-23",
+   "head": "354f8e746e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2026.12.2",
+    "date": "2026-12-18",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2"
+   }
   },
   "cathrynlavery/diagram-design": {
-   "head": "aadb0331b3"
+   "stars": 83755,
+   "pushed": "2026-12-22",
+   "head": "aadb0331b3",
+   "licence": "MIT"
   },
   "headroomlabs-ai/headroom": {
-   "head": "28b03933ce"
+   "stars": 82502,
+   "pushed": "2026-12-23",
+   "head": "28b03933ce",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.46.0",
+    "date": "2026-12-09",
+    "url": "https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0"
+   }
   },
   "Alishahryar1/free-claude-code": {
-   "head": "7ac42fb426"
+   "stars": 81696,
+   "pushed": "2026-12-22",
+   "head": "7ac42fb426",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v6.20.1",
+    "date": "2026-12-22",
+    "url": "https://github.com/Alishahryar1/free-claude-code/releases/tag/v6.20.1"
+   }
   },
   "colbymchenry/codegraph": {
-   "head": "6b9839fe13"
+   "stars": 80952,
+   "pushed": "2026-12-13",
+   "head": "6b9839fe13",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.6.7",
+    "date": "2026-11-30",
+    "url": "https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7"
+   }
   },
   "ZhuLinsen/daily_stock_analysis": {
-   "head": "4a1263372d"
+   "stars": 78627,
+   "pushed": "2026-12-23",
+   "head": "16cccf0afc",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.37.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.37.0"
+   }
   },
   "ai-job-search-dev/ai-job-search": {
-   "head": "4ca04e7957"
+   "stars": 76930,
+   "pushed": "2026-12-23",
+   "head": "4ca04e7957",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.4.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0"
+   }
   },
   "HKUDS/CLI-Anything": {
-   "head": "34f519533b"
+   "stars": 75502,
+   "pushed": "2026-11-20",
+   "head": "34f519533b",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-06-25",
+    "url": "https://github.com/HKUDS/CLI-Anything/releases/tag/v0.4.0"
+   }
   },
   "Nutlope/hallmark": {
-   "head": "04977e15f3"
+   "stars": 72284,
+   "pushed": "2026-11-11",
+   "head": "04977e15f3",
+   "licence": "MIT"
   },
   "bilawalsidhu/gods-eye-view": {
-   "head": "7152400317"
+   "stars": 70046,
+   "pushed": "2026-12-23",
+   "head": "785532c26b",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0"
+   }
   },
   "tashfeenahmed/freellmapi": {
-   "head": "db63fad4af"
+   "stars": 68341,
+   "pushed": "2026-12-23",
+   "head": "db63fad4af",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.16.83",
+    "date": "2026-12-23",
+    "url": "https://github.com/tashfeenahmed/freellmapi/releases/tag/v0.16.83"
+   }
   },
   "ayghri/i-have-adhd": {
-   "head": "658a9d0ff5"
+   "stars": 67556,
+   "pushed": "2026-12-10",
+   "head": "658a9d0ff5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.5.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0"
+   }
   },
   "emilkowalski/skills": {
-   "head": "82d613b20a"
+   "stars": 67589,
+   "pushed": "2026-12-17",
+   "head": "82d613b20a",
+   "licence": "MIT"
   },
   "boykopovar/AnyPS5": {
-   "head": "faac8f1eb8"
+   "stars": 64011,
+   "pushed": "2026-12-23",
+   "head": "34f02ab2d7",
+   "licence": "GPL-2.0",
+   "release": {
+    "tag": "v0.1.6",
+    "date": "2026-12-12",
+    "url": "https://github.com/boykopovar/AnyPS5/releases/tag/v0.1.6"
+   }
   },
   "jamiepine/voicebox": {
-   "head": "3448b18eb7"
+   "stars": 63498,
+   "pushed": "2026-12-16",
+   "head": "3448b18eb7",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.7.3",
+    "date": "2026-12-11",
+    "url": "https://github.com/jamiepine/voicebox/releases/tag/v0.7.3"
+   }
   },
   "Imbad0202/academic-research-skills": {
-   "head": "0d9b09564f"
+   "stars": 61592,
+   "pushed": "2026-12-23",
+   "head": "0d9b09564f",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v3.24.7",
+    "date": "2026-12-22",
+    "url": "https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7"
+   }
   },
   "MemPalace/mempalace": {
-   "head": "cf4cbcad04"
+   "stars": 61112,
+   "pushed": "2026-12-21",
+   "head": "cf4cbcad04",
+   "licence": "MIT",
+   "release": {
+    "tag": "v3.12.0",
+    "date": "2026-11-12",
+    "url": "https://github.com/MemPalace/mempalace/releases/tag/v3.12.0"
+   }
   },
   "Yuan1z0825/nature-skills": {
-   "head": "cf5e7ec8c2"
+   "stars": 58049,
+   "pushed": "2026-12-23",
+   "head": "14e087af4d",
+   "licence": "Apache-2.0"
   },
   "JustVugg/colibri": {
-   "head": "3f367b9bd0"
+   "stars": 57494,
+   "pushed": "2026-12-23",
+   "head": "3f367b9bd0",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v2.4.0",
+    "date": "2026-12-06",
+    "url": "https://github.com/JustVugg/colibri/releases/tag/v2.4.0"
+   }
   },
   "herdrdev/herdr": {
-   "head": "fc0f99a5c5"
+   "stars": 56260,
+   "pushed": "2026-12-05",
+   "head": "fc0f99a5c5",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.9.5",
+    "date": "2026-10-14",
+    "url": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5"
+   }
   },
   "VoltAgent/awesome-openclaw-skills": {
-   "head": "a818ed6453"
+   "stars": 54413,
+   "pushed": "2026-12-21",
+   "head": "a818ed6453",
+   "licence": "MIT"
   },
   "sickn33/agentic-awesome-skills": {
-   "head": "d81fa016d2"
+   "stars": 54616,
+   "pushed": "2026-12-23",
+   "head": "5e2576fe81",
+   "licence": "MIT",
+   "release": {
+    "tag": "v23.1.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/sickn33/agentic-awesome-skills/releases/tag/v23.1.0"
+   }
   },
   "chenglou/pretext": {
-   "head": "6ed1edd294"
+   "stars": 51236,
+   "pushed": "2026-11-25",
+   "head": "6ed1edd294",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-10-14",
+    "url": "https://github.com/chenglou/pretext/releases/tag/v1.0.0"
+   }
   },
   "BaaRai/ARTEX": {
-   "head": "c3f4b554be"
+   "stars": 50528,
+   "pushed": "2026-12-23",
+   "head": "ea1518404b",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v0.7.2",
+    "date": "2026-12-14",
+    "url": "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.2"
+   }
   },
   "THU-MAIC/OpenMAIC": {
-   "head": "591b34128a"
+   "stars": 48900,
+   "pushed": "2026-12-23",
+   "head": "ff01ff1453",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.7.1",
+    "date": "2026-12-22",
+    "url": "https://github.com/THU-MAIC/OpenMAIC/releases/tag/v1.7.1"
+   }
   },
   "ifixai-ai/iFixAi": {
-   "head": "9efa3e8367"
+   "stars": 47364,
+   "pushed": "2026-12-21",
+   "head": "9efa3e8367",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v4.4.0",
+    "date": "2026-11-20",
+    "url": "https://github.com/ifixai-ai/iFixAi/releases/tag/v4.4.0"
+   }
   },
   "zhaoxuya520/reverse-skill": {
-   "head": "b972ad0e90"
+   "stars": 46733,
+   "pushed": "2026-12-20",
+   "head": "b972ad0e90",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.1",
+    "date": "2026-08-08",
+    "url": "https://github.com/zhaoxuya520/reverse-skill/releases/tag/v1.0.1"
+   }
   },
   "vercel-labs/skills": {
-   "head": "cf40f6eb93"
+   "stars": 44802,
+   "pushed": "2026-12-23",
+   "head": "cf40f6eb93",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.12.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/vercel-labs/skills/releases/tag/v1.12.2"
+   }
   },
   "Donchitos/Claude-Code-Game-Studios": {
-   "head": "abc0de79d6"
+   "stars": 44180,
+   "pushed": "2026-11-09",
+   "head": "abc0de79d6",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-11-09",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/releases/tag/v1.3.0"
+   }
   },
   "mksglu/context-mode": {
-   "head": "a5ad4c507c"
+   "stars": 44100,
+   "pushed": "2026-12-23",
+   "head": "01a95501fa",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v2.2.24",
+    "date": "2026-12-22",
+    "url": "https://github.com/mksglu/context-mode/releases/tag/v2.2.24"
+   }
   },
   "h4ckf0r0day/obscura": {
-   "head": "0f93485912"
+   "stars": 42873,
+   "pushed": "2026-12-23",
+   "head": "0f93485912",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.2.9",
+    "date": "2026-12-10",
+    "url": "https://github.com/h4ckf0r0day/obscura/releases/tag/v0.2.9"
+   }
   },
   "HKUDS/Vibe-Trading": {
-   "head": "1164e30fa3"
+   "stars": 42952,
+   "pushed": "2026-12-23",
+   "head": "1164e30fa3",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.21",
+    "date": "2026-12-18",
+    "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21"
+   }
   },
   "anthropics/financial-services": {
-   "head": "18162e3e89"
+   "stars": 42186,
+   "pushed": "2026-11-30",
+   "head": "18162e3e89",
+   "licence": "Apache-2.0"
   },
   "AlexsJones/llmfit": {
-   "head": "e9ca496724"
+   "stars": 41866,
+   "pushed": "2026-12-23",
+   "head": "6d55e49f16",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.1.27",
+    "date": "2026-12-21",
+    "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.27"
+   }
   },
   "JCodesMore/ai-website-cloner-template": {
-   "head": "d0aa509f43"
+   "stars": 41442,
+   "pushed": "2026-12-23",
+   "head": "d0aa509f43",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.6.2",
+    "date": "2026-11-26",
+    "url": "https://github.com/JCodesMore/ai-website-cloner-template/releases/tag/v0.6.2"
+   }
   },
   "Yeachan-Heo/oh-my-claudecode": {
-   "head": "6c8b573ac5"
+   "stars": 41416,
+   "pushed": "2026-12-23",
+   "head": "6c8b573ac5",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v5.29.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.29.0"
+   }
   },
   "codewhale-hq/Codewhale": {
-   "head": "4f134c53cc"
+   "stars": 41310,
+   "pushed": "2026-12-23",
+   "head": "4f134c53cc",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.10.5",
+    "date": "2026-12-09",
+    "url": "https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.5"
+   }
   },
   "alchaincyf/nuwa-skill": {
-   "head": "c012a1adc6"
+   "stars": 41081,
+   "pushed": "2026-12-23",
+   "head": "c012a1adc6",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.0.3",
+    "date": "2026-12-23",
+    "url": "https://github.com/alchaincyf/nuwa-skill/releases/tag/v2.0.3"
+   }
   },
   "virgiliojr94/book-to-skill": {
-   "head": "9baabdea8d"
+   "stars": 40773,
+   "pushed": "2026-12-23",
+   "head": "43ef077690",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.2.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0"
+   }
   },
   "elementalsouls/Claude-BugHunter": {
-   "head": "bffea524ab"
+   "stars": 40533,
+   "pushed": "2026-12-23",
+   "head": "bffea524ab",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.1.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1"
+   }
   },
   "vorssaint/vorssaint-utils": {
-   "head": "21781eed37"
+   "stars": 39791,
+   "pushed": "2026-12-21",
+   "head": "21781eed37",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v3.4.7",
+    "date": "2026-12-21",
+    "url": "https://github.com/vorssaint/vorssaint-utils/releases/tag/v3.4.7"
+   }
   },
   "webadderallorg/Recordly": {
-   "head": "d6efddf035"
+   "stars": 38815,
+   "pushed": "2026-12-20",
+   "head": "d6efddf035",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.0.0",
+    "date": "2026-12-12",
+    "url": "https://github.com/webadderallorg/Recordly/releases/tag/v2.0.0"
+   }
   },
   "agentscope-ai/QwenPaw": {
-   "head": "5d034e93ae"
+   "stars": 38692,
+   "pushed": "2026-12-23",
+   "head": "5d034e93ae",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v2.3.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1"
+   }
   },
   "anthropics/knowledge-work-plugins": {
-   "head": "cda82fc853"
+   "stars": 38561,
+   "pushed": "2026-12-18",
+   "head": "cda82fc853",
+   "licence": "Apache-2.0"
   },
   "block/buzz": {
-   "head": "bd8eacf3e3"
+   "stars": 38207,
+   "pushed": "2026-12-23",
+   "head": "bd8eacf3e3",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "desktop-v0.5.30",
+    "date": "2026-11-14",
+    "url": "https://github.com/block/buzz/releases/tag/desktop-v0.5.30"
+   }
   },
   "anywhere-labs/dsh-desktop": {
-   "head": "9e403ebfb4"
+   "stars": 38142,
+   "pushed": "2026-12-21",
+   "head": "9e403ebfb4",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.0.29-next",
+    "date": "2026-12-16",
+    "url": "https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.29-next"
+   }
   },
   "mukul975/Anthropic-Cybersecurity-Skills": {
-   "head": "87435c9b13"
+   "stars": 38049,
+   "pushed": "2026-12-10",
+   "head": "87435c9b13",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.3.0",
+    "date": "2026-06-22",
+    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/releases/tag/v1.3.0"
+   }
   },
   "meta/astryx": {
-   "head": "54be0bbc62"
+   "stars": 37083,
+   "pushed": "2026-12-23",
+   "head": "451e6df8ff",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.7.33",
+    "date": "2026-12-22",
+    "url": "https://github.com/meta/astryx/releases/tag/v0.7.33"
+   }
   },
   "Leey21/awesome-ai-research-writing": {
+   "stars": 36908,
+   "pushed": "2026-08-19",
    "head": "df0af726a7"
   },
   "google-research/harness2": {
-   "head": "6868817518"
+   "stars": 32896,
+   "pushed": "2026-11-02",
+   "head": "6868817518",
+   "licence": "Apache-2.0"
   },
   "Zagitta/gpu-unlock": {
+   "stars": 24666,
+   "pushed": "2026-12-02",
    "head": "7eb51bccae"
   },
   "the-shop/mitnc": {
-   "head": "c60939f0d3"
+   "stars": 23213,
+   "pushed": "2026-12-23",
+   "head": "5230ebdd3c",
+   "licence": "NOASSERTION"
   },
   "yihui-dev/awesome-opus5-5-videos": {
-   "head": "e6b86de9ec"
+   "stars": 18112,
+   "pushed": "2026-12-22",
+   "head": "e6b86de9ec",
+   "licence": "MIT"
   },
   "seedds/nxnative": {
-   "head": "8f31c8421c"
+   "stars": 18075,
+   "pushed": "2026-12-23",
+   "head": "eda38e7960",
+   "licence": "MIT",
+   "release": {
+    "tag": "gui-v1.0.202612231416",
+    "date": "2026-12-23",
+    "url": "https://github.com/seedds/nxnative/releases/tag/gui-v1.0.202612231416"
+   }
   },
   "horizon-rust/horizon": {
-   "head": "8772e88c9c"
+   "stars": 15913,
+   "pushed": "2026-12-23",
+   "head": "3139b03667",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.2.97",
+    "date": "2026-10-28",
+    "url": "https://github.com/horizon-rust/horizon/releases/tag/v0.2.97"
+   }
   },
   "Minireel/HGhub": {
-   "head": "c8e001cc43"
+   "stars": 15274,
+   "pushed": "2026-12-18",
+   "head": "c8e001cc43",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.0.11",
+    "date": "2026-12-14",
+    "url": "https://github.com/Minireel/HGhub/releases/tag/v0.0.11"
+   }
   },
   "shihabal3amri/DiPlay": {
-   "head": "1586afea15"
+   "stars": 14914,
+   "pushed": "2026-12-22",
+   "head": "1586afea15",
+   "licence": "GPL-3.0"
   },
   "RoutineMiku/apkstart": {
-   "head": "4d3dba4dae"
+   "stars": 13547,
+   "pushed": "2026-12-15",
+   "head": "4d3dba4dae",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.6.7",
+    "date": "2026-12-15",
+    "url": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.7"
+   }
   },
   "Jakeschincariol/day-trader-skill": {
-   "head": "3d0f4ef698"
+   "stars": 13098,
+   "pushed": "2026-10-20",
+   "head": "3d0f4ef698",
+   "licence": "MIT"
   },
   "Jakeschincariol/replica-skill": {
-   "head": "77c9436fb3"
+   "stars": 12811,
+   "pushed": "2026-10-03",
+   "head": "77c9436fb3",
+   "licence": "MIT"
   },
   "havenicec/google-qr-sms-helper": {
-   "head": "5ea1fd6d14"
+   "stars": 11938,
+   "pushed": "2026-10-28",
+   "head": "5ea1fd6d14",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.1.0",
+    "date": "2026-10-26",
+    "url": "https://github.com/havenicec/google-qr-sms-helper/releases/tag/v1.1.0"
+   }
   },
   "HeyPuter/everything": {
-   "head": "29453aee8c"
+   "stars": 11336,
+   "pushed": "2026-12-18",
+   "head": "29453aee8c",
+   "licence": "MIT"
   },
   "Albert-Weasker/niubigeo": {
-   "head": "f9655e2eaa"
+   "stars": 11284,
+   "pushed": "2026-12-23",
+   "head": "f9655e2eaa",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-12-21",
+    "url": "https://github.com/Albert-Weasker/niubigeo/releases/tag/v1.0.0"
+   }
   },
   "zortos293/Lichii": {
-   "head": "daf72d1d6f"
+   "stars": 11021,
+   "pushed": "2026-12-23",
+   "head": "2ce03280de",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "build-731",
+    "date": "2026-12-20",
+    "url": "https://github.com/zortos293/Lichii/releases/tag/build-731"
+   }
   },
   "anhao/ai-pose-gallery-zh": {
-   "head": "70ca565a4d"
+   "stars": 10931,
+   "pushed": "2026-12-23",
+   "head": "83a95e4c3a",
+   "licence": "MIT"
   },
   "LNPANDY/NX2Apple": {
-   "head": "af4c03ae5a"
+   "stars": 10849,
+   "pushed": "2026-12-22",
+   "head": "af4c03ae5a",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.5.5",
+    "date": "2026-12-20",
+    "url": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5"
+   }
   },
   "thtbee/nectarlink": {
-   "head": "71657d62d6"
+   "stars": 10660,
+   "pushed": "2026-12-23",
+   "head": "befa5fa559",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.1.7",
+    "date": "2026-12-14",
+    "url": "https://github.com/thtbee/nectarlink/releases/tag/v0.1.7"
+   }
   },
   "jonathanmuller/NoModem": {
-   "head": "961c3ac1c0"
+   "stars": 10903,
+   "pushed": "2026-12-22",
+   "head": "961c3ac1c0",
+   "licence": "AGPL-3.0"
   },
   "tidain/YunX-Desktop": {
-   "head": "8ee549507f"
+   "stars": 10430,
+   "pushed": "2026-12-13",
+   "head": "8ee549507f",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v1.3.4",
+    "date": "2026-11-13",
+    "url": "https://github.com/tidain/YunX-Desktop/releases/tag/v1.3.4"
+   }
   },
   "huami1314/GestaltX": {
-   "head": "c0869e00b2"
+   "stars": 11001,
+   "pushed": "2026-12-22",
+   "head": "c0869e00b2",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v1.2.4",
+    "date": "2026-12-22",
+    "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4"
+   }
   },
   "storytold/effectcraft": {
-   "head": "0d9938cb32"
+   "stars": 10122,
+   "pushed": "2026-12-23",
+   "head": "49de2faf49",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.27.0",
+    "date": "2026-12-20",
+    "url": "https://github.com/storytold/effectcraft/releases/tag/v0.27.0"
+   }
   },
   "nvdriver/nvdriver": {
-   "head": "34f1b87a73"
+   "stars": 10065,
+   "pushed": "2026-12-23",
+   "head": "6153562414",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.4.0",
+    "date": "2026-12-17",
+    "url": "https://github.com/nvdriver/nvdriver/releases/tag/v0.4.0"
+   }
   },
   "rddmwmddr/android-ad-cleaner": {
-   "head": "730f8df696"
+   "stars": 9925,
+   "pushed": "2026-12-12",
+   "head": "730f8df696",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.4.5",
+    "date": "2026-11-18",
+    "url": "https://github.com/rddmwmddr/android-ad-cleaner/releases/tag/v0.4.5"
+   }
   },
   "unclebob/ub-mode": {
-   "head": "3da62bf3fc"
+   "stars": 9628,
+   "pushed": "2026-11-02",
+   "head": "3da62bf3fc",
+   "licence": "MIT"
   },
   "valentderah/totk-pc-recomp": {
-   "head": "386de51979"
+   "stars": 9388,
+   "pushed": "2026-12-23",
+   "head": "9cca9c9ab9",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.5.4",
+    "date": "2026-12-23",
+    "url": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.4"
+   }
   },
   "QwenLM/Qwen-SVG": {
+   "stars": 3872,
+   "pushed": "2026-12-11",
    "head": "bb976b0b69"
   },
   "NVlabs/SoL-Pi": {
-   "head": "d3a1fab9d1"
+   "stars": 3764,
+   "pushed": "2026-12-23",
+   "head": "d3a1fab9d1",
+   "licence": "MIT",
+   "release": {
+    "tag": "voxt-fast-v0.4.0",
+    "date": "2026-12-18",
+    "url": "https://github.com/NVlabs/SoL-Pi/releases/tag/voxt-fast-v0.4.0"
+   }
   },
   "anthropics/commerce-agents": {
-   "head": "fdb88e34c4"
+   "stars": 3623,
+   "pushed": "2026-12-11",
+   "head": "fdb88e34c4",
+   "licence": "Apache-2.0"
   },
   "MiniMax-AI/MFlashKV": {
-   "head": "839b452168"
+   "stars": 3431,
+   "pushed": "2026-12-15",
+   "head": "839b452168",
+   "licence": "MIT"
   },
   "google-research/rrsi": {
-   "head": "59cfe486ba"
+   "stars": 1906,
+   "pushed": "2026-12-17",
+   "head": "59cfe486ba",
+   "licence": "Apache-2.0"
   },
   "facebookresearch/universal-brain": {
-   "head": "8bb91c7dfe"
+   "stars": 1810,
+   "pushed": "2026-12-15",
+   "head": "8bb91c7dfe",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.1",
+    "date": "2026-12-09",
+    "url": "https://github.com/facebookresearch/universal-brain/releases/tag/v0.1.1"
+   }
   },
   "anthropics/claude-code-playground": {
-   "head": "569c5283d9"
+   "stars": 1784,
+   "pushed": "2026-11-30",
+   "head": "569c5283d9",
+   "licence": "Apache-2.0"
   },
   "NVlabs/nanolize": {
-   "head": "b184db3dbd"
+   "stars": 1991,
+   "pushed": "2026-12-23",
+   "head": "78fb866701",
+   "licence": "Apache-2.0"
   },
   "google-deepmind/formal-papers": {
-   "head": "147a587fa6"
+   "stars": 1696,
+   "pushed": "2026-12-23",
+   "head": "820146a0f3",
+   "licence": "Apache-2.0"
   },
   "openai/php2shell-checker": {
-   "head": "ffcd3fc82e"
+   "stars": 1466,
+   "pushed": "2026-10-22",
+   "head": "ffcd3fc82e",
+   "licence": "Apache-2.0"
   },
   "MiniMax-AI/MiniMax-M4": {
+   "stars": 1359,
+   "pushed": "2026-12-04",
    "head": "d9eb072ecc"
   },
   "anthropics/FlashProve": {
-   "head": "c0b9013294"
+   "stars": 1345,
+   "pushed": "2026-12-18",
+   "head": "c0b9013294",
+   "licence": "Apache-2.0"
   },
   "openai/mcp-extensions": {
-   "head": "8ffe0f651c"
+   "stars": 1252,
+   "pushed": "2026-12-17",
+   "head": "8ffe0f651c",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "python-v0.3.0",
+    "date": "2026-12-15",
+    "url": "https://github.com/openai/mcp-extensions/releases/tag/python-v0.3.0"
+   }
   },
   "NVIDIA/hyperflare-inference": {
-   "head": "11149c2cb2"
+   "stars": 1087,
+   "pushed": "2026-12-23",
+   "head": "11149c2cb2",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.7.10",
+    "date": "2026-12-23",
+    "url": "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.7.10"
+   }
   },
   "facebookresearch/context-language-models": {
-   "head": "f38f6f7939"
+   "stars": 984,
+   "pushed": "2026-12-14",
+   "head": "f38f6f7939",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "paper-v1",
+    "date": "2026-12-09",
+    "url": "https://github.com/facebookresearch/context-language-models/releases/tag/paper-v1"
+   }
   },
   "NVIDIA/AutoFA": {
-   "head": "d16baf19fc"
+   "stars": 1006,
+   "pushed": "2026-12-21",
+   "head": "d16baf19fc",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-11-26",
+    "url": "https://github.com/NVIDIA/AutoFA/releases/tag/v0.1.0"
+   }
   },
   "vercel-labs/tui": {
-   "head": "a7e426a3d2"
+   "stars": 973,
+   "pushed": "2026-12-19",
+   "head": "a7e426a3d2",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.5.3",
+    "date": "2026-12-17",
+    "url": "https://github.com/vercel-labs/tui/releases/tag/v0.5.3"
+   }
   },
   "facebookresearch/loopmap": {
-   "head": "551a64e4ec"
+   "stars": 846,
+   "pushed": "2026-12-22",
+   "head": "551a64e4ec",
+   "licence": "NOASSERTION"
   },
   "openai/jillclimb": {
-   "head": "e5474ac912"
+   "stars": 848,
+   "pushed": "2026-12-22",
+   "head": "e5474ac912",
+   "licence": "Apache-2.0"
   },
   "github/replica": {
-   "head": "ca74f47862"
+   "stars": 758,
+   "pushed": "2026-12-23",
+   "head": "ca74f47862",
+   "licence": "MIT",
+   "release": {
+    "tag": "hub-v2.0.0",
+    "date": "2026-12-10",
+    "url": "https://github.com/github/replica/releases/tag/hub-v2.0.0"
+   }
   },
   "facebookresearch/DeFormer": {
-   "head": "4799017449"
+   "stars": 803,
+   "pushed": "2026-12-23",
+   "head": "4799017449",
+   "licence": "NOASSERTION"
   },
   "NVIDIA/kumo-engine": {
-   "head": "2a638a71c6"
+   "stars": 622,
+   "pushed": "2026-12-23",
+   "head": "2a638a71c6",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "kumo-engine-v1.2.1",
+    "date": "2026-12-18",
+    "url": "https://github.com/NVIDIA/kumo-engine/releases/tag/kumo-engine-v1.2.1"
+   }
   },
   "apple/xcode-project-format": {
-   "head": "0a7242a207"
+   "stars": 579,
+   "pushed": "2026-10-08",
+   "head": "0a7242a207",
+   "licence": "Apache-2.0"
   },
   "awslabs/ai-eval-studio": {
-   "head": "ccaaca3592"
+   "stars": 546,
+   "pushed": "2026-12-23",
+   "head": "ccaaca3592",
+   "licence": "Apache-2.0"
   },
   "facebookresearch/code-proof": {
-   "head": "a985584161"
+   "stars": 539,
+   "pushed": "2026-12-18",
+   "head": "a985584161",
+   "licence": "NOASSERTION"
   },
   "awslabs/codekb": {
-   "head": "570085d664"
+   "stars": 390,
+   "pushed": "2026-12-23",
+   "head": "570085d664",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.2.1",
+    "date": "2026-12-14",
+    "url": "https://github.com/awslabs/codekb/releases/tag/v1.2.1"
+   }
   },
   "NVlabs/USDCraft": {
-   "head": "8522224eb3"
+   "stars": 369,
+   "pushed": "2026-12-08",
+   "head": "8522224eb3",
+   "licence": "Apache-2.0"
   },
   "NVIDIA/GeoNeMo": {
-   "head": "d7d7f93cc6"
+   "stars": 339,
+   "pushed": "2026-12-01",
+   "head": "d7d7f93cc6",
+   "licence": "Apache-2.0"
   },
   "apple/creator-studio-doc-format": {
-   "head": "995911cae6"
+   "stars": 315,
+   "pushed": "2026-11-20",
+   "head": "995911cae6",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v0.1.0",
+    "date": "2026-11-20",
+    "url": "https://github.com/apple/creator-studio-doc-format/releases/tag/v0.1.0"
+   }
   },
   "facebookresearch/swe-sweep": {
-   "head": "3cd65a2d8d"
+   "stars": 292,
+   "pushed": "2026-12-06",
+   "head": "3cd65a2d8d",
+   "licence": "NOASSERTION"
   },
   "huggingface/oppi": {
-   "head": "94b1db2213"
+   "stars": 278,
+   "pushed": "2026-12-22",
+   "head": "94b1db2213",
+   "licence": "Apache-2.0"
   },
   "facebookresearch/actionmeshv2": {
-   "head": "faa3d3c092"
+   "stars": 290,
+   "pushed": "2026-12-22",
+   "head": "faa3d3c092",
+   "licence": "NOASSERTION"
   },
   "awslabs/uaef": {
-   "head": "ecd01ecddb"
+   "stars": 204,
+   "pushed": "2026-12-22",
+   "head": "ecd01ecddb",
+   "licence": "Apache-2.0"
   },
   "huggingface/legion": {
+   "stars": 179,
+   "pushed": "2026-12-18",
    "head": "0a195b7c72"
   },
   "huggingface/msgboard": {
-   "head": "62381e02ff"
+   "stars": 149,
+   "pushed": "2026-12-21",
+   "head": "62381e02ff",
+   "licence": "Apache-2.0"
   },
   "huggingface/pi-swarm": {
-   "head": "1159f9b546"
+   "stars": 86,
+   "pushed": "2026-12-18",
+   "head": "1159f9b546",
+   "licence": "Apache-2.0"
   },
   "Tencent/TraceMetis": {
-   "head": "76f45ecf68"
+   "stars": 78,
+   "pushed": "2026-12-18",
+   "head": "76f45ecf68",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.7",
+    "date": "2026-12-18",
+    "url": "https://github.com/Tencent/TraceMetis/releases/tag/v1.0.7"
+   }
   },
   "bytedance/Invariant-kernel": {
-   "head": "2849182d34"
+   "stars": 44,
+   "pushed": "2026-12-22",
+   "head": "2849182d34",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.0a0",
+    "date": "2026-12-16",
+    "url": "https://github.com/bytedance/Invariant-kernel/releases/tag/v0.1.0a0"
+   }
   },
   "wy51ai/floorplan-3d": {
-   "head": "730ec0923a"
+   "stars": 4282,
+   "pushed": "2026-10-02",
+   "head": "730ec0923a",
+   "licence": "MIT"
   },
   "51bodila/quant-trading-math": {
-   "head": "19e52378e8"
+   "stars": 4155,
+   "pushed": "2026-12-10",
+   "head": "19e52378e8",
+   "licence": "MIT"
   },
   "pithings/unkernel": {
-   "head": "1239788810"
+   "stars": 7706,
+   "pushed": "2026-12-23",
+   "head": "dcefafe5b7",
+   "licence": "GPL-2.0",
+   "release": {
+    "tag": "v0.3.0-261211-8c60aa6",
+    "date": "2026-12-11",
+    "url": "https://github.com/pithings/unkernel/releases/tag/v0.3.0-261211-8c60aa6"
+   }
   },
   "BlueHeisenberg/SCSKiller": {
-   "head": "39e5a38bbb"
+   "stars": 5101,
+   "pushed": "2026-12-23",
+   "head": "39e5a38bbb",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v1.4.11",
+    "date": "2026-12-23",
+    "url": "https://github.com/BlueHeisenberg/SCSKiller/releases/tag/v1.4.11"
+   }
   },
   "anomalyco/blood": {
-   "head": "6e4a2f67e2"
+   "stars": 6144,
+   "pushed": "2026-12-23",
+   "head": "5b03d46bb8",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.0.20",
+    "date": "2026-12-23",
+    "url": "https://github.com/anomalyco/blood/releases/tag/v0.0.20"
+   }
   },
   "chenglou/handwired": {
-   "head": "ade1a75a6a"
+   "stars": 2209,
+   "pushed": "2026-11-17",
+   "head": "ade1a75a6a",
+   "licence": "MIT"
   },
   "pingdotgg/ts-rust": {
-   "head": "d1892731fa"
+   "stars": 1744,
+   "pushed": "2026-12-21",
+   "head": "d1892731fa",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.9.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/pingdotgg/ts-rust/releases/tag/v0.9.0"
+   }
   },
   "FeSens/openTPU": {
-   "head": "d84db55712"
+   "stars": 1108,
+   "pushed": "2026-11-11",
+   "head": "d84db55712",
+   "licence": "Apache-2.0"
   },
   "Garinmckayl/anima": {
-   "head": "688e6b6118"
+   "stars": 519,
+   "pushed": "2026-12-13",
+   "head": "688e6b6118",
+   "licence": "MIT"
   },
   "yahorbarkouski/bodylang": {
-   "head": "e9f2acd14e"
+   "stars": 236,
+   "pushed": "2026-12-15",
+   "head": "e9f2acd14e",
+   "licence": "MIT"
   },
   "RosettaCommons/chaperone": {
-   "head": "86f7aca63d"
+   "stars": 211,
+   "pushed": "2026-11-18",
+   "head": "86f7aca63d",
+   "licence": "MIT"
   },
   "mbzuai-nlp/ChemLab-Assets": {
-   "head": "abee1cc5c3"
+   "stars": 198,
+   "pushed": "2026-10-25",
+   "head": "abee1cc5c3",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.5.0",
+    "date": "2026-10-25",
+    "url": "https://github.com/mbzuai-nlp/ChemLab-Assets/releases/tag/v1.5.0"
+   }
   },
   "InternLM/Intern-Decision": {
-   "head": "f75ea70b6c"
+   "stars": 779,
+   "pushed": "2026-12-15",
+   "head": "f75ea70b6c",
+   "licence": "Apache-2.0"
   },
   "InternLM/InternLumina-U2": {
-   "head": "70f21c1df8"
+   "stars": 88,
+   "pushed": "2026-10-20",
+   "head": "70f21c1df8",
+   "licence": "Apache-2.0"
   },
   "InternLM/ResOPD": {
-   "head": "3bdf019daf"
+   "stars": 58,
+   "pushed": "2026-10-09",
+   "head": "3bdf019daf",
+   "licence": "Apache-2.0"
   },
   "InternLM/Sage-Evolve": {
-   "head": "0a5c9e3b78"
+   "stars": 48,
+   "pushed": "2026-12-16",
+   "head": "0a5c9e3b78",
+   "licence": "NOASSERTION"
   },
   "mbzuai-oryx/LoopedWSP": {
-   "head": "eaf9d7023e"
+   "stars": 158,
+   "pushed": "2026-12-01",
+   "head": "eaf9d7023e",
+   "licence": "MIT"
   },
   "mbzuai-oryx/Grounded-Self-Evolving-Curriculum": {
-   "head": "318c6f947b"
+   "stars": 10,
+   "pushed": "2026-12-19",
+   "head": "318c6f947b",
+   "licence": "NOASSERTION"
   },
   "allenai/dr-tulu2": {
-   "head": "9ef5fd0db8"
+   "stars": 124,
+   "pushed": "2026-12-03",
+   "head": "9ef5fd0db8",
+   "licence": "Apache-2.0"
   },
   "allenai/novelty-eval": {
-   "head": "9b2e69f3df"
+   "stars": 23,
+   "pushed": "2026-10-26",
+   "head": "9b2e69f3df",
+   "licence": "Apache-2.0"
   },
   "zju3dv/SplatAnything": {
-   "head": "ca997c1768"
+   "stars": 222,
+   "pushed": "2026-11-13",
+   "head": "ca997c1768",
+   "archived": true,
+   "licence": "NOASSERTION"
   },
   "zju3dv/PhysStudio": {
-   "head": "794b8024ac"
+   "stars": 145,
+   "pushed": "2026-12-21",
+   "head": "794b8024ac",
+   "licence": "Apache-2.0"
   },
   "zju3dv/RealMe": {
-   "head": "b2ef7f1be1"
+   "stars": 50,
+   "pushed": "2026-10-22",
+   "head": "b2ef7f1be1",
+   "licence": "NOASSERTION"
   },
   "OpenBMB/MiniCPM-OCR": {
-   "head": "f8f866102c"
+   "stars": 1201,
+   "pushed": "2026-12-07",
+   "head": "f8f866102c",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "sdk-v1.0.6",
+    "date": "2026-12-07",
+    "url": "https://github.com/OpenBMB/MiniCPM-OCR/releases/tag/sdk-v1.0.6"
+   }
   },
   "mbzuai-oryx/WorldGuide": {
+   "stars": 27,
+   "pushed": "2026-12-18",
    "head": "c147180a44"
   },
   "mit-han-lab/pear": {
-   "head": "341e00df0c"
+   "stars": 1477,
+   "pushed": "2026-12-23",
+   "head": "341e00df0c",
+   "licence": "Apache-2.0"
   },
   "zju3dv/SuperNav": {
-   "head": "e44992ce11"
+   "stars": 327,
+   "pushed": "2026-12-23",
+   "head": "e44992ce11",
+   "licence": "NOASSERTION"
   },
   "zju3dv/RoboRecast": {
+   "stars": 16,
+   "pushed": "2026-11-26",
    "head": "95677dfae5"
   },
   "allenai/RobotDLSS": {
-   "head": "09439f8c6d"
+   "stars": 74,
+   "pushed": "2026-12-20",
+   "head": "09439f8c6d",
+   "licence": "NOASSERTION"
   },
   "FlagOpen/HumanCOIN": {
-   "head": "10a9c2aaa2"
+   "stars": 13,
+   "pushed": "2026-12-18",
+   "head": "10a9c2aaa2",
+   "licence": "Apache-2.0"
   },
   "DLR-RM/drop-height-calculator": {
-   "head": "957d8a36a1"
+   "stars": 8,
+   "pushed": "2026-11-06",
+   "head": "957d8a36a1",
+   "licence": "GPL-3.0"
   },
   "mit-han-lab/EvolvingInfra": {
-   "head": "5312a68096"
+   "stars": 465,
+   "pushed": "2026-12-15",
+   "head": "5312a68096",
+   "licence": "NOASSERTION"
   },
   "mit-han-lab/DPD": {
-   "head": "66893677f0"
+   "stars": 7,
+   "pushed": "2026-12-02",
+   "head": "66893677f0",
+   "licence": "Apache-2.0"
   },
   "allenai/kernel-fun": {
-   "head": "662db70bf9"
+   "stars": 2,
+   "pushed": "2026-09-11",
+   "head": "662db70bf9",
+   "licence": "Apache-2.0"
   },
   "ArcInstitute/pie": {
-   "head": "e6eae9f78a"
+   "stars": 72,
+   "pushed": "2026-11-19",
+   "head": "e6eae9f78a",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.1",
+    "date": "2026-10-27",
+    "url": "https://github.com/ArcInstitute/pie/releases/tag/v1.0.1"
+   }
   },
   "broadinstitute/pysceptre": {
-   "head": "0934f21df1"
+   "stars": 3,
+   "pushed": "2026-12-15",
+   "head": "0934f21df1",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v0.7.0",
+    "date": "2026-12-13",
+    "url": "https://github.com/broadinstitute/pysceptre/releases/tag/v0.7.0"
+   }
   },
   "broadinstitute/cleansweep": {
-   "head": "5b781512d7"
+   "stars": 1,
+   "pushed": "2026-12-10",
+   "head": "5b781512d7",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-12-10",
+    "url": "https://github.com/broadinstitute/cleansweep/releases/tag/v1.0.0"
+   }
   },
   "nasa/BridgeRNA": {
-   "head": "99433bd41c"
+   "stars": 2,
+   "pushed": "2026-12-12",
+   "head": "99433bd41c",
+   "licence": "NOASSERTION"
   },
   "InternLM/Sage-SciPerception": {
-   "head": "9418ce98b5"
+   "stars": 32,
+   "pushed": "2026-12-22",
+   "head": "9418ce98b5",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.3.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/InternLM/Sage-SciPerception/releases/tag/v0.3.0"
+   }
   },
   "allenai/Vernier": {
-   "head": "c1999f553f"
+   "stars": 39,
+   "pushed": "2026-12-06",
+   "head": "c1999f553f",
+   "licence": "NOASSERTION"
   },
   "mbzuai-oryx/EarthAlign": {
+   "stars": 15,
+   "pushed": "2026-10-27",
    "head": "10579d484a"
   },
   "llnl/bu-nm-rom": {
-   "head": "edf0493232"
+   "stars": 5,
+   "pushed": "2026-12-20",
+   "head": "edf0493232",
+   "licence": "MIT",
+   "release": {
+    "tag": "ddrom-diffusion-tutorial",
+    "date": "2026-12-17",
+    "url": "https://github.com/llnl/bu-nm-rom/releases/tag/ddrom-diffusion-tutorial"
+   }
   },
   "lanl/sensoformer": {
-   "head": "13a9fbdd1a"
+   "stars": 3,
+   "pushed": "2026-11-23",
+   "head": "13a9fbdd1a",
+   "licence": "MIT"
   },
   "lanl/DeepReservoir-Navajo": {
+   "stars": 2,
+   "pushed": "2026-10-27",
    "head": "6ec76f8a65"
   },
   "lanl/kilonova-multimodal-emulator": {
-   "head": "bcd50759a9"
+   "stars": 2,
+   "pushed": "2026-12-15",
+   "head": "bcd50759a9",
+   "licence": "BSD-3-Clause"
   },
   "epfl-lara/proof-reduction-competition": {
-   "head": "ea44eb27ee"
+   "stars": 3,
+   "pushed": "2026-11-24",
+   "head": "ea44eb27ee",
+   "licence": "NOASSERTION"
   },
   "epfl-lara/leanflow-web": {
-   "head": "e616693298"
+   "stars": 0,
+   "pushed": "2026-12-22",
+   "head": "e616693298",
+   "licence": "Apache-2.0"
   },
   "llnl/pyctos": {
-   "head": "5e02f8450d"
+   "stars": 2,
+   "pushed": "2026-12-15",
+   "head": "5e02f8450d",
+   "licence": "BSD-3-Clause"
   },
   "InternLM/AdvancedMathBench": {
+   "stars": 3,
+   "pushed": "2026-09-29",
    "head": "30e2e679ee"
   },
   "llm-jp/JFANToM": {
-   "head": "aec804d871"
+   "stars": 1,
+   "pushed": "2026-11-30",
+   "head": "aec804d871",
+   "licence": "CC-BY-SA-4.0",
+   "release": {
+    "tag": "v1.0.0",
+    "date": "2026-11-30",
+    "url": "https://github.com/llm-jp/JFANToM/releases/tag/v1.0.0"
+   }
   },
   "llm-jp/jasset": {
+   "stars": 0,
+   "pushed": "2026-10-30",
    "head": "a25cfd691d"
   },
   "AI4Bharat/indic-llm-eval-suite": {
+   "stars": 5,
+   "pushed": "2026-10-14",
    "head": "ab633054de"
   },
   "qcri/Child-ASR-Adaptation": {
+   "stars": 0,
+   "pushed": "2026-09-17",
    "head": "88601da4a0"
   },
   "qcri/vex-ds": {
-   "head": "b464edcdac"
+   "stars": 0,
+   "pushed": "2026-12-23",
+   "head": "b464edcdac",
+   "licence": "MIT"
   },
   "ORNL/oscar": {
-   "head": "a3f3bd14dc"
+   "stars": 3,
+   "pushed": "2026-12-23",
+   "head": "a3f3bd14dc",
+   "licence": "MPL-2.0",
+   "release": {
+    "tag": "v4.6.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/ORNL/oscar/releases/tag/v4.6.0"
+   }
   },
   "codecrafters-io/build-your-own-x": {
+   "stars": 570728,
+   "pushed": "2026-12-22",
    "head": "ada2bc460d"
   },
   "sindresorhus/awesome": {
-   "head": "bc98e517dd"
+   "stars": 557310,
+   "pushed": "2026-09-02",
+   "head": "bc98e517dd",
+   "licence": "CC0-1.0"
   },
   "public-apis/public-apis": {
-   "head": "48c3fcfbfc"
+   "stars": 506036,
+   "pushed": "2026-12-21",
+   "head": "48c3fcfbfc",
+   "licence": "MIT"
   },
   "freeCodeCamp/freeCodeCamp": {
-   "head": "6529c60acc"
+   "stars": 460523,
+   "pushed": "2026-12-23",
+   "head": "6529c60acc",
+   "licence": "BSD-3-Clause"
   },
   "EbookFoundation/free-programming-books": {
-   "head": "00cc906a16"
+   "stars": 404230,
+   "pushed": "2026-12-21",
+   "head": "00cc906a16",
+   "licence": "CC-BY-4.0"
   },
   "openclaw/openclaw": {
-   "head": "ff1f040336"
+   "stars": 396660,
+   "pushed": "2026-12-23",
+   "head": "df4f8015c5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2026.12.18",
+    "date": "2026-12-22",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.18"
+   }
   },
   "donnemartin/system-design-primer": {
-   "head": "ae9bbd7b02"
+   "stars": 381260,
+   "pushed": "2026-09-15",
+   "head": "ae9bbd7b02",
+   "licence": "NOASSERTION"
   },
   "nilbuild/developer-roadmap": {
-   "head": "1bcd3b65ec"
+   "stars": 374441,
+   "pushed": "2026-12-22",
+   "head": "1bcd3b65ec",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "4.0",
+    "date": "2023-01-05",
+    "url": "https://github.com/nilbuild/developer-roadmap/releases/tag/4.0"
+   }
   },
   "jwasham/coding-interview-university": {
-   "head": "2399df2f68"
+   "stars": 366070,
+   "pushed": "2026-11-07",
+   "head": "2399df2f68",
+   "licence": "CC-BY-SA-4.0"
   },
   "awesome-selfhosted/awesome-selfhosted": {
-   "head": "8a34cbd2d7"
+   "stars": 349059,
+   "pushed": "2026-12-20",
+   "head": "8a34cbd2d7",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "1.0.0",
+    "date": "2023-08-22",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted/releases/tag/1.0.0"
+   }
   },
   "vinta/awesome-python": {
-   "head": "e569e40642"
+   "stars": 341946,
+   "pushed": "2026-12-23",
+   "head": "590aa11ab5",
+   "licence": "NOASSERTION"
   },
   "obra/superpowers": {
-   "head": "522986dabe"
+   "stars": 342763,
+   "pushed": "2026-12-18",
+   "head": "522986dabe",
+   "licence": "MIT",
+   "release": {
+    "tag": "v7.1.0",
+    "date": "2026-12-12",
+    "url": "https://github.com/obra/superpowers/releases/tag/v7.1.0"
+   }
   },
   "practical-tutorials/project-based-learning": {
-   "head": "c47954ad57"
+   "stars": 292127,
+   "pushed": "2026-12-21",
+   "head": "c47954ad57",
+   "licence": "MIT"
   },
   "996icu/996.ICU": {
-   "head": "f5e35f48d7"
+   "stars": 277189,
+   "pushed": "2025-08-22",
+   "head": "f5e35f48d7",
+   "licence": "NOASSERTION"
   },
   "NousResearch/hermes-agent": {
-   "head": "9d855622d5"
+   "stars": 275675,
+   "pushed": "2026-12-23",
+   "head": "a262680b03",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v1.0.8",
+    "date": "2026-12-20",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8"
+   }
   },
   "trimstray/the-book-of-secret-knowledge": {
-   "head": "7d37069a36"
+   "stars": 268203,
+   "pushed": "2024-11-19",
+   "head": "7d37069a36",
+   "licence": "MIT"
   },
   "torvalds/linux": {
-   "head": "204d9a6203"
+   "stars": 257748,
+   "pushed": "2026-12-22",
+   "head": "204d9a6203",
+   "licence": "NOASSERTION"
   },
   "react/react": {
-   "head": "0572957be4"
+   "stars": 251616,
+   "pushed": "2026-12-23",
+   "head": "8a1563f469",
+   "licence": "MIT",
+   "release": {
+    "tag": "v19.3.1",
+    "date": "2026-10-14",
+    "url": "https://github.com/react/react/releases/tag/v19.3.1"
+   }
   },
   "anomalyco/opencode": {
-   "head": "0ba8cb07ad"
+   "stars": 235540,
+   "pushed": "2026-12-23",
+   "head": "8b409233a5",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.6.7",
+    "date": "2026-12-22",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7"
+   }
   },
   "TheAlgorithms/Python": {
-   "head": "9059f70e80"
+   "stars": 226939,
+   "pushed": "2026-12-22",
+   "head": "9059f70e80",
+   "licence": "MIT"
   },
   "firecrawl/firecrawl": {
-   "head": "25528c1c5e"
+   "stars": 223366,
+   "pushed": "2026-12-23",
+   "head": "25528c1c5e",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v2.11.0",
+    "date": "2026-06-19",
+    "url": "https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0"
+   }
   },
   "yt-dlp/yt-dlp": {
-   "head": "525b8ebc63"
+   "stars": 217769,
+   "pushed": "2026-12-22",
+   "head": "525b8ebc63",
+   "licence": "Unlicense",
+   "release": {
+    "tag": "2026.12.12",
+    "date": "2026-12-13",
+    "url": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12"
+   }
   },
   "n8n-io/n8n": {
-   "head": "da6aeae3b0"
+   "stars": 215056,
+   "pushed": "2026-12-23",
+   "head": "8d21e835f3",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "n8n@3.7.5",
+    "date": "2026-12-23",
+    "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5"
+   }
   },
   "ossu/computer-science": {
-   "head": "17275e47f3"
+   "stars": 213945,
+   "pushed": "2026-12-09",
+   "head": "17275e47f3",
+   "licence": "MIT"
   },
   "vuejs/vue": {
-   "head": "9e88707940"
+   "stars": 210598,
+   "pushed": "2024-10-10",
+   "head": "9e88707940",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.7.16",
+    "date": "2023-12-24",
+    "url": "https://github.com/vuejs/vue/releases/tag/v2.7.16"
+   }
   },
   "DigitalPlatDev/FreeDomain": {
-   "head": "9c7c541107"
+   "stars": 212146,
+   "pushed": "2026-08-12",
+   "head": "9c7c541107",
+   "licence": "AGPL-3.0"
   },
   "anthropics/skills": {
+   "stars": 211200,
+   "pushed": "2026-12-22",
    "head": "719bc4d770"
   },
   "massgravel/Microsoft-Activation-Scripts": {
-   "head": "6cfd6f455f"
+   "stars": 204322,
+   "pushed": "2026-11-11",
+   "head": "6cfd6f455f",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "3.14",
+    "date": "2026-11-11",
+    "url": "https://github.com/massgravel/Microsoft-Activation-Scripts/releases/tag/3.14"
+   }
   },
   "tensorflow/tensorflow": {
-   "head": "ed685dbaf2"
+   "stars": 200334,
+   "pushed": "2026-12-23",
+   "head": "9fa9fc9693",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v2.22.1",
+    "date": "2026-12-22",
+    "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1"
+   }
   },
   "microsoft/markitdown": {
-   "head": "3ad018d01c"
+   "stars": 203930,
+   "pushed": "2026-12-14",
+   "head": "3ad018d01c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.1.10",
+    "date": "2026-12-03",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.10"
+   }
   },
   "avelino/awesome-go": {
-   "head": "629cefbc83"
+   "stars": 201334,
+   "pushed": "2026-12-23",
+   "head": "629cefbc83",
+   "licence": "MIT"
   },
   "trekhleb/javascript-algorithms": {
-   "head": "85293e3e2b"
+   "stars": 196790,
+   "pushed": "2026-07-26",
+   "head": "85293e3e2b",
+   "licence": "MIT"
   },
   "microsoft/vscode": {
-   "head": "002aecd5bc"
+   "stars": 194700,
+   "pushed": "2026-12-23",
+   "head": "002aecd5bc",
+   "licence": "MIT",
+   "release": {
+    "tag": "1.151.1",
+    "date": "2026-12-19",
+    "url": "https://github.com/microsoft/vscode/releases/tag/1.151.1"
+   }
   },
   "521xueweihan/HelloGitHub": {
-   "head": "10518f58df"
+   "stars": 197461,
+   "pushed": "2026-11-27",
+   "head": "10518f58df",
+   "release": {
+    "tag": "vol.128",
+    "date": "2026-11-27",
+    "url": "https://github.com/521xueweihan/HelloGitHub/releases/tag/vol.128"
+   }
   },
   "ohmyzsh/ohmyzsh": {
-   "head": "85eb471f60"
+   "stars": 191527,
+   "pushed": "2026-12-22",
+   "head": "85eb471f60",
+   "licence": "MIT"
   },
   "ollama/ollama": {
-   "head": "4594b8afa0"
+   "stars": 191178,
+   "pushed": "2026-12-23",
+   "head": "4594b8afa0",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.40.25",
+    "date": "2026-12-19",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+   }
   },
   "Significant-Gravitas/AutoGPT": {
-   "head": "47cd7142fe"
+   "stars": 188688,
+   "pushed": "2026-12-23",
+   "head": "a759fb1022",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "autogpt-platform-beta-v0.12.11",
+    "date": "2026-12-23",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.11"
+   }
   },
   "jackfrued/Python-100-Days": {
+   "stars": 188212,
+   "pushed": "2026-07-29",
    "head": "44b2575bf4"
   },
   "CyC2018/CS-Notes": {
+   "stars": 186740,
+   "pushed": "2026-11-27",
    "head": "fee5d2f739"
   },
   "getify/You-Dont-Know-JS": {
-   "head": "7a83c851af"
+   "stars": 184847,
+   "pushed": "2026-10-31",
+   "head": "7a83c851af",
+   "licence": "NOASSERTION"
   },
   "flutter/flutter": {
-   "head": "27559ca5d0"
+   "stars": 181783,
+   "pushed": "2026-12-23",
+   "head": "17a43d315b",
+   "licence": "BSD-3-Clause",
+   "release": {
+    "tag": "3.19.0-0.1.pre",
+    "date": "2024-01-11",
+    "url": "https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre"
+   }
   },
   "f/prompts.chat": {
-   "head": "0b5fb18b03"
+   "stars": 180684,
+   "pushed": "2026-12-23",
+   "head": "0b5fb18b03",
+   "licence": "NOASSERTION"
   },
   "github/gitignore": {
-   "head": "2dd7806f98"
+   "stars": 176667,
+   "pushed": "2026-12-11",
+   "head": "2dd7806f98",
+   "licence": "CC0-1.0"
   },
   "twbs/bootstrap": {
-   "head": "ad6718ee1e"
+   "stars": 175572,
+   "pushed": "2026-12-23",
+   "head": "ad6718ee1e",
+   "licence": "MIT",
+   "release": {
+    "tag": "v5.3.9",
+    "date": "2026-11-11",
+    "url": "https://github.com/twbs/bootstrap/releases/tag/v5.3.9"
+   }
   },
   "msitarzewski/agency-agents": {
-   "head": "b279797b8f"
+   "stars": 177493,
+   "pushed": "2026-12-22",
+   "head": "b279797b8f",
+   "licence": "MIT"
   },
   "huggingface/transformers": {
-   "head": "fe275240f1"
+   "stars": 170198,
+   "pushed": "2026-12-23",
+   "head": "659218e436",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v5.27.1",
+    "date": "2026-12-11",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
+   }
   },
   "AUTOMATIC1111/stable-diffusion-webui": {
-   "head": "82a973c043"
+   "stars": 165485,
+   "pushed": "2026-03-02",
+   "head": "82a973c043",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "v1.10.1",
+    "date": "2025-02-09",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.1"
+   }
   },
   "clash-verge-rev/clash-verge-rev": {
-   "head": "d10c15b1fc"
+   "stars": 167000,
+   "pushed": "2026-12-23",
+   "head": "903451e6fc",
+   "licence": "GPL-3.0",
+   "release": {
+    "tag": "v2.6.0",
+    "date": "2026-12-15",
+    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.6.0"
+   }
   },
   "jlevy/the-art-of-command-line": {
+   "stars": 162964,
+   "pushed": "2024-06-25",
    "head": "6b50745d2e"
   },
   "langgenius/dify": {
-   "head": "b91f3da6f8"
+   "stars": 163593,
+   "pushed": "2026-12-23",
+   "head": "b6221bc89f",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "1.21.0",
+    "date": "2026-12-11",
+    "url": "https://github.com/langgenius/dify/releases/tag/1.21.0"
+   }
   },
   "open-webui/open-webui": {
-   "head": "8f8ff29b4c"
+   "stars": 161844,
+   "pushed": "2026-12-23",
+   "head": "8f8ff29b4c",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "v0.14.3",
+    "date": "2026-12-18",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3"
+   }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "head": "8b5fb8cac3"
+   "stars": 168165,
+   "pushed": "2026-12-23",
+   "head": "96cb393334",
+   "licence": "MIT",
+   "release": {
+    "tag": "v2.15.0",
+    "date": "2026-08-13",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0"
+   }
   },
   "Snailclimb/JavaGuide": {
-   "head": "dc548312e2"
+   "stars": 159969,
+   "pushed": "2026-12-23",
+   "head": "dc548312e2",
+   "licence": "Apache-2.0"
   },
   "farion1231/cc-switch": {
-   "head": "04d62a086c"
+   "stars": 163491,
+   "pushed": "2026-12-23",
+   "head": "2773c2fee0",
+   "licence": "MIT",
+   "release": {
+    "tag": "v4.0.61",
+    "date": "2026-12-23",
+    "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.61"
+   }
   },
   "anthropics/claude-code": {
-   "head": "c0b4966359"
+   "stars": 160220,
+   "pushed": "2026-12-23",
+   "head": "c0b4966359",
+   "release": {
+    "tag": "v2.1.357",
+    "date": "2026-12-23",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+   }
   },
   "langflow-ai/langflow": {
-   "head": "b5ba8b0c21"
+   "stars": 157455,
+   "pushed": "2026-12-23",
+   "head": "b5ba8b0c21",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.14.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1"
+   }
   },
   "Genymobile/scrcpy": {
-   "head": "ac19d5fc07"
+   "stars": 158937,
+   "pushed": "2026-12-23",
+   "head": "ac19d5fc07",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v5.2",
+    "date": "2026-12-22",
+    "url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.2"
+   }
   },
   "github/spec-kit": {
-   "head": "571736d35d"
+   "stars": 156670,
+   "pushed": "2026-12-22",
+   "head": "571736d35d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.5.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/github/spec-kit/releases/tag/v1.5.1"
+   }
   },
   "langchain-ai/langchain": {
-   "head": "eb1711ddbe"
+   "stars": 151136,
+   "pushed": "2026-12-23",
+   "head": "eb1711ddbe",
+   "licence": "MIT",
+   "release": {
+    "tag": "langchain-core==1.9.6",
+    "date": "2026-12-21",
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6"
+   }
   },
   "ComfyUI/ComfyUI": {
    "gone": true
   },
   "harry0703/MoneyPrinterTurbo": {
-   "head": "22fff65cd2"
+   "stars": 150492,
+   "pushed": "2026-12-23",
+   "head": "22fff65cd2",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.3.13",
+    "date": "2026-12-15",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13"
+   }
   },
   "airbnb/javascript": {
-   "head": "8ed19247be"
+   "stars": 148029,
+   "pushed": "2026-04-16",
+   "head": "8ed19247be",
+   "licence": "MIT"
   },
   "Shubhamsaboo/awesome-llm-apps": {
-   "head": "87f68bd6e4"
+   "stars": 149123,
+   "pushed": "2026-12-23",
+   "head": "87f68bd6e4",
+   "licence": "Apache-2.0"
   },
   "iptv-org/iptv": {
-   "head": "e9f4d36700"
+   "stars": 147446,
+   "pushed": "2026-12-23",
+   "head": "687ce79ae9",
+   "licence": "Unlicense"
   },
   "x1xhlol/system-prompts-and-models-of-ai-tools": {
-   "head": "162db92f54"
+   "stars": 145270,
+   "pushed": "2026-10-12",
+   "head": "162db92f54",
+   "licence": "GPL-3.0"
   },
   "ripienaar/free-for-dev": {
+   "stars": 146363,
+   "pushed": "2026-12-22",
    "head": "a8a18b8270"
   },
   "vercel/next.js": {
-   "head": "efa0677fd0"
+   "stars": 144154,
+   "pushed": "2026-12-23",
+   "head": "9c79bf5fb6",
+   "licence": "MIT",
+   "release": {
+    "tag": "v16.5.3",
+    "date": "2026-12-17",
+    "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3"
+   }
   },
   "yangshun/tech-interview-handbook": {
-   "head": "54acdfaf40"
+   "stars": 144105,
+   "pushed": "2026-12-21",
+   "head": "54acdfaf40",
+   "licence": "MIT"
   },
   "microsoft/PowerToys": {
-   "head": "10bd9ffa7b"
+   "stars": 142817,
+   "pushed": "2026-12-23",
+   "head": "10bd9ffa7b",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.103.3551",
+    "date": "2026-12-22",
+    "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3551"
+   }
   },
   "ytdl-org/youtube-dl": {
-   "head": "41b8560994"
+   "stars": 141839,
+   "pushed": "2026-11-28",
+   "head": "41b8560994",
+   "licence": "Unlicense",
+   "release": {
+    "tag": "2021.12.17",
+    "date": "2021-12-16",
+    "url": "https://github.com/ytdl-org/youtube-dl/releases/tag/2021.12.17"
+   }
   },
   "golang/go": {
-   "head": "e580d34573"
+   "stars": 138462,
+   "pushed": "2026-12-23",
+   "head": "064367fc15",
+   "licence": "BSD-3-Clause"
   },
   "ggml-org/llama.cpp": {
-   "head": "fb681a34c5"
+   "stars": 140378,
+   "pushed": "2026-12-23",
+   "head": "868803eb50",
+   "licence": "MIT",
+   "release": {
+    "tag": "v1.2.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0"
+   }
   },
   "openai/codex": {
-   "head": "11be221f5a"
+   "stars": 139783,
+   "pushed": "2026-12-23",
+   "head": "e31a5d863f",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "rust-v0.180.0",
+    "date": "2026-12-23",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+   }
   },
   "excalidraw/excalidraw": {
-   "head": "c2afe49b0c"
+   "stars": 137931,
+   "pushed": "2026-12-23",
+   "head": "c2afe49b0c",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.18.1",
+    "date": "2026-04-21",
+    "url": "https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1"
+   }
   },
   "labuladong/fucking-algorithm": {
+   "stars": 136162,
+   "pushed": "2026-10-18",
    "head": "5e4d132592"
   },
   "rustdesk/rustdesk": {
-   "head": "024d2def16"
+   "stars": 137179,
+   "pushed": "2026-12-23",
+   "head": "024d2def16",
+   "licence": "AGPL-3.0",
+   "release": {
+    "tag": "1.5.5",
+    "date": "2026-12-08",
+    "url": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5"
+   }
   },
   "krahets/hello-algo": {
-   "head": "6f3dbf84a5"
+   "stars": 133558,
+   "pushed": "2026-12-23",
+   "head": "6f3dbf84a5",
+   "licence": "NOASSERTION",
+   "release": {
+    "tag": "1.3.0",
+    "date": "2026-01-01",
+    "url": "https://github.com/krahets/hello-algo/releases/tag/1.3.0"
+   }
   },
   "shadcn-ui/ui": {
-   "head": "b37b8de86a"
+   "stars": 131400,
+   "pushed": "2026-12-23",
+   "head": "b37b8de86a",
+   "licence": "MIT",
+   "release": {
+    "tag": "shadcn@4.24.1",
+    "date": "2026-12-04",
+    "url": "https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1"
+   }
   },
   "Chalarangelo/30-seconds-of-code": {
-   "head": "bd756f8b22"
+   "stars": 129841,
+   "pushed": "2026-12-17",
+   "head": "bd756f8b22",
+   "licence": "CC-BY-4.0",
+   "release": {
+    "tag": "v14.0.0",
+    "date": "2025-05-07",
+    "url": "https://github.com/Chalarangelo/30-seconds-of-code/releases/tag/v14.0.0"
+   }
   },
   "kubernetes/kubernetes": {
-   "head": "b15806e5a9"
+   "stars": 127899,
+   "pushed": "2026-12-23",
+   "head": "e44457dc02",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.38.0",
+    "date": "2026-12-16",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0"
+   }
   },
   "Hack-with-Github/Awesome-Hacking": {
-   "head": "440486fd08"
+   "stars": 128939,
+   "pushed": "2026-10-27",
+   "head": "440486fd08",
+   "licence": "CC0-1.0"
   },
   "facebook/react-native": {
-   "head": "c0ae58a02a"
+   "stars": 127223,
+   "pushed": "2026-12-23",
+   "head": "4c84295aab",
+   "licence": "MIT",
+   "release": {
+    "tag": "v0.89.1",
+    "date": "2026-12-15",
+    "url": "https://github.com/react/react-native/releases/tag/v0.89.1"
+   },
+   "renamed": "react/react-native"
   },
   "TauricResearch/TradingAgents": {
-   "head": "1d94c9c3a8"
+   "stars": 127154,
+   "pushed": "2026-12-22",
+   "head": "1d94c9c3a8",
+   "licence": "Apache-2.0",
+   "release": {
+    "tag": "v1.0.3",
+    "date": "2026-12-13",
+    "url": "https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3"
+   }
   },
   "microsoft/generative-ai-for-beginners": {
-   "head": "899f0de456"
+   "stars": 125873,
+   "pushed": "2026-12-20",
+   "head": "899f0de456",
+   "licence": "MIT"
   },
   "electron/electron": {
-   "head": "54b8578b4d"
+   "stars": 124488,
+   "pushed": "2026-12-23",
+   "head": "54b8578b4d",
+   "licence": "MIT",
+   "release": {
+    "tag": "v45.8.2",
+    "date": "2026-12-18",
+    "url": "https://github.com/electron/electron/releases/tag/v45.8.2"
+   }
   },
   "browser-use/browser-use": {
-   "head": "68dd14f0b5"
+   "stars": 124194,
+   "pushed": "2026-12-21",
+   "head": "68dd14f0b5",
+   "licence": "MIT",
+   "release": {
+    "tag": "1.0.12",
+    "date": "2026-12-08",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
+   }
   }
  }
 }
