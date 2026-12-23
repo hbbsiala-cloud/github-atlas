@@ -1,5 +1,11 @@
 # Progress log (newest first)
 
+## 2026-12-23, session 4: public deployment
+- Repository hbbsiala-cloud/github-atlas created by the owner; project pushed.
+- First update run with GitHub's token worked: stars, licence, last push and latest release for 546 of 548 projects.
+- Added `pipeline/collect_youtube.py` and a daily workflow (needs the YOUTUBE_API_KEY secret, which the owner added). Not yet run.
+- Pages source set to GitHub Actions by the owner.
+
 ## 2026-12-23, session 3: feed, content, AI-ready data, design pass
 - Owner's feedback: design and content repos were studied but not used; no social feed visible.
 - Read the rule files of unslop, taste-skill, dashboard-design-skill, logo-design-skill, marketingskills and applied them to the page (see `docs/REPO-USAGE.md`).
