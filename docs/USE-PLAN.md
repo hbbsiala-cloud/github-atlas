@@ -8,13 +8,15 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 
 ### 1. affaan-m/ECC
 
-- Version read: `c2b761e6b5`. Licence: MIT.
+- Version read: `c2b761e6b5`; version checked and run: `88e768f596`. Licence: MIT.
 - How: **Follow now; Run with owner's yes**
 - Their files: agents/planner.md, architect.md, code-reviewer.md, security-reviewer.md, a11y-architect.md, agent-evaluator.md; skills/search-first, blueprint, verification-loop; commands/checkpoint, harness-audit
 - What I do: Give each role file to an independent reviewer or planner as its instructions. Search before writing anything new. Write the construction plan in its blueprint form (3 to 12 steps, each with its own brief and exit check, reviewed by a second reader). Run its verification phases before every checkpoint.
 - It produces: plans/centre-of-gravity.md; a checkpoint log; reviewer reports scored on its five axes
 - Proof: Plan file with the reviewer's findings; checkpoint log lines; each report names the role file and version it used
 - Limits: Its installer (dry run first) and its harness-audit scorecard are programs: they wait for the owner's yes. ECC's own rule says not to hand-copy its files, so nothing is copied until then.
+- **Status (23 December):** In use. Version checked and run: 88e768f. Scorecard run with no network and no credentials: 15 of 39 before, 22 of 39 after. Installer run as a dry run only (77 copy operations on its smallest profile); not applied, because it brings far more than this project needs. Six role files copied to .claude/agents/. An independent reviewer is working from three of them. Evidence: docs/evidence/ecc-*.
+
 
 ### 2. OthmanAdi/planning-with-files
 
@@ -25,6 +27,8 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - It produces: task_plan.md, findings.md (progress.md exists)
 - Proof: The three files, updated at each step, in the commit history
 - Limits: Its helper scripts are not run; the files are kept by hand.
+- **Status (23 December):** In use. task_plan.md and findings.md written; progress.md continues.
+
 
 ### 3. walkinglabs/learn-harness-engineering
 
@@ -34,6 +38,8 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Already in the project. Update the feature list and the handoff note to the new goal.
 - It produces: feature_list.json, docs/harness/*
 - Proof: Diff of those files
+- **Status (23 December):** In place. feature_list.json and the handoff note updated to the new goal.
+
 
 ### 4. obra/superpowers
 
@@ -43,6 +49,8 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Brainstorm with the owner, play the idea back, write a short design document, get approval, then write the plan and execute it task by task. Before any 'done': name the command that proves it, run it fresh, read the whole output, only then claim.
 - It produces: docs/design/centre-of-gravity.md, approved by the owner; a task list
 - Proof: The design document with the owner's approval noted; for each claim, the command and its output
+- **Status (23 December):** Started. Design draft written by its brainstorming steps: docs/design/centre-of-gravity.md. Waiting for the owner's approval; no code before that.
+
 
 ### 5. multica-ai/andrej-karpathy-skills
 
@@ -53,6 +61,8 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - It produces: Smaller, targeted changes
 - Proof: A line in each task record saying which rule shaped the change
 - Limits: No licence, so its text is not copied into the project.
+- **Status (23 December):** In use as working rules. Example: the full ECC install was refused in favour of six files (simplicity first, surgical changes).
+
 
 ### 6. mattpocock/skills
 
@@ -62,6 +72,8 @@ Rule still in force: no program from a catalogued repo is run without the owner'
 - What I do: Keep one glossary and one decision record per decision, in its formats.
 - It produces: GLOSSARY.md, docs/adr/00NN-centre-of-gravity.md
 - Proof: The decision record
+- **Status (23 December):** Waiting: the decision record is written when the owner approves the design.
+
 
 ## B. Design before code
 

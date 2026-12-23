@@ -326,6 +326,66 @@
      "how": "Accepted limits for now"
     }
    ]
+  },
+  {
+   "name": "Centre-of-gravity design and plan, draft 1 (reviewer working from ECC's role files, 23 December 2026)",
+   "items": [
+    {
+     "what": "A job opened no window, though the owner asked that opening anything shows one",
+     "state": "fixed",
+     "how": "A job now opens a window (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "Sizing categories by count made the smallest about 7 pixels wide, with no pass rule",
+     "state": "fixed",
+     "how": "Equal slots of at least 32 pixels; pass rule and two-ring fallback in the plan (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "Most repository windows would be thin (69 of 575 have opinions) and the design did not say so",
+     "state": "fixed",
+     "how": "Stated in the design; timing left to the owner (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "Switch positions undefined; four categories belonged to no job",
+     "state": "fixed",
+     "how": "Three positions defined; three categories mapped to jobs (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "On phones nothing circles and the owner was not asked",
+     "state": "fixed",
+     "how": "Made an owner's call, with phone pictures before any build (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "The claim that page and AI files cannot disagree was false",
+     "state": "fixed",
+     "how": "The one exception is stated (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "No step hid the feed; fate of other tabs unstated",
+     "state": "fixed",
+     "how": "Every part listed; hiding is a plan step with a check (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "Design file path unclear; ring colours not measured for contrast",
+     "state": "fixed",
+     "how": "Path named; contrast script to be extended (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "One plan step bundled four changes; light and dark unchecked",
+     "state": "fixed",
+     "how": "Step split in four; both themes in the checks (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "No step recorded each repo's proof",
+     "state": "fixed",
+     "how": "Added to every step's exit condition (in the documents; nothing is built yet)"
+    },
+    {
+     "what": "25 of 34 category descriptions empty",
+     "state": "fixed",
+     "how": "Writing them is a plan task (in the documents; nothing is built yet)"
+    }
+   ]
   }
  ]
 }

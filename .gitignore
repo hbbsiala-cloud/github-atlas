@@ -1,2 +1,9 @@
 site/dist/
 __pycache__/
+
+# secrets never belong in the repository
+.env
+.env.*
+!.env.example
+*.pem
+*.key

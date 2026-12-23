@@ -1,0 +1,1039 @@
+{
+  "repoRoot": "/tmp/ecc-run/ecc",
+  "profileId": "minimal",
+  "target": "claude-project",
+  "requestedModuleIds": [
+    "rules-core",
+    "agents-core",
+    "commands-core",
+    "platform-configs",
+    "workflow-quality"
+  ],
+  "explicitModuleIds": [],
+  "includedComponentIds": [],
+  "excludedComponentIds": [],
+  "targetDefaultProfileId": null,
+  "targetDefaultExclusions": [],
+  "warnings": [],
+  "selectedModuleIds": [
+    "rules-core",
+    "agents-core",
+    "commands-core",
+    "platform-configs",
+    "skill-unified-memory",
+    "workflow-quality",
+    "shared-script-utils"
+  ],
+  "skippedModuleIds": [],
+  "excludedModuleIds": [],
+  "selectedModules": [
+    {
+      "id": "rules-core",
+      "kind": "rules",
+      "description": "Shared and language rules for supported harness targets.",
+      "paths": [
+        "rules"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "copilot",
+        "antigravity",
+        "antigravity-home",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [],
+      "defaultInstall": true,
+      "cost": "light",
+      "stability": "stable"
+    },
+    {
+      "id": "agents-core",
+      "kind": "agents",
+      "description": "Agent definitions and project-level agent guidance.",
+      "paths": [
+        ".agents",
+        "agents",
+        "AGENTS.md"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "copilot",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [],
+      "defaultInstall": true,
+      "cost": "light",
+      "stability": "stable"
+    },
+    {
+      "id": "commands-core",
+      "kind": "commands",
+      "description": "Core slash-command library and command docs.",
+      "paths": [
+        "commands",
+        "scripts/astra-review.js",
+        "scripts/harness-audit.js",
+        "scripts/skills-health.js",
+        "scripts/lib/skill-evolution",
+        "scripts/lib/atomic-write.js",
+        "scripts/lib/install/claude-settings-lock.js",
+        "scripts/lib/astra-review",
+        "scripts/ci/validate-skill-host-compat.js",
+        "scripts/ci/validate-skills.js"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "copilot",
+        "antigravity",
+        "antigravity-home",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [
+        "shared-script-utils"
+      ],
+      "defaultInstall": true,
+      "cost": "medium",
+      "stability": "stable"
+    },
+    {
+      "id": "platform-configs",
+      "kind": "platform",
+      "description": "Baseline platform configs, package-manager setup, and MCP catalog.",
+      "paths": [
+        ".claude-plugin",
+        ".codex",
+        ".cursor",
+        ".gemini",
+        ".opencode",
+        ".pi",
+        ".qwen",
+        ".zed",
+        "mcp-configs",
+        "scripts/auto-update.js",
+        "scripts/setup-package-manager.js",
+        "scripts/lib/package-manager.js",
+        ".hermes",
+        ".openclaw",
+        ".kimi",
+        ".adal"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "copilot",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "gemini",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [
+        "shared-script-utils"
+      ],
+      "defaultInstall": true,
+      "cost": "light",
+      "stability": "stable"
+    },
+    {
+      "id": "skill-unified-memory",
+      "kind": "skills",
+      "description": "Single-skill unified-memory guidance; requires the separately installed ecc-universal CLI runtime.",
+      "paths": [
+        "skills/unified-memory"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "copilot",
+        "gemini",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [
+        "platform-configs"
+      ],
+      "defaultInstall": false,
+      "cost": "light",
+      "stability": "stable"
+    },
+    {
+      "id": "workflow-quality",
+      "kind": "skills",
+      "description": "Evaluation, TDD, verification, compaction, learning, and cross-harness memory skills, including the legacy continuous-learning v1 path. The unified-memory workflow requires the separately installed ecc-universal CLI runtime.",
+      "paths": [
+        "skills/agent-sort",
+        "skills/agent-introspection-debugging",
+        "skills/ai-regression-testing",
+        "skills/configure-ecc",
+        "skills/deepseek-harness-setup",
+        "skills/code-tour",
+        "skills/continuous-learning",
+        "skills/continuous-learning-v2",
+        "skills/council",
+        "skills/council-multi-model",
+        "skills/dev-team",
+        "skills/e2e-testing",
+        "skills/error-handling",
+        "skills/eval-harness",
+        "skills/hookify-rules",
+        "skills/iterative-retrieval",
+        "skills/plan-canvas",
+        "skills/ui-canvas",
+        "skills/plankton-code-quality",
+        "skills/production-audit",
+        "skills/skill-comply",
+        "skills/skill-host-compat",
+        "skills/skill-scout",
+        "skills/skill-stocktake",
+        "skills/story-lifecycle",
+        "skills/strategic-compact",
+        "skills/tdd-workflow",
+        "skills/verification-loop",
+        "skills/windows-desktop-e2e",
+        "skills/agent-self-evaluation",
+        "skills/architecture-decision-records",
+        "skills/brownfield-retrospective",
+        "skills/browser-qa",
+        "skills/ck",
+        "skills/click-path-audit",
+        "skills/codebase-onboarding",
+        "skills/codehealth-mcp",
+        "skills/config-gc",
+        "skills/context-budget",
+        "skills/delivery-gate",
+        "skills/ecc-guide",
+        "skills/ecc-recipes",
+        "skills/growth-log",
+        "skills/inherit-legacy-style",
+        "skills/intent-driven-development",
+        "skills/living-docs-governance",
+        "skills/loop-design-check",
+        "skills/product-lens",
+        "skills/repo-scan",
+        "skills/rules-distill",
+        "skills/santa-method",
+        "skills/git-workflow",
+        "skills/conventional-commit-review"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "copilot",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal"
+      ],
+      "dependencies": [
+        "skill-unified-memory"
+      ],
+      "defaultInstall": true,
+      "cost": "medium",
+      "stability": "stable"
+    },
+    {
+      "id": "shared-script-utils",
+      "kind": "platform",
+      "description": "Shared utility files required by installed commands and platform tools.",
+      "paths": [
+        "scripts/lib/utils.js",
+        "scripts/lib/agent-data-home.js",
+        "scripts/lib/path-safety.js"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "copilot",
+        "antigravity",
+        "antigravity-home",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed",
+        "hermes",
+        "openclaw",
+        "kimi",
+        "kimi-home",
+        "adal",
+        "codex",
+        "gemini"
+      ],
+      "dependencies": [],
+      "defaultInstall": false,
+      "cost": "light",
+      "stability": "stable"
+    }
+  ],
+  "skippedModules": [],
+  "excludedModules": [],
+  "targetAdapterId": "claude-project",
+  "homeDir": "/tmp/ecc-run/home",
+  "targetRoot": "/tmp/ecc-run/project/.claude",
+  "trustedRoots": [
+    "/tmp/ecc-run/project/.claude"
+  ],
+  "installStatePath": "/tmp/ecc-run/project/.claude/ecc/install-state.json",
+  "operations": [
+    {
+      "kind": "copy-path",
+      "moduleId": "rules-core",
+      "sourceRelativePath": "rules",
+      "destinationPath": "/tmp/ecc-run/project/.claude/rules/ecc",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "agents-core",
+      "sourceRelativePath": ".agents",
+      "destinationPath": "/tmp/ecc-run/project/.claude/.agents",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "agents-core",
+      "sourceRelativePath": "agents",
+      "destinationPath": "/tmp/ecc-run/project/.claude/agents",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "agents-core",
+      "sourceRelativePath": "AGENTS.md",
+      "destinationPath": "/tmp/ecc-run/project/.claude/AGENTS.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "commands",
+      "destinationPath": "/tmp/ecc-run/project/.claude/commands",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/astra-review.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/astra-review.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/harness-audit.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/harness-audit.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/skills-health.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/skills-health.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/lib/skill-evolution",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/skill-evolution",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/lib/atomic-write.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/atomic-write.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/lib/install/claude-settings-lock.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/install/claude-settings-lock.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/lib/astra-review",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/astra-review",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/ci/validate-skill-host-compat.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/ci/validate-skill-host-compat.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "scripts/ci/validate-skills.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/ci/validate-skills.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "platform-configs",
+      "sourceRelativePath": ".claude-plugin",
+      "destinationPath": "/tmp/ecc-run/project/.claude",
+      "strategy": "sync-root-children",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "platform-configs",
+      "sourceRelativePath": "mcp-configs",
+      "destinationPath": "/tmp/ecc-run/project/.claude/mcp-configs",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "platform-configs",
+      "sourceRelativePath": "scripts/auto-update.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/auto-update.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "platform-configs",
+      "sourceRelativePath": "scripts/setup-package-manager.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/setup-package-manager.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "platform-configs",
+      "sourceRelativePath": "scripts/lib/package-manager.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/package-manager.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "skill-unified-memory",
+      "sourceRelativePath": "skills/unified-memory",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/unified-memory",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/agent-sort",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/agent-sort",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/agent-introspection-debugging",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/agent-introspection-debugging",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/ai-regression-testing",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/ai-regression-testing",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/configure-ecc",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/configure-ecc",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/deepseek-harness-setup",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/deepseek-harness-setup",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/code-tour",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/code-tour",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/continuous-learning",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/continuous-learning",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/continuous-learning-v2",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/continuous-learning-v2",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/council",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/council",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/council-multi-model",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/council-multi-model",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/dev-team",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/dev-team",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/e2e-testing",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/e2e-testing",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/error-handling",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/error-handling",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/eval-harness",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/eval-harness",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/hookify-rules",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/hookify-rules",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/iterative-retrieval",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/iterative-retrieval",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/plan-canvas",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/plan-canvas",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/ui-canvas",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/ui-canvas",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/plankton-code-quality",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/plankton-code-quality",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/production-audit",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/production-audit",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/skill-comply",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/skill-comply",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/skill-host-compat",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/skill-host-compat",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/skill-scout",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/skill-scout",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/skill-stocktake",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/skill-stocktake",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/story-lifecycle",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/story-lifecycle",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/strategic-compact",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/strategic-compact",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/tdd-workflow",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/tdd-workflow",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/verification-loop",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/verification-loop",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/windows-desktop-e2e",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/windows-desktop-e2e",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/agent-self-evaluation",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/agent-self-evaluation",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/architecture-decision-records",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/architecture-decision-records",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/brownfield-retrospective",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/brownfield-retrospective",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/browser-qa",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/browser-qa",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/ck",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/ck",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/click-path-audit",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/click-path-audit",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/codebase-onboarding",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/codebase-onboarding",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/codehealth-mcp",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/codehealth-mcp",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/config-gc",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/config-gc",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/context-budget",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/context-budget",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/delivery-gate",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/delivery-gate",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/ecc-guide",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/ecc-guide",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/ecc-recipes",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/ecc-recipes",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/growth-log",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/growth-log",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/inherit-legacy-style",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/inherit-legacy-style",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/intent-driven-development",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/intent-driven-development",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/living-docs-governance",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/living-docs-governance",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/loop-design-check",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/loop-design-check",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/product-lens",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/product-lens",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/repo-scan",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/repo-scan",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/rules-distill",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/rules-distill",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/santa-method",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/santa-method",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/git-workflow",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/git-workflow",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "workflow-quality",
+      "sourceRelativePath": "skills/conventional-commit-review",
+      "destinationPath": "/tmp/ecc-run/project/.claude/skills/conventional-commit-review",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "shared-script-utils",
+      "sourceRelativePath": "scripts/lib/utils.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/utils.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "shared-script-utils",
+      "sourceRelativePath": "scripts/lib/agent-data-home.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/agent-data-home.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "shared-script-utils",
+      "sourceRelativePath": "scripts/lib/path-safety.js",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/lib/path-safety.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    },
+    {
+      "kind": "copy-path",
+      "moduleId": "commands-core",
+      "sourceRelativePath": "manifests/install-assets/commonjs-scripts-package.json",
+      "destinationPath": "/tmp/ecc-run/project/.claude/scripts/package.json",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": true
+    }
+  ]
+}

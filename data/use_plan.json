@@ -3,7 +3,7 @@
   "order": 1,
   "phase": "A. Organise the work",
   "repo": "affaan-m/ECC",
-  "version": "c2b761e6b5",
+  "version": "88e768f596",
   "licence": "MIT",
   "mode": "Follow now; Run with owner's yes",
   "their_files": "agents/planner.md, architect.md, code-reviewer.md, security-reviewer.md, a11y-architect.md, agent-evaluator.md; skills/search-first, blueprint, verification-loop; commands/checkpoint, harness-audit",
@@ -11,7 +11,7 @@
   "produces": "plans/centre-of-gravity.md; a checkpoint log; reviewer reports scored on its five axes",
   "proof": "Plan file with the reviewer's findings; checkpoint log lines; each report names the role file and version it used",
   "needs": "Its installer (dry run first) and its harness-audit scorecard are programs: they wait for the owner's yes. ECC's own rule says not to hand-copy its files, so nothing is copied until then.",
-  "status": "prepared"
+  "status": "In use. Version checked and run: 88e768f. Scorecard run with no network and no credentials: 15 of 39 before, 22 of 39 after. Installer run as a dry run only (77 copy operations on its smallest profile); not applied, because it brings far more than this project needs. Six role files copied to .claude/agents/. An independent reviewer is working from three of them. Evidence: docs/evidence/ecc-*."
  },
  {
   "order": 2,
@@ -25,7 +25,7 @@
   "produces": "task_plan.md, findings.md (progress.md exists)",
   "proof": "The three files, updated at each step, in the commit history",
   "needs": "Its helper scripts are not run; the files are kept by hand.",
-  "status": "prepared"
+  "status": "In use. task_plan.md and findings.md written; progress.md continues."
  },
  {
   "order": 3,
@@ -39,7 +39,7 @@
   "produces": "feature_list.json, docs/harness/*",
   "proof": "Diff of those files",
   "needs": "",
-  "status": "prepared"
+  "status": "In place. feature_list.json and the handoff note updated to the new goal."
  },
  {
   "order": 4,
@@ -53,7 +53,7 @@
   "produces": "docs/design/centre-of-gravity.md, approved by the owner; a task list",
   "proof": "The design document with the owner's approval noted; for each claim, the command and its output",
   "needs": "",
-  "status": "prepared"
+  "status": "Started. Design draft written by its brainstorming steps: docs/design/centre-of-gravity.md. Waiting for the owner's approval; no code before that."
  },
  {
   "order": 5,
@@ -67,7 +67,7 @@
   "produces": "Smaller, targeted changes",
   "proof": "A line in each task record saying which rule shaped the change",
   "needs": "No licence, so its text is not copied into the project.",
-  "status": "prepared"
+  "status": "In use as working rules. Example: the full ECC install was refused in favour of six files (simplicity first, surgical changes)."
  },
  {
   "order": 6,
@@ -81,7 +81,7 @@
   "produces": "GLOSSARY.md, docs/adr/00NN-centre-of-gravity.md",
   "proof": "The decision record",
   "needs": "",
-  "status": "prepared"
+  "status": "Waiting: the decision record is written when the owner approves the design."
  },
  {
   "order": 7,

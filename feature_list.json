@@ -14,6 +14,28 @@
  },
  "features": [
   {
+   "id": "cog-001",
+   "priority": 1,
+   "area": "first screen",
+   "title": "Centre of gravity: we in the centre, jobs and categories circling",
+   "user_visible_behavior": "The first screen shows the Atlas in the centre with a ring of 11 jobs and a ring of 34 categories in colour. Picking a job lights its categories.",
+   "status": "blocked",
+   "verification": "Plan steps 5 and 7 in plans/centre-of-gravity.md: keyboard walk, pictures wide and narrow, motion review.",
+   "evidence": "",
+   "notes": "Blocked until the owner approves docs/design/centre-of-gravity.md."
+  },
+  {
+   "id": "cog-002",
+   "priority": 2,
+   "area": "window",
+   "title": "A window with everything related to what was picked",
+   "user_visible_behavior": "Picking a category or a repository opens a window with its record: what it does, key facts, what people say, security, videos and articles, related repositories, and a brief for the visitor's AI.",
+   "status": "blocked",
+   "verification": "Plan steps 4 and 6: every repository has a record; every window has its own link; opens and closes by mouse, keyboard and link.",
+   "evidence": "",
+   "notes": "Blocked until the owner approves the design."
+  },
+  {
    "id": "cat-001",
    "priority": 1,
    "area": "catalogue",
@@ -109,7 +131,7 @@
    "area": "community",
    "title": "Visitors share an experience, shown after approval",
    "user_visible_behavior": "A visitor opens a GitHub issue from a repository page. It appears on the site after the owner adds the approved label, and disappears if edited afterwards.",
-   "status": "in_progress",
+   "status": "blocked",
    "verification": [
     "python3 tests/test_update.py",
     "Create a real issue, label it, wait for a run, see it on the site",
@@ -118,7 +140,7 @@
    "evidence": [
     "Offline tests with made-up issues"
    ],
-   "notes": "No real note has gone through yet."
+   "notes": "No real note has gone through yet. Set aside by the owner on 23 December 2026 (social features parked)."
   },
   {
    "id": "vid-001",

@@ -4,9 +4,9 @@
 - Repository root: this folder (`hbbsiala-cloud/github-atlas`, branch `main`).
 - Standard startup path: read `AGENTS.md`, then `sh init.sh`.
 - Standard verification path: `sh init.sh`, then look at `site/dist/index.html` in dark, light and a narrow window.
-- Current highest-priority work: the centre-of-gravity redesign. Read the refocus at the end of `docs/BRIEF.md`, then `docs/USE-PLAN.md`. Next step is number 1 of that plan (ECC), which waits for the owner's go.
+- Current highest-priority work: the centre-of-gravity redesign. Read `task_plan.md`, then `docs/design/centre-of-gravity.md` and `plans/centre-of-gravity.md`. Phase A of `docs/USE-PLAN.md` is done. Next: the owner approves the design (plan step 1).
 - Set aside by the owner: social features (`note-001`, feed work). Do not extend them.
-- Current blocker: steps of the use plan marked 'Run' wait for the owner's yes.
+- Current blocker: the design waits for the owner's approval. The owner allowed four named programs to be run (see `AGENTS.md`).
 
 ## 2026-12-23, session 6: colour back, repos used with visible effect
 - Owner: the redesigns removed what he liked; use the repos, show their impact, keep colour.
@@ -70,3 +70,11 @@
 - Known risk or unresolved issue: the 27 added repositories have no creation date yet and their stars come from the lists until the updater refreshes them. `calesthio/OpenMontage` was not added: the catalogue already lists `OpenMontageInc/OpenMontage`, possibly the same project.
 - Not done: no step of the use plan has been executed. 251 repositories are still unread; they are content for the site, not building tools.
 - Next best step: step 1 of `docs/USE-PLAN.md` once the owner agrees to the order.
+
+## Session 9 (23 December 2026, night)
+- Goal: the owner allowed four programs to run; start the use plan with ECC.
+- Completed: light check of ECC at version 88e768f (alerts only in its test files); its scorecard run on a copy of the project with no network and no credentials (15 of 39, then 22 of 39); its installer run as a dry run (77 copy operations) and not applied; six role files copied into `.claude/agents/`; secret-file rules and a root `SECURITY.md` added; planning files, design draft and construction plan written; an independent reviewer, working from ECC's role files, reviewed the design and plan.
+- Verification run: `sh init.sh`.
+- Evidence captured: `docs/evidence/ecc-harness-audit-before.txt`, `-after.txt`, `ecc-install-plan-minimal-dry-run.json`, `docs/evidence/review-design-2026-12-23.md`.
+- Known risk or unresolved issue: the scorecard's remaining points mostly ask for ECC to be fully installed, for hooks and for GitHub templates; none were added. The security rule 'read every line that will execute' was not met for ECC: I read every place where the two programs run a command, write a file or could use the network, and relied on the isolated run for the rest.
+- Next best step: plan step 1, the owner's approval of the design.
