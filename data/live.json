@@ -1,18 +1,18 @@
 {
- "checked": "2026-12-25T12:32:15Z",
+ "checked": "2026-12-25T13:30:28Z",
  "mode": "api",
  "repos": {
   "anthropics/rattle": {
-   "stars": 33134,
-   "forks": 2789,
+   "stars": 33151,
+   "forks": 2791,
    "pushed": "2026-12-17",
    "head": "3237c1496b",
    "lang": "Rust",
    "licence": "Apache-2.0"
   },
   "Niko1221/Strata": {
-   "stars": 69045,
-   "forks": 7764,
+   "stars": 69071,
+   "forks": 7767,
    "pushed": "2026-12-24",
    "head": "64056e7d70",
    "lang": "C++",
@@ -26,7 +26,7 @@
    }
   },
   "NandhaKishorM/laya": {
-   "stars": 36521,
+   "stars": 36523,
    "forks": 3268,
    "pushed": "2026-12-22",
    "head": "94d7f2cbff",
@@ -49,7 +49,7 @@
    }
   },
   "deepseek-ai/DeepInfer": {
-   "stars": 28234,
+   "stars": 28235,
    "forks": 3558,
    "pushed": "2026-12-16",
    "head": "cdd32f0ce5",
@@ -78,7 +78,7 @@
    }
   },
   "jaredpalmer/kev": {
-   "stars": 10976,
+   "stars": 10977,
    "forks": 772,
    "pushed": "2026-12-25",
    "head": "80a7055f48",
@@ -98,7 +98,7 @@
    }
   },
   "alesha-pro/llm.asm": {
-   "stars": 9507,
+   "stars": 9508,
    "forks": 1415,
    "pushed": "2026-12-25",
    "head": "cccae5dfe5",
@@ -115,10 +115,10 @@
    "licence": "NOASSERTION"
   },
   "jesdga95/basalt": {
-   "stars": 9897,
-   "forks": 1714,
+   "stars": 9915,
+   "forks": 1717,
    "pushed": "2026-12-25",
-   "head": "7dba971450",
+   "head": "e3263458e4",
    "lang": "C++",
    "desc": "Local inference engine optimized for NVIDIA Blackwell",
    "topics": [
@@ -147,8 +147,8 @@
    "licence": "Apache-2.0"
   },
   "ccch1mneyyy/dsh-Go": {
-   "stars": 76541,
-   "forks": 3166,
+   "stars": 76667,
+   "forks": 3174,
    "pushed": "2026-12-24",
    "head": "9a2c6fe1f1",
    "lang": "Dart",
@@ -170,10 +170,10 @@
    }
   },
   "yetone/magpie": {
-   "stars": 52171,
-   "forks": 4982,
+   "stars": 52186,
+   "forks": 4983,
    "pushed": "2026-12-25",
-   "head": "c50ab1d9a0",
+   "head": "78fedaea2e",
    "lang": "Go",
    "desc": "Pool every plan you pay for \u2014 Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more \u2014 and use them in any agent: Claude Code, Codex, Claude Desktop\u2026 When one runs out, the next takes over.",
    "topics": [
@@ -186,15 +186,15 @@
    ],
    "licence": "MIT",
    "release": {
-    "tag": "v0.1.7629",
-    "name": "magpie v0.1.7629",
+    "tag": "v0.1.7634",
+    "name": "magpie v0.1.7634",
     "date": "2026-12-25",
-    "url": "https://github.com/yetone/magpie/releases/tag/v0.1.7629"
+    "url": "https://github.com/yetone/magpie/releases/tag/v0.1.7634"
    }
   },
   "walidboulanouar/freefall": {
-   "stars": 43278,
-   "forks": 7208,
+   "stars": 43321,
+   "forks": 7213,
    "pushed": "2026-12-25",
    "head": "3d37d8bb14",
    "lang": "Python",
@@ -216,7 +216,7 @@
    }
   },
   "deepseek-ai/dsh-superagent-prototype": {
-   "stars": 25763,
+   "stars": 25764,
    "forks": 3289,
    "pushed": "2026-11-03",
    "head": "8c32a9dc5d",
@@ -234,10 +234,10 @@
    "licence": "MIT"
   },
   "microsoft/FreeHand": {
-   "stars": 14605,
+   "stars": 14607,
    "forks": 1236,
    "pushed": "2026-12-25",
-   "head": "d1b0e38f9e",
+   "head": "65a6be25a3",
    "lang": "Python",
    "desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel",
    "topics": [
@@ -251,8 +251,8 @@
    "licence": "MIT"
   },
   "wangzan101/Mika": {
-   "stars": 12140,
-   "forks": 2714,
+   "stars": 12142,
+   "forks": 2715,
    "pushed": "2026-12-24",
    "head": "35e2c485a9",
    "lang": "Kotlin",
@@ -298,7 +298,7 @@
    "stars": 10360,
    "forks": 1053,
    "pushed": "2026-12-25",
-   "head": "fcd1f93542",
+   "head": "0803c8b234",
    "lang": "JavaScript",
    "desc": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
    "topics": [
@@ -318,7 +318,7 @@
    }
   },
   "microsoft/TokenEconomizer": {
-   "stars": 9699,
+   "stars": 9701,
    "forks": 710,
    "pushed": "2026-12-18",
    "head": "7cdeb26438",
@@ -341,8 +341,8 @@
    }
   },
   "heydamir/unslop": {
-   "stars": 33702,
-   "forks": 2261,
+   "stars": 33715,
+   "forks": 2262,
    "pushed": "2026-12-18",
    "head": "7b01aa91a3",
    "lang": "JavaScript",
@@ -350,7 +350,7 @@
    "licence": "CC-BY-4.0"
   },
   "janestreet/agent_skills": {
-   "stars": 21654,
+   "stars": 21656,
    "forks": 1509,
    "pushed": "2026-11-30",
    "head": "45a7e47ad1",
@@ -358,8 +358,8 @@
    "licence": "MIT"
   },
   "kajisho5/ffmpeg-skill": {
-   "stars": 18699,
-   "forks": 1423,
+   "stars": 18702,
+   "forks": 1424,
    "pushed": "2026-12-24",
    "head": "1613a31964",
    "lang": "Python",
@@ -381,8 +381,8 @@
    }
   },
   "Jakeschincariol/instagram-agent-skill": {
-   "stars": 14329,
-   "forks": 2274,
+   "stars": 14338,
+   "forks": 2275,
    "pushed": "2026-09-13",
    "head": "d03c56bb59",
    "lang": "Python",
@@ -390,8 +390,8 @@
    "licence": "MIT"
   },
   "Jakeschincariol/youtube-agent-skill": {
-   "stars": 11513,
-   "forks": 3010,
+   "stars": 11524,
+   "forks": 3012,
    "pushed": "2026-09-16",
    "head": "a2feb21049",
    "lang": "Python",
@@ -399,7 +399,7 @@
    "licence": "MIT"
   },
   "kaankiziltug/logo-design-skill": {
-   "stars": 9977,
+   "stars": 9978,
    "forks": 773,
    "pushed": "2026-12-07",
    "head": "9e92d677c1",
@@ -431,7 +431,7 @@
    "licence": "MIT"
   },
   "NVlabs/Skill2Env": {
-   "stars": 403,
+   "stars": 407,
    "forks": 46,
    "pushed": "2026-12-22",
    "head": "8cef4aeeb1",
@@ -440,8 +440,8 @@
    "licence": "Apache-2.0"
   },
   "storytold/craft-anything": {
-   "stars": 55797,
-   "forks": 10912,
+   "stars": 55810,
+   "forks": 10913,
    "pushed": "2026-12-25",
    "head": "1ef349279e",
    "lang": "Rust",
@@ -455,8 +455,8 @@
    }
   },
   "google/elephant-goldfish-model": {
-   "stars": 28235,
-   "forks": 2108,
+   "stars": 28240,
+   "forks": 2110,
    "pushed": "2026-12-22",
    "head": "b60338cdfb",
    "lang": "Python",
@@ -478,7 +478,7 @@
    }
   },
   "libracoder/kiri": {
-   "stars": 18996,
+   "stars": 18998,
    "forks": 951,
    "pushed": "2026-12-25",
    "head": "22d09eb04d",
@@ -501,7 +501,7 @@
    }
   },
   "erkamyaman/rust-anything": {
-   "stars": 18340,
+   "stars": 18344,
    "forks": 1542,
    "pushed": "2026-12-25",
    "head": "b9d3041c2d",
@@ -524,8 +524,8 @@
    }
   },
   "l0ng-ai/openidea": {
-   "stars": 17140,
-   "forks": 1710,
+   "stars": 17144,
+   "forks": 1712,
    "pushed": "2026-12-25",
    "head": "79080b1a17",
    "lang": "TypeScript",
@@ -547,10 +547,10 @@
    }
   },
   "rokartur/rscode": {
-   "stars": 16045,
+   "stars": 16050,
    "forks": 1030,
    "pushed": "2026-12-25",
-   "head": "96d3590924",
+   "head": "c1f17b1d73",
    "lang": "Rust",
    "desc": "Visual Studio Code, rebuilt in Rust",
    "licence": "Apache-2.0",
@@ -562,8 +562,8 @@
    }
   },
   "anomalyco/rune": {
-   "stars": 14582,
-   "forks": 673,
+   "stars": 14592,
+   "forks": 674,
    "pushed": "2026-12-25",
    "head": "fe9b5cfd54",
    "lang": "Rust",
@@ -571,7 +571,7 @@
    "licence": "MIT"
   },
   "aws/aws-emulator": {
-   "stars": 11130,
+   "stars": 11129,
    "forks": 638,
    "pushed": "2026-12-25",
    "head": "928670c44b",
@@ -586,7 +586,7 @@
    }
   },
   "zai-org/ZCode": {
-   "stars": 9293,
+   "stars": 9294,
    "forks": 2904,
    "pushed": "2026-12-07",
    "head": "82a618d439",
@@ -624,8 +624,8 @@
    }
   },
   "Gathin23/cleanyourtv": {
-   "stars": 66570,
-   "forks": 8882,
+   "stars": 66574,
+   "forks": 8883,
    "pushed": "2026-12-25",
    "head": "d91ee8b088",
    "lang": "Python",
@@ -647,10 +647,10 @@
    }
   },
   "KnifeLemon/Filee": {
-   "stars": 39312,
-   "forks": 2225,
+   "stars": 39332,
+   "forks": 2226,
    "pushed": "2026-12-25",
-   "head": "6627e2d1f7",
+   "head": "28c7c82653",
    "lang": "C#",
    "desc": "Free, open-source file converter. Convert 300+ formats offline by drag & drop \u2014 images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
    "topics": [
@@ -670,8 +670,8 @@
    }
   },
   "Ray-lea/Argus": {
-   "stars": 36836,
-   "forks": 1198,
+   "stars": 36890,
+   "forks": 1199,
    "pushed": "2026-12-25",
    "head": "d0b2cde1e0",
    "lang": "Rust",
@@ -693,10 +693,10 @@
    }
   },
   "anefzaoui/misterdownloadmanager": {
-   "stars": 27103,
+   "stars": 27107,
    "forks": 2225,
    "pushed": "2026-12-25",
-   "head": "ccecf3c353",
+   "head": "0d4b785458",
    "lang": "Rust",
    "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "topics": [
@@ -716,8 +716,8 @@
    }
   },
   "storytold/pdfcraft": {
-   "stars": 24415,
-   "forks": 8206,
+   "stars": 24417,
+   "forks": 8205,
    "pushed": "2026-12-25",
    "head": "5843caa8a9",
    "lang": "Rust",
@@ -739,8 +739,8 @@
    }
   },
   "Koimsurai/Arke": {
-   "stars": 26724,
-   "forks": 1067,
+   "stars": 26761,
+   "forks": 1068,
    "pushed": "2026-12-25",
    "head": "87fbe97142",
    "lang": "Rust",
@@ -762,10 +762,10 @@
    }
   },
   "storytold/wordcraft": {
-   "stars": 19664,
-   "forks": 5439,
+   "stars": 19663,
+   "forks": 5440,
    "pushed": "2026-12-25",
-   "head": "2ae361dd84",
+   "head": "18b29644be",
    "lang": "Rust",
    "desc": "WordCraft: an open-source, clean-room word processor in pure Rust",
    "licence": "Apache-2.0",
@@ -777,10 +777,10 @@
    }
   },
   "ersinkoc/phonebox": {
-   "stars": 19696,
-   "forks": 1893,
+   "stars": 19706,
+   "forks": 1894,
    "pushed": "2026-12-25",
-   "head": "5a3a3522fd",
+   "head": "54a3b7c83b",
    "lang": "JavaScript",
    "desc": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and au",
    "topics": [
@@ -800,10 +800,10 @@
    }
   },
   "gelenmedya/rustyfiles": {
-   "stars": 21391,
-   "forks": 1283,
+   "stars": 21428,
+   "forks": 1286,
    "pushed": "2026-12-25",
-   "head": "afd0c8aad5",
+   "head": "1705b813f0",
    "lang": "Rust",
    "desc": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
    "topics": [
@@ -823,7 +823,7 @@
    }
   },
   "pengchujin/aerial-tv": {
-   "stars": 15425,
+   "stars": 15427,
    "forks": 1329,
    "pushed": "2026-12-25",
    "head": "c952cd9aab",
@@ -838,10 +838,10 @@
    }
   },
   "storytold/photocraft": {
-   "stars": 85922,
+   "stars": 85932,
    "forks": 14859,
    "pushed": "2026-12-25",
-   "head": "25d9a58c06",
+   "head": "a12f180f62",
    "lang": "Rust",
    "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
    "topics": [
@@ -861,8 +861,8 @@
    }
   },
   "lemomo-ai/lemo-opuscar": {
-   "stars": 33196,
-   "forks": 4391,
+   "stars": 33207,
+   "forks": 4390,
    "pushed": "2026-11-26",
    "head": "439b98af08",
    "lang": "JavaScript",
@@ -884,10 +884,10 @@
    }
   },
   "JuneYaooo/rea-video": {
-   "stars": 21760,
-   "forks": 3044,
-   "pushed": "2026-12-24",
-   "head": "f5226aeb83",
+   "stars": 21775,
+   "forks": 3045,
+   "pushed": "2026-12-25",
+   "head": "4a71890a2b",
    "lang": "Python",
    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. \u9006\u5411\u4e00\u5207\u89c6\u9891\uff0c\u9010\u4e2a\u955c\u5934\u770b\u662f\u62cd\u7684\u3001AI \u751f\u6210\u7684\u8fd8\u662f\u4ee3\u7801\u505a\u7684\uff0c\u518d\u544a\u8bc9\u4f60\u600e\u4e48\u590d\u523b\uff1b\u62c6\u89e3\u7ed3\u679c\u6309 VIDEO.md \u683c\u5f0f\u8f93\u51fa\u3002",
    "topics": [
@@ -907,8 +907,8 @@
    }
   },
   "storytold/filmcraft": {
-   "stars": 20308,
-   "forks": 7968,
+   "stars": 20307,
+   "forks": 7969,
    "pushed": "2026-12-25",
    "head": "f34bf13532",
    "lang": "Rust",
@@ -946,7 +946,7 @@
   },
   "storytold/lightcraft": {
    "stars": 17231,
-   "forks": 6408,
+   "forks": 6407,
    "pushed": "2026-12-25",
    "head": "cc97511474",
    "lang": "Rust",
@@ -969,9 +969,9 @@
   },
   "storytold/vectorcraft": {
    "stars": 12748,
-   "forks": 5922,
+   "forks": 5921,
    "pushed": "2026-12-25",
-   "head": "9e23ab1364",
+   "head": "ad0133156f",
    "lang": "Rust",
    "desc": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
    "topics": [
@@ -992,7 +992,7 @@
   },
   "lnkiai/m3e-canvas": {
    "stars": 11261,
-   "forks": 1261,
+   "forks": 1260,
    "pushed": "2026-12-01",
    "head": "05619efc47",
    "lang": "TypeScript",
@@ -1014,7 +1014,7 @@
    }
   },
   "openfilm/openfilm": {
-   "stars": 11304,
+   "stars": 11306,
    "forks": 1171,
    "pushed": "2026-12-25",
    "head": "bb030d7849",
@@ -1037,8 +1037,8 @@
    }
   },
   "Leonxlnx/cinetic": {
-   "stars": 12627,
-   "forks": 784,
+   "stars": 12655,
+   "forks": 785,
    "pushed": "2026-12-19",
    "head": "3f7836b6b7",
    "lang": "TypeScript",
@@ -1060,8 +1060,8 @@
    }
   },
   "wrong-nebula/sculta": {
-   "stars": 37966,
-   "forks": 2918,
+   "stars": 38000,
+   "forks": 2919,
    "pushed": "2026-12-25",
    "head": "6b63c235f3",
    "lang": "Rust",
@@ -1083,10 +1083,10 @@
    }
   },
   "Droid-Deck/DroidDeck": {
-   "stars": 25839,
-   "forks": 1327,
+   "stars": 25842,
+   "forks": 1326,
    "pushed": "2026-12-25",
-   "head": "c76af664a7",
+   "head": "9efa3ec8c5",
    "lang": "Kotlin",
    "desc": "DroidDeck brings the SteamOS experience to Android",
    "licence": "GPL-3.0",
@@ -1098,7 +1098,7 @@
    }
   },
   "tangency-labs/solidcraft": {
-   "stars": 22928,
+   "stars": 22932,
    "forks": 3369,
    "pushed": "2026-12-25",
    "head": "47d91ba1d8",
@@ -1121,7 +1121,7 @@
    }
   },
   "patch-gg/pixelfx": {
-   "stars": 14066,
+   "stars": 14070,
    "forks": 1755,
    "pushed": "2026-11-13",
    "head": "5294518ce7",
@@ -1158,7 +1158,7 @@
    "stars": 9293,
    "forks": 3778,
    "pushed": "2026-12-25",
-   "head": "ce49bdcd13",
+   "head": "c94f88c6ad",
    "lang": "Rust",
    "desc": "CADCraft: computer-aided design and drafting \u2014 an open-source, clean-room CAD application in pure Rust",
    "licence": "Apache-2.0",
@@ -1170,10 +1170,10 @@
    }
   },
   "nexu-io/opengame": {
-   "stars": 7713,
+   "stars": 7715,
    "forks": 1153,
    "pushed": "2026-12-25",
-   "head": "f071ef7a4b",
+   "head": "85dcf2d594",
    "lang": "TypeScript",
    "desc": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
    "topics": [
@@ -1187,8 +1187,8 @@
    "licence": "Apache-2.0"
   },
   "EL4CTEO/blender-skills": {
-   "stars": 7482,
-   "forks": 650,
+   "stars": 7490,
+   "forks": 652,
    "pushed": "2026-12-23",
    "head": "04fbfe6f4e",
    "lang": "Python",
@@ -1210,8 +1210,8 @@
    }
   },
   "azakhary/humanoit": {
-   "stars": 7712,
-   "forks": 1131,
+   "stars": 7721,
+   "forks": 1133,
    "pushed": "2026-12-24",
    "head": "31ebd492d4",
    "lang": "JavaScript",
@@ -1219,7 +1219,7 @@
    "licence": "MIT"
   },
   "shinyobjectz/raea": {
-   "stars": 6551,
+   "stars": 6553,
    "forks": 511,
    "pushed": "2026-12-25",
    "head": "99e653662c",
@@ -1242,15 +1242,15 @@
    }
   },
   "openai/math": {
-   "stars": 22045,
-   "forks": 2335,
+   "stars": 22046,
+   "forks": 2336,
    "pushed": "2026-12-20",
    "head": "25d68c071b",
    "lang": "Lean",
    "licence": "Apache-2.0"
   },
   "xiaoyang111222/cn-math-taxonomy": {
-   "stars": 11527,
+   "stars": 11528,
    "forks": 3108,
    "pushed": "2026-12-23",
    "head": "a95ffbaf2f",
@@ -1273,7 +1273,7 @@
    }
   },
   "elvarofficial/teardown": {
-   "stars": 5450,
+   "stars": 5452,
    "forks": 781,
    "pushed": "2026-11-25",
    "head": "a91262ac11",
@@ -1282,7 +1282,7 @@
    "licence": "MIT"
   },
   "google/anneal": {
-   "stars": 4865,
+   "stars": 4866,
    "forks": 165,
    "pushed": "2026-12-22",
    "head": "67c96c46aa",
@@ -1312,7 +1312,7 @@
    "licence": "MIT"
   },
   "academa-labs/manimgx": {
-   "stars": 3149,
+   "stars": 3150,
    "forks": 228,
    "pushed": "2026-12-21",
    "head": "1fb4dd7327",
@@ -1327,7 +1327,7 @@
    }
   },
   "openai/NavierStokesAndEuler": {
-   "stars": 2172,
+   "stars": 2173,
    "forks": 237,
    "pushed": "2026-09-10",
    "head": "f9e8bc5b38",
@@ -1368,7 +1368,7 @@
    }
   },
   "Lee-xeo/Claude-Cage": {
-   "stars": 12623,
+   "stars": 12625,
    "forks": 1461,
    "pushed": "2026-12-25",
    "head": "e39f2266d0",
@@ -1383,8 +1383,8 @@
    }
   },
   "gary23w/f-ck_data_brokers": {
-   "stars": 11781,
-   "forks": 862,
+   "stars": 11785,
+   "forks": 863,
    "pushed": "2026-12-24",
    "head": "8b79fa8dbb",
    "lang": "Python",
@@ -1400,7 +1400,7 @@
    "licence": "MIT"
   },
   "Eynnzerr/TelemetryCleaner": {
-   "stars": 11329,
+   "stars": 11331,
    "forks": 678,
    "pushed": "2026-12-16",
    "head": "c057ec15de",
@@ -1480,7 +1480,7 @@
    }
   },
   "eternity4719/HowToLiveBetter": {
-   "stars": 80081,
+   "stars": 80087,
    "forks": 7089,
    "pushed": "2026-12-23",
    "head": "008e5d20ca",
@@ -1495,8 +1495,8 @@
    }
   },
   "amosblomqvist/learnharness": {
-   "stars": 19168,
-   "forks": 2231,
+   "stars": 19170,
+   "forks": 2232,
    "pushed": "2026-12-23",
    "head": "feda548aa3",
    "lang": "TypeScript",
@@ -1532,8 +1532,8 @@
    "licence": "MIT"
   },
   "KKKKhazix/AIHOT": {
-   "stars": 12574,
-   "forks": 2857,
+   "stars": 12577,
+   "forks": 2858,
    "pushed": "2026-12-25",
    "head": "ade467cff5",
    "lang": "TypeScript",
@@ -1549,7 +1549,7 @@
    "licence": "MIT"
   },
   "ScrapeCreators/social-media-research-skills": {
-   "stars": 10123,
+   "stars": 10128,
    "forks": 412,
    "pushed": "2026-12-11",
    "head": "20905eda7c",
@@ -1622,7 +1622,7 @@
    "licence": "AGPL-3.0"
   },
   "trypostit/trypost": {
-   "stars": 1744,
+   "stars": 1745,
    "forks": 378,
    "pushed": "2026-12-23",
    "head": "48f59545ef",
@@ -1737,7 +1737,7 @@
    }
   },
   "Mahanaicoach/google-maps-scraper-kit": {
-   "stars": 2906,
+   "stars": 2907,
    "forks": 600,
    "pushed": "2026-12-04",
    "head": "afd698eb24",
@@ -1760,7 +1760,7 @@
    }
   },
   "fastcrw/crw": {
-   "stars": 1414,
+   "stars": 1416,
    "forks": 114,
    "pushed": "2026-12-23",
    "head": "5624f0ee7b",
@@ -1859,7 +1859,7 @@
    ]
   },
   "coreyhaines31/marketingskills": {
-   "stars": 68388,
+   "stars": 68394,
    "forks": 10251,
    "pushed": "2026-12-22",
    "head": "52e78c716a",
@@ -1882,7 +1882,7 @@
    }
   },
   "Ryze-AI-Adgent/marketing-engineering-skills": {
-   "stars": 10196,
+   "stars": 10197,
    "forks": 623,
    "pushed": "2026-12-23",
    "head": "401a57013d",
@@ -1898,7 +1898,7 @@
    ]
   },
   "ParthJadhav/app-store-screenshots": {
-   "stars": 8369,
+   "stars": 8370,
    "forks": 590,
    "pushed": "2026-12-24",
    "head": "4214aa67f1",
@@ -1915,7 +1915,7 @@
    "licence": "MIT"
   },
   "Jakeschincariol/founder-skill": {
-   "stars": 7100,
+   "stars": 7101,
    "forks": 942,
    "pushed": "2026-10-07",
    "head": "fd9385b0cf",
@@ -1932,7 +1932,7 @@
    "licence": "MIT"
   },
   "nowork-studio/notfair-plugin": {
-   "stars": 4444,
+   "stars": 4446,
    "forks": 554,
    "pushed": "2026-12-24",
    "head": "9a489f5120",
@@ -1948,7 +1948,7 @@
    "licence": "MIT"
   },
   "ericosiu/ai-marketing-skills": {
-   "stars": 3999,
+   "stars": 4000,
    "forks": 742,
    "pushed": "2026-12-23",
    "head": "def96745ae",
@@ -2081,7 +2081,7 @@
    }
   },
   "boringmarketer/boring-marketing-skills": {
-   "stars": 1158,
+   "stars": 1159,
    "forks": 359,
    "pushed": "2026-11-17",
    "head": "bd5aaedab4",
@@ -2138,8 +2138,8 @@
    }
   },
   "nexscope-ai/eCommerce-Skills": {
-   "stars": 1889,
-   "forks": 260,
+   "stars": 1891,
+   "forks": 261,
    "pushed": "2026-12-04",
    "head": "55c38c0fcc",
    "lang": "Python",
@@ -2334,7 +2334,7 @@
    "licence": "MIT"
   },
   "mvanhorn/last30days-skill": {
-   "stars": 87485,
+   "stars": 87500,
    "forks": 7782,
    "pushed": "2026-12-25",
    "head": "d95277f2d6",
@@ -2357,7 +2357,7 @@
    }
   },
   "everyinfra/everyinfra-agent-plugins": {
-   "stars": 2282,
+   "stars": 2286,
    "forks": 18,
    "pushed": "2026-12-25",
    "head": "605480ff32",
@@ -2411,8 +2411,8 @@
    "licence": "MIT"
   },
   "clipy-recorder/video-to-markdown": {
-   "stars": 934,
-   "forks": 746,
+   "stars": 940,
+   "forks": 751,
    "pushed": "2026-12-25",
    "head": "e2516db9a2",
    "lang": "Shell",
@@ -2671,7 +2671,7 @@
    }
   },
   "ScrapeAtlas/social-media-agent-skills": {
-   "stars": 130,
+   "stars": 131,
    "forks": 6,
    "pushed": "2026-12-05",
    "head": "025861c135",
@@ -2713,8 +2713,8 @@
    "desc": "Pull competitor ads from the Meta Ad Library into Airtable using Claude Code. Paste the repo URL into Claude Code and say 'set this up'."
   },
   "AgriciDaniel/claude-seo": {
-   "stars": 36832,
-   "forks": 4823,
+   "stars": 36836,
+   "forks": 4824,
    "pushed": "2026-12-24",
    "head": "63e1a5905c",
    "lang": "Python",
@@ -2736,7 +2736,7 @@
    }
   },
   "every-app/open-seo": {
-   "stars": 31409,
+   "stars": 31412,
    "forks": 4618,
    "pushed": "2026-12-24",
    "head": "326d056190",
@@ -2777,7 +2777,7 @@
   },
   "zubair-trabzada/geo-seo-claude": {
    "stars": 12476,
-   "forks": 1842,
+   "forks": 1843,
    "pushed": "2026-12-25",
    "head": "989cae01e8",
    "lang": "Python",
@@ -2830,8 +2830,8 @@
    }
   },
   "everyinfra/seo-skills": {
-   "stars": 2269,
-   "forks": 30,
+   "stars": 2273,
+   "forks": 31,
    "pushed": "2026-12-25",
    "head": "2b2598bdf0",
    "lang": "Python",
@@ -3091,7 +3091,7 @@
    "licence": "MIT"
   },
   "zach22-1999/amazon-skills": {
-   "stars": 288,
+   "stars": 289,
    "forks": 59,
    "pushed": "2026-12-25",
    "head": "f37d70872e",
@@ -3125,8 +3125,8 @@
    "licence": "NOASSERTION"
   },
   "mattpocock/skills": {
-   "stars": 357249,
-   "forks": 30245,
+   "stars": 357280,
+   "forks": 30247,
    "pushed": "2026-12-23",
    "head": "688f28b1ff",
    "lang": "Shell",
@@ -3140,7 +3140,7 @@
    }
   },
   "Leonxlnx/taste-skill": {
-   "stars": 133435,
+   "stars": 133448,
    "forks": 9073,
    "pushed": "2026-12-25",
    "head": "bada7b70eb",
@@ -3163,7 +3163,7 @@
    }
   },
   "JuliusBrussee/caveman": {
-   "stars": 128686,
+   "stars": 128692,
    "forks": 7532,
    "pushed": "2026-12-23",
    "head": "95227c7c98",
@@ -3186,8 +3186,8 @@
    }
   },
   "addyosmani/agent-skills": {
-   "stars": 126694,
-   "forks": 13177,
+   "stars": 126698,
+   "forks": 13178,
    "pushed": "2026-12-23",
    "head": "702dac3bb2",
    "lang": "JavaScript",
@@ -3209,8 +3209,8 @@
    }
   },
   "tt-a1i/archify": {
-   "stars": 114005,
-   "forks": 7830,
+   "stars": 114017,
+   "forks": 7829,
    "pushed": "2026-12-25",
    "head": "f12ba73ab1",
    "lang": "JavaScript",
@@ -3232,7 +3232,7 @@
    }
   },
   "blader/humanizer": {
-   "stars": 84324,
+   "stars": 84333,
    "forks": 6716,
    "pushed": "2026-12-24",
    "head": "772ddef05e",
@@ -3255,7 +3255,7 @@
    }
   },
   "obsidianmd/obsidian-skills": {
-   "stars": 59887,
+   "stars": 59890,
    "forks": 4151,
    "pushed": "2026-12-14",
    "head": "43d0e1faa2",
@@ -3278,8 +3278,8 @@
    }
   },
   "affaan-m/ECC": {
-   "stars": 328468,
-   "forks": 47893,
+   "stars": 328504,
+   "forks": 47897,
    "pushed": "2026-12-23",
    "head": "88e768f596",
    "lang": "JavaScript",
@@ -3301,7 +3301,7 @@
    }
   },
   "tinyhumansai/openhuman": {
-   "stars": 43331,
+   "stars": 43330,
    "forks": 4249,
    "pushed": "2026-12-15",
    "head": "737e798ed9",
@@ -3324,7 +3324,7 @@
    }
   },
   "nanocoai/nanoclaw": {
-   "stars": 31352,
+   "stars": 31353,
    "forks": 12533,
    "pushed": "2026-12-24",
    "head": "622e16e5cf",
@@ -3347,8 +3347,8 @@
    }
   },
   "xai-org/grok-build": {
-   "stars": 28400,
-   "forks": 5319,
+   "stars": 28402,
+   "forks": 5320,
    "pushed": "2026-09-29",
    "head": "2bdd1d6a63",
    "lang": "Rust",
@@ -3373,7 +3373,7 @@
    "licence": "MIT"
   },
   "1jehuang/jcode": {
-   "stars": 24039,
+   "stars": 24044,
    "forks": 2803,
    "pushed": "2026-12-25",
    "head": "4d44b6df85",
@@ -3396,7 +3396,7 @@
    }
   },
   "dataelement/dsh-desktop": {
-   "stars": 19089,
+   "stars": 19090,
    "forks": 681,
    "pushed": "2026-12-25",
    "head": "8f5c53ca1c",
@@ -3419,10 +3419,10 @@
    }
   },
   "multica-ai/multica": {
-   "stars": 61766,
-   "forks": 8121,
+   "stars": 61772,
+   "forks": 8122,
    "pushed": "2026-12-25",
-   "head": "9b10b2f734",
+   "head": "bdc3f2eac9",
    "lang": "Go",
    "desc": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
    "licence": "NOASSERTION",
@@ -3434,8 +3434,8 @@
    }
   },
   "HKUDS/nanobot": {
-   "stars": 50993,
-   "forks": 8853,
+   "stars": 50994,
+   "forks": 8851,
    "pushed": "2026-12-25",
    "head": "3ec4fff0c1",
    "lang": "Python",
@@ -3458,7 +3458,7 @@
   },
   "DeusData/codebase-memory-mcp": {
    "stars": 50371,
-   "forks": 4187,
+   "forks": 4188,
    "pushed": "2026-12-25",
    "head": "29d5468d13",
    "lang": "C",
@@ -3503,8 +3503,8 @@
    }
   },
   "TencentCloud/TencentDB-Agent-Memory": {
-   "stars": 31671,
-   "forks": 3125,
+   "stars": 31676,
+   "forks": 3126,
    "pushed": "2026-12-25",
    "head": "0854b0694f",
    "lang": "TypeScript",
@@ -3541,7 +3541,7 @@
    }
   },
   "AgriciDaniel/claude-obsidian": {
-   "stars": 17323,
+   "stars": 17324,
    "forks": 1685,
    "pushed": "2026-12-24",
    "head": "fa71569952",
@@ -3588,7 +3588,7 @@
   },
   "t8y2/dbx": {
    "stars": 34597,
-   "forks": 3094,
+   "forks": 3096,
    "pushed": "2026-12-25",
    "head": "61158e5238",
    "lang": "Rust",
@@ -3634,7 +3634,7 @@
   },
   "hydra-db/hydradb": {
    "stars": 13148,
-   "forks": 5308,
+   "forks": 5307,
    "pushed": "2026-12-25",
    "head": "a6b227a853",
    "lang": "Rust",
@@ -3670,8 +3670,8 @@
    }
   },
   "Graphify-Labs/graphify": {
-   "stars": 164825,
-   "forks": 15934,
+   "stars": 164835,
+   "forks": 15935,
    "pushed": "2026-12-23",
    "head": "93060102f4",
    "lang": "Python",
@@ -3693,7 +3693,7 @@
    }
   },
   "KnowifyLab/Understand-Anything": {
-   "stars": 97614,
+   "stars": 97615,
    "forks": 8278,
    "pushed": "2026-12-23",
    "head": "865ea11844",
@@ -3733,7 +3733,7 @@
    "licence": "MIT"
   },
   "nashsu/llm_wiki": {
-   "stars": 22457,
+   "stars": 22459,
    "forks": 2528,
    "pushed": "2026-10-21",
    "head": "e08cfce65a",
@@ -3748,8 +3748,8 @@
    }
   },
   "vercel-labs/agent-browser": {
-   "stars": 56814,
-   "forks": 3921,
+   "stars": 56818,
+   "forks": 3922,
    "pushed": "2026-12-24",
    "head": "335ab46ba9",
    "lang": "Rust",
@@ -3806,8 +3806,8 @@
    }
   },
   "KKKKhazix/agent-autoloop": {
-   "stars": 7626,
-   "forks": 1378,
+   "stars": 7628,
+   "forks": 1379,
    "pushed": "2026-12-25",
    "head": "7e9c8e9e3b",
    "lang": "TypeScript",
@@ -3846,10 +3846,10 @@
    "licence": "MIT"
   },
   "n8n-io/nod": {
-   "stars": 8026,
+   "stars": 8027,
    "forks": 1209,
    "pushed": "2026-12-25",
-   "head": "372b2aa180",
+   "head": "2a18b431ac",
    "lang": "TypeScript",
    "desc": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By ",
    "topics": [
@@ -3904,7 +3904,7 @@
    }
   },
   "nolabs-ai/nono": {
-   "stars": 5604,
+   "stars": 5605,
    "forks": 371,
    "pushed": "2026-12-24",
    "head": "d51bd46bab",
@@ -3927,7 +3927,7 @@
    }
   },
   "microsoft/agent-governance-toolkit": {
-   "stars": 6861,
+   "stars": 6862,
    "forks": 1106,
    "pushed": "2026-12-23",
    "head": "fff735d1c5",
@@ -3973,7 +3973,7 @@
    }
   },
   "cloudflare/security-audit-skill": {
-   "stars": 90177,
+   "stars": 90184,
    "forks": 6219,
    "pushed": "2026-12-17",
    "head": "ff8913ca90",
@@ -3982,7 +3982,7 @@
    "licence": "MIT"
   },
   "QwenLM/Qwen3-TTS": {
-   "stars": 15478,
+   "stars": 15480,
    "forks": 1974,
    "pushed": "2026-03-17",
    "head": "022e286b98",
@@ -3991,7 +3991,7 @@
    "licence": "Apache-2.0"
   },
   "OpenMOSS/MOSS-TTS": {
-   "stars": 4496,
+   "stars": 4497,
    "forks": 401,
    "pushed": "2026-11-28",
    "head": "6d24d68d3c",
@@ -4023,7 +4023,7 @@
   },
   "wquguru/cicada": {
    "stars": 4878,
-   "forks": 800,
+   "forks": 801,
    "pushed": "2026-12-21",
    "head": "dbf1b4f474",
    "lang": "Swift",
@@ -4048,7 +4048,7 @@
    "stars": 2804,
    "forks": 308,
    "pushed": "2026-12-25",
-   "head": "c9ef082e79",
+   "head": "1412edb2a2",
    "lang": "Python",
    "desc": "\u5728\u4fdd\u7559\u7248\u9762\u3001\u516c\u5f0f\u4e0e\u7ed3\u6784\u7684\u524d\u63d0\u4e0b\u8fdb\u884c PDF \u7ffb\u8bd1\uff0c\u9002\u7528\u4e8e\u79d1\u7814\u4e0e\u6280\u672f\u6587\u6863",
    "topics": [
@@ -4068,7 +4068,7 @@
    }
   },
   "nexu-io/open-design": {
-   "stars": 113496,
+   "stars": 113502,
    "forks": 12689,
    "pushed": "2026-12-25",
    "head": "43b970b476",
@@ -4114,7 +4114,7 @@
    }
   },
   "nateherkai/scroll-craft": {
-   "stars": 6718,
+   "stars": 6719,
    "forks": 947,
    "pushed": "2026-09-30",
    "head": "75d81f74e8",
@@ -4224,7 +4224,7 @@
    "desc": "A self-hosted UPI & COD payment gateway with zero per-transaction platform fees, universal JavaScript checkout integration, dynamic QR payments, WhatsApp OTP authentication, and automated payment veri"
   },
   "EL4CTEO/fast-anything": {
-   "stars": 8265,
+   "stars": 8270,
    "forks": 666,
    "pushed": "2026-12-24",
    "head": "36630542c4",
@@ -4247,7 +4247,7 @@
    }
   },
   "pierridotite/mobile-agent-testers": {
-   "stars": 5382,
+   "stars": 5384,
    "forks": 652,
    "pushed": "2026-12-25",
    "head": "86278518d9",
@@ -4270,8 +4270,8 @@
    }
   },
   "alibaba/open-code-review": {
-   "stars": 61090,
-   "forks": 4722,
+   "stars": 61106,
+   "forks": 4724,
    "pushed": "2026-12-25",
    "head": "34f6eda725",
    "lang": "Go",
@@ -4339,7 +4339,7 @@
    }
   },
   "FailproofAI/failproofai": {
-   "stars": 10569,
+   "stars": 10567,
    "forks": 595,
    "pushed": "2026-12-25",
    "head": "42bd8c4d83",
@@ -4385,8 +4385,8 @@
    }
   },
   "kingcharleslzy-ai/dsh-purge": {
-   "stars": 21853,
-   "forks": 6385,
+   "stars": 21862,
+   "forks": 6384,
    "pushed": "2026-12-25",
    "head": "63e7ddea71",
    "lang": "JavaScript",
@@ -4431,7 +4431,7 @@
    }
   },
   "Appllama/appllama-skills": {
-   "stars": 6447,
+   "stars": 6448,
    "forks": 320,
    "pushed": "2026-11-21",
    "head": "7682d2c382",
@@ -4470,7 +4470,7 @@
    }
   },
   "obsidianmd/pele": {
-   "stars": 5130,
+   "stars": 5131,
    "forks": 160,
    "pushed": "2026-10-31",
    "head": "3a2f075ee0",
@@ -4537,10 +4537,10 @@
    }
   },
   "tiann/iDroid": {
-   "stars": 20898,
-   "forks": 2349,
+   "stars": 20924,
+   "forks": 2350,
    "pushed": "2026-12-25",
-   "head": "02df8300fb",
+   "head": "9168d2dba0",
    "lang": "C++",
    "desc": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
    "topics": [
@@ -4560,8 +4560,8 @@
    }
   },
   "LewisOrton/tailremote": {
-   "stars": 16558,
-   "forks": 1407,
+   "stars": 16581,
+   "forks": 1411,
    "pushed": "2026-12-21",
    "head": "f35f2523b9",
    "lang": "C",
@@ -4583,8 +4583,8 @@
    }
   },
   "HKUDS/Game-Anything": {
-   "stars": 9363,
-   "forks": 916,
+   "stars": 9371,
+   "forks": 917,
    "pushed": "2026-12-24",
    "head": "fa16c024ec",
    "lang": "JavaScript",
@@ -4606,8 +4606,8 @@
    }
   },
   "ACE-Music/ACE-Music-V1-Flash": {
-   "stars": 8059,
-   "forks": 400,
+   "stars": 8061,
+   "forks": 399,
    "pushed": "2026-12-25",
    "head": "abb4b7d14f",
    "lang": "Python",
@@ -4629,10 +4629,10 @@
    }
   },
   "saadkamal/opensky": {
-   "stars": 8320,
-   "forks": 1240,
+   "stars": 8332,
+   "forks": 1242,
    "pushed": "2026-12-25",
-   "head": "ea02a27b27",
+   "head": "e989d925e4",
    "lang": "JavaScript",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "topics": [
@@ -4645,17 +4645,17 @@
    ],
    "licence": "MIT",
    "release": {
-    "tag": "v0.9.14",
-    "name": "Opensky 0.9.14 \u00b7 Sees small buttons better when you speak to Gemini Live",
-    "date": "2026-12-24",
-    "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.14"
+    "tag": "v0.9.15",
+    "name": "Opensky 0.9.15 \u00b7 Types every character on Linux, and ChatGPT works with an old C",
+    "date": "2026-12-25",
+    "url": "https://github.com/saadkamal/opensky/releases/tag/v0.9.15"
    }
   },
   "lymvista/DeskDive": {
-   "stars": 6260,
+   "stars": 6271,
    "forks": 711,
    "pushed": "2026-12-25",
-   "head": "0bf4317aaf",
+   "head": "fd31468762",
    "lang": "Rust",
    "desc": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
    "topics": [
@@ -4675,8 +4675,8 @@
    }
   },
   "doorlessai/explainer-video": {
-   "stars": 6314,
-   "forks": 1001,
+   "stars": 6328,
+   "forks": 1004,
    "pushed": "2026-12-25",
    "head": "54f8e68ff3",
    "lang": "HTML",
@@ -4692,7 +4692,7 @@
    "licence": "MIT"
   },
   "openai/mcpfs": {
-   "stars": 4241,
+   "stars": 4244,
    "forks": 243,
    "pushed": "2026-12-01",
    "head": "48b359f59f",
@@ -4701,7 +4701,7 @@
    "licence": "Apache-2.0"
   },
   "mrnote-ai/MRNote": {
-   "stars": 4312,
+   "stars": 4313,
    "forks": 273,
    "pushed": "2026-12-20",
    "head": "1118114454",
@@ -4718,7 +4718,7 @@
    "licence": "AGPL-3.0"
   },
   "Misakago/langcore-live2d-studio": {
-   "stars": 4048,
+   "stars": 4053,
    "forks": 471,
    "pushed": "2026-12-25",
    "head": "fd6b4a50d5",
@@ -4764,7 +4764,7 @@
    }
   },
   "xikhar/pixelcore": {
-   "stars": 3600,
+   "stars": 3602,
    "forks": 270,
    "pushed": "2026-12-19",
    "head": "8c77ab403d",
@@ -4779,7 +4779,7 @@
    }
   },
   "RitOnchain/awesome-free-ai-apis": {
-   "stars": 3399,
+   "stars": 3401,
    "forks": 409,
    "pushed": "2026-12-10",
    "head": "be44c5d654",
@@ -4792,7 +4792,7 @@
    "licence": "NOASSERTION"
   },
   "Bndrwe/bob": {
-   "stars": 3989,
+   "stars": 3996,
    "forks": 363,
    "pushed": "2026-12-24",
    "head": "f899abce6d",
@@ -4815,7 +4815,7 @@
    }
   },
   "wheresryan22/anatomy": {
-   "stars": 33075,
+   "stars": 33078,
    "forks": 2835,
    "pushed": "2026-10-18",
    "head": "1482e8469b",
@@ -4879,7 +4879,7 @@
    "stars": 963,
    "forks": 84,
    "pushed": "2026-12-25",
-   "head": "33e03bb51d",
+   "head": "3deea91818",
    "lang": "Rust",
    "desc": "An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.",
    "topics": [
@@ -4902,7 +4902,7 @@
    "stars": 2209,
    "forks": 217,
    "pushed": "2026-12-25",
-   "head": "2060e62049",
+   "head": "9983fc515f",
    "lang": "Rust",
    "desc": "Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.",
    "licence": "Apache-2.0"
@@ -4957,7 +4957,7 @@
    "licence": "MIT"
   },
   "goodnight000/api-anything": {
-   "stars": 4687,
+   "stars": 4689,
    "forks": 615,
    "pushed": "2026-12-25",
    "head": "a8413fb8b9",
@@ -5039,8 +5039,8 @@
    "licence": "Apache-2.0"
   },
   "brianlee0113/hire-your-mck": {
-   "stars": 2194,
-   "forks": 305,
+   "stars": 2195,
+   "forks": 306,
    "pushed": "2026-12-20",
    "head": "a246c09152",
    "lang": "Python",
@@ -5131,10 +5131,10 @@
    }
   },
   "morluto/rea": {
-   "stars": 510388,
-   "forks": 121387,
+   "stars": 510427,
+   "forks": 121389,
    "pushed": "2026-12-25",
-   "head": "da27764397",
+   "head": "da55a0eb35",
    "lang": "TypeScript",
    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord:",
    "topics": [
@@ -5154,7 +5154,7 @@
    }
   },
   "deepseek-ai/deepseek-harness": {
-   "stars": 300138,
+   "stars": 300160,
    "forks": 37834,
    "pushed": "2026-12-23",
    "head": "e018ed8b99",
@@ -5169,15 +5169,15 @@
    "licence": "MIT"
   },
   "multica-ai/andrej-karpathy-skills": {
-   "stars": 243102,
+   "stars": 243111,
    "forks": 24198,
    "pushed": "2026-04-20",
    "head": "2c60614193",
    "desc": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls."
   },
   "DietrichGebert/ponytail": {
-   "stars": 219536,
-   "forks": 12998,
+   "stars": 219552,
+   "forks": 12999,
    "pushed": "2026-12-14",
    "head": "c01848810e",
    "lang": "JavaScript",
@@ -5199,10 +5199,10 @@
    }
   },
   "stablyai/orca": {
-   "stars": 212607,
-   "forks": 13806,
+   "stars": 212697,
+   "forks": 13812,
    "pushed": "2026-12-25",
-   "head": "04f94ec92c",
+   "head": "28d2eb24e6",
    "lang": "TypeScript",
    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "topics": [
@@ -5222,8 +5222,8 @@
    }
   },
   "ultraworkers/claw-code": {
-   "stars": 194096,
-   "forks": 106424,
+   "stars": 194095,
+   "forks": 106423,
    "pushed": "2026-12-25",
    "head": "b7eb4d020c",
    "lang": "Rust",
@@ -5237,8 +5237,8 @@
    }
   },
   "garrytan/gstack": {
-   "stars": 145742,
-   "forks": 21523,
+   "stars": 145748,
+   "forks": 21522,
    "pushed": "2026-12-25",
    "head": "5e799b6519",
    "lang": "TypeScript",
@@ -5259,7 +5259,7 @@
    }
   },
   "VoltAgent/awesome-design-md": {
-   "stars": 146082,
+   "stars": 146103,
    "forks": 15619,
    "pushed": "2026-12-21",
    "head": "990a5dcc99",
@@ -5275,8 +5275,8 @@
    "licence": "MIT"
   },
   "debpalash/VoiceStudio": {
-   "stars": 135458,
-   "forks": 15180,
+   "stars": 135475,
+   "forks": 15183,
    "pushed": "2026-12-25",
    "head": "4eaf1e8f0f",
    "lang": "Python",
@@ -5298,7 +5298,7 @@
    }
   },
   "paperclipai/paperclip": {
-   "stars": 124285,
+   "stars": 124293,
    "forks": 20754,
    "pushed": "2026-12-25",
    "head": "6e6cfcfcb7",
@@ -5321,8 +5321,8 @@
    }
   },
   "Panniantong/Agent-Reach": {
-   "stars": 123552,
-   "forks": 11247,
+   "stars": 123564,
+   "forks": 11248,
    "pushed": "2026-12-24",
    "head": "af15a76c4a",
    "lang": "Python",
@@ -5344,10 +5344,10 @@
    }
   },
   "heygen-com/hyperframes": {
-   "stars": 113634,
-   "forks": 10747,
+   "stars": 113654,
+   "forks": 10749,
    "pushed": "2026-12-25",
-   "head": "b3bc6ecdf9",
+   "head": "a89c127c7e",
    "lang": "TypeScript",
    "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
    "topics": [
@@ -5367,10 +5367,10 @@
    }
   },
   "pingdotgg/t3code": {
-   "stars": 111613,
-   "forks": 18435,
+   "stars": 111673,
+   "forks": 18438,
    "pushed": "2026-12-25",
-   "head": "2cedf97059",
+   "head": "2f13fbc207",
    "lang": "TypeScript",
    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
    "topics": [
@@ -5390,7 +5390,7 @@
    }
   },
   "karpathy/autoresearch": {
-   "stars": 102922,
+   "stars": 102924,
    "forks": 14017,
    "pushed": "2026-03-26",
    "head": "228791fb49",
@@ -5398,8 +5398,8 @@
    "desc": "AI agents running research on single-GPU nanochat training automatically"
   },
   "Ebony-Vinyl/dsh-our-free-model": {
-   "stars": 101727,
-   "forks": 2985,
+   "stars": 101746,
+   "forks": 2987,
    "pushed": "2026-12-25",
    "head": "781ecae35f",
    "lang": "JavaScript",
@@ -5430,7 +5430,7 @@
    "licence": "AGPL-3.0"
   },
   "koala73/worldmonitor": {
-   "stars": 96177,
+   "stars": 96179,
    "forks": 14736,
    "pushed": "2026-12-25",
    "head": "fa2d40174f",
@@ -5453,8 +5453,8 @@
    }
   },
   "cheaper-inference/OmniRoute": {
-   "stars": 96277,
-   "forks": 15417,
+   "stars": 96290,
+   "forks": 15422,
    "pushed": "2026-12-25",
    "head": "e46bd2c57b",
    "lang": "TypeScript",
@@ -5476,10 +5476,10 @@
    }
   },
   "rtk-ai/rtk": {
-   "stars": 91121,
+   "stars": 91126,
    "forks": 5923,
-   "pushed": "2026-12-23",
-   "head": "a73d9bb754",
+   "pushed": "2026-12-25",
+   "head": "24bf8f8a7d",
    "lang": "Rust",
    "desc": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
    "topics": [
@@ -5499,8 +5499,8 @@
    }
   },
   "OpenMontageInc/OpenMontage": {
-   "stars": 90979,
-   "forks": 12454,
+   "stars": 90990,
+   "forks": 12455,
    "pushed": "2026-12-24",
    "head": "cdf36a0758",
    "lang": "Python",
@@ -5516,8 +5516,8 @@
    "licence": "AGPL-3.0"
   },
   "career-ops-hq/career-ops": {
-   "stars": 90560,
-   "forks": 16360,
+   "stars": 90571,
+   "forks": 16364,
    "pushed": "2026-12-24",
    "head": "9f657a7a14",
    "lang": "JavaScript",
@@ -5539,8 +5539,8 @@
    }
   },
   "rohitg00/ai-engineering-from-scratch": {
-   "stars": 84110,
-   "forks": 15212,
+   "stars": 84114,
+   "forks": 15213,
    "pushed": "2026-12-23",
    "head": "354f8e746e",
    "lang": "Python",
@@ -5562,7 +5562,7 @@
    }
   },
   "cathrynlavery/diagram-design": {
-   "stars": 83991,
+   "stars": 83997,
    "forks": 5678,
    "pushed": "2026-12-22",
    "head": "aadb0331b3",
@@ -5579,8 +5579,8 @@
    "licence": "MIT"
   },
   "headroomlabs-ai/headroom": {
-   "stars": 82575,
-   "forks": 6564,
+   "stars": 82578,
+   "forks": 6565,
    "pushed": "2026-12-25",
    "head": "43cfe556b3",
    "lang": "Python",
@@ -5602,8 +5602,8 @@
    }
   },
   "Alishahryar1/free-claude-code": {
-   "stars": 81941,
-   "forks": 12618,
+   "stars": 81947,
+   "forks": 12619,
    "pushed": "2026-12-24",
    "head": "7ac42fb426",
    "lang": "Python",
@@ -5617,10 +5617,10 @@
    }
   },
   "colbymchenry/codegraph": {
-   "stars": 81128,
-   "forks": 5415,
+   "stars": 81132,
+   "forks": 5416,
    "pushed": "2026-12-25",
-   "head": "e309b504d1",
+   "head": "e0a0db7b3b",
    "lang": "TypeScript",
    "desc": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% loca",
    "licence": "MIT",
@@ -5632,10 +5632,10 @@
    }
   },
   "ZhuLinsen/daily_stock_analysis": {
-   "stars": 78740,
-   "forks": 60404,
+   "stars": 78741,
+   "forks": 60403,
    "pushed": "2026-12-25",
-   "head": "e9996ee37a",
+   "head": "5c1671db5c",
    "lang": "Python",
    "desc": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-fr",
    "topics": [
@@ -5655,8 +5655,8 @@
    }
   },
   "ai-job-search-dev/ai-job-search": {
-   "stars": 77074,
-   "forks": 24197,
+   "stars": 77076,
+   "forks": 24201,
    "pushed": "2026-12-25",
    "head": "3049ea6059",
    "lang": "Python",
@@ -5678,7 +5678,7 @@
    }
   },
   "HKUDS/CLI-Anything": {
-   "stars": 75819,
+   "stars": 75823,
    "forks": 6837,
    "pushed": "2026-11-20",
    "head": "34f519533b",
@@ -5693,8 +5693,8 @@
    }
   },
   "Nutlope/hallmark": {
-   "stars": 72676,
-   "forks": 4227,
+   "stars": 72684,
+   "forks": 4228,
    "pushed": "2026-11-11",
    "head": "04977e15f3",
    "lang": "CSS",
@@ -5702,10 +5702,10 @@
    "licence": "MIT"
   },
   "bilawalsidhu/gods-eye-view": {
-   "stars": 70155,
-   "forks": 13994,
+   "stars": 70158,
+   "forks": 13996,
    "pushed": "2026-12-25",
-   "head": "94f7fa3926",
+   "head": "b6f8180a3d",
    "lang": "JavaScript",
    "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
    "topics": [
@@ -5725,10 +5725,10 @@
    }
   },
   "tashfeenahmed/freellmapi": {
-   "stars": 68833,
-   "forks": 10564,
+   "stars": 68851,
+   "forks": 10565,
    "pushed": "2026-12-25",
-   "head": "1122c2b9b7",
+   "head": "89432ec75b",
    "lang": "TypeScript",
    "desc": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted ",
    "licence": "MIT",
@@ -5740,7 +5740,7 @@
    }
   },
   "ayghri/i-have-adhd": {
-   "stars": 67725,
+   "stars": 67734,
    "forks": 4003,
    "pushed": "2026-12-10",
    "head": "658a9d0ff5",
@@ -5763,8 +5763,8 @@
    }
   },
   "emilkowalski/skills": {
-   "stars": 68066,
-   "forks": 4154,
+   "stars": 68073,
+   "forks": 4155,
    "pushed": "2026-12-17",
    "head": "82d613b20a",
    "lang": "Markdown",
@@ -5783,7 +5783,7 @@
    "stars": 64041,
    "forks": 6221,
    "pushed": "2026-12-25",
-   "head": "e795ca6a83",
+   "head": "08b8409ab1",
    "lang": "C++",
    "desc": "Tool for automatic PS5 executables porting to Linux and Windows",
    "topics": [
@@ -5803,7 +5803,7 @@
    }
   },
   "jamiepine/voicebox": {
-   "stars": 63693,
+   "stars": 63697,
    "forks": 8099,
    "pushed": "2026-12-16",
    "head": "3448b18eb7",
@@ -5826,7 +5826,7 @@
    }
   },
   "Imbad0202/academic-research-skills": {
-   "stars": 61780,
+   "stars": 61785,
    "forks": 4685,
    "pushed": "2026-12-25",
    "head": "76e8db1870",
@@ -5849,7 +5849,7 @@
    }
   },
   "MemPalace/mempalace": {
-   "stars": 61143,
+   "stars": 61144,
    "forks": 7709,
    "pushed": "2026-12-25",
    "head": "8246b2eaad",
@@ -5872,7 +5872,7 @@
    }
   },
   "Yuan1z0825/nature-skills": {
-   "stars": 58235,
+   "stars": 58242,
    "forks": 2971,
    "pushed": "2026-12-25",
    "head": "f8896bc3cd",
@@ -5886,7 +5886,7 @@
    "licence": "Apache-2.0"
   },
   "JustVugg/colibri": {
-   "stars": 57638,
+   "stars": 57639,
    "forks": 6935,
    "pushed": "2026-12-25",
    "head": "3f367b9bd0",
@@ -5901,7 +5901,7 @@
    }
   },
   "herdrdev/herdr": {
-   "stars": 56435,
+   "stars": 56441,
    "forks": 4540,
    "pushed": "2026-12-05",
    "head": "fc0f99a5c5",
@@ -5924,8 +5924,8 @@
    }
   },
   "VoltAgent/awesome-openclaw-skills": {
-   "stars": 54441,
-   "forks": 5113,
+   "stars": 54442,
+   "forks": 5114,
    "pushed": "2026-12-21",
    "head": "a818ed6453",
    "desc": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. \ud83e\udd9e",
@@ -5940,8 +5940,8 @@
    "licence": "MIT"
   },
   "sickn33/agentic-awesome-skills": {
-   "stars": 55003,
-   "forks": 7866,
+   "stars": 55010,
+   "forks": 7870,
    "pushed": "2026-12-25",
    "head": "45678770bf",
    "lang": "Python",
@@ -5986,8 +5986,8 @@
    }
   },
   "BaaRai/ARTEX": {
-   "stars": 52062,
-   "forks": 18793,
+   "stars": 52094,
+   "forks": 18802,
    "pushed": "2026-12-25",
    "head": "ee55769136",
    "lang": "Go",
@@ -6009,10 +6009,10 @@
    }
   },
   "THU-MAIC/OpenMAIC": {
-   "stars": 49121,
+   "stars": 49126,
    "forks": 7506,
    "pushed": "2026-12-25",
-   "head": "9a0f1d5146",
+   "head": "629b99eacd",
    "lang": "TypeScript",
    "desc": "Open Multi-Agent Interactive Classroom \u2014 Get an immersive, multi-agent learning experience in just one click",
    "licence": "MIT",
@@ -6047,7 +6047,7 @@
    }
   },
   "zhaoxuya520/reverse-skill": {
-   "stars": 46802,
+   "stars": 46804,
    "forks": 7059,
    "pushed": "2026-12-20",
    "head": "b972ad0e90",
@@ -6062,8 +6062,8 @@
    }
   },
   "vercel-labs/skills": {
-   "stars": 45023,
-   "forks": 4089,
+   "stars": 45026,
+   "forks": 4092,
    "pushed": "2026-12-23",
    "head": "cf40f6eb93",
    "lang": "TypeScript",
@@ -6077,8 +6077,8 @@
    }
   },
   "Donchitos/Claude-Code-Game-Studios": {
-   "stars": 44382,
-   "forks": 5896,
+   "stars": 44391,
+   "forks": 5897,
    "pushed": "2026-11-09",
    "head": "abc0de79d6",
    "lang": "Shell",
@@ -6100,10 +6100,10 @@
    }
   },
   "mksglu/context-mode": {
-   "stars": 44425,
+   "stars": 44433,
    "forks": 2924,
    "pushed": "2026-12-25",
-   "head": "f336a5e7b4",
+   "head": "31c3f31904",
    "lang": "JavaScript",
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
    "topics": [
@@ -6123,8 +6123,8 @@
    }
   },
   "h4ckf0r0day/obscura": {
-   "stars": 43879,
-   "forks": 3553,
+   "stars": 43939,
+   "forks": 3556,
    "pushed": "2026-12-23",
    "head": "508d54ebe0",
    "lang": "Rust",
@@ -6146,8 +6146,8 @@
    }
   },
   "HKUDS/Vibe-Trading": {
-   "stars": 43629,
-   "forks": 6858,
+   "stars": 43648,
+   "forks": 6860,
    "pushed": "2026-12-24",
    "head": "47e1b89f3c",
    "lang": "Python",
@@ -6169,8 +6169,8 @@
    }
   },
   "anthropics/financial-services": {
-   "stars": 42241,
-   "forks": 5949,
+   "stars": 42246,
+   "forks": 5950,
    "pushed": "2026-11-30",
    "head": "18162e3e89",
    "lang": "Python",
@@ -6223,7 +6223,7 @@
    }
   },
   "Yeachan-Heo/oh-my-claudecode": {
-   "stars": 41428,
+   "stars": 41429,
    "forks": 3686,
    "pushed": "2026-12-25",
    "head": "6c8b573ac5",
@@ -6247,7 +6247,7 @@
   },
   "codewhale-hq/Codewhale": {
    "stars": 41319,
-   "forks": 3612,
+   "forks": 3613,
    "pushed": "2026-12-25",
    "head": "794d65f046",
    "lang": "Rust",
@@ -6269,7 +6269,7 @@
    }
   },
   "alchaincyf/nuwa-skill": {
-   "stars": 41224,
+   "stars": 41227,
    "forks": 5150,
    "pushed": "2026-12-25",
    "head": "27dbc7188c",
@@ -6292,8 +6292,8 @@
    }
   },
   "virgiliojr94/book-to-skill": {
-   "stars": 40881,
-   "forks": 4399,
+   "stars": 40883,
+   "forks": 4400,
    "pushed": "2026-12-23",
    "head": "f1ff43e4f0",
    "lang": "Python",
@@ -6315,8 +6315,8 @@
    }
   },
   "elementalsouls/Claude-BugHunter": {
-   "stars": 40842,
-   "forks": 3536,
+   "stars": 40848,
+   "forks": 3537,
    "pushed": "2026-12-25",
    "head": "09c9e52071",
    "lang": "Python",
@@ -6338,8 +6338,8 @@
    }
   },
   "vorssaint/vorssaint-utils": {
-   "stars": 39969,
-   "forks": 2261,
+   "stars": 39971,
+   "forks": 2262,
    "pushed": "2026-12-21",
    "head": "21781eed37",
    "lang": "Swift",
@@ -6361,8 +6361,8 @@
    }
   },
   "webadderallorg/Recordly": {
-   "stars": 38880,
-   "forks": 3245,
+   "stars": 38882,
+   "forks": 3246,
    "pushed": "2026-12-24",
    "head": "58d2c41f4d",
    "lang": "TypeScript",
@@ -6407,8 +6407,8 @@
    }
   },
   "anthropics/knowledge-work-plugins": {
-   "stars": 38605,
-   "forks": 4361,
+   "stars": 38607,
+   "forks": 4362,
    "pushed": "2026-12-18",
    "head": "cda82fc853",
    "lang": "Python",
@@ -6454,7 +6454,7 @@
    }
   },
   "mukul975/Anthropic-Cybersecurity-Skills": {
-   "stars": 38154,
+   "stars": 38155,
    "forks": 4718,
    "pushed": "2026-12-10",
    "head": "87435c9b13",
@@ -6477,8 +6477,8 @@
    }
   },
   "meta/astryx": {
-   "stars": 37443,
-   "forks": 2839,
+   "stars": 37458,
+   "forks": 2840,
    "pushed": "2026-12-25",
    "head": "247afecb5f",
    "lang": "TypeScript",
@@ -6492,14 +6492,14 @@
    }
   },
   "Leey21/awesome-ai-research-writing": {
-   "stars": 36945,
+   "stars": 36944,
    "forks": 2560,
    "pushed": "2026-08-19",
    "head": "df0af726a7",
    "desc": "Elevate your AI research writing, no more tedious polishing \u2728"
   },
   "google-research/harness2": {
-   "stars": 33306,
+   "stars": 33309,
    "forks": 3273,
    "pushed": "2026-11-02",
    "head": "6868817518",
@@ -6507,7 +6507,7 @@
    "licence": "Apache-2.0"
   },
   "Zagitta/gpu-unlock": {
-   "stars": 24778,
+   "stars": 24780,
    "forks": 2556,
    "pushed": "2026-12-02",
    "head": "7eb51bccae",
@@ -6515,8 +6515,8 @@
    "desc": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2\u00d7 FP16 / BF16 / TF32 tensor throughput"
   },
   "the-shop/mitnc": {
-   "stars": 24518,
-   "forks": 688,
+   "stars": 24548,
+   "forks": 689,
    "pushed": "2026-12-24",
    "head": "8dea197056",
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
@@ -6529,7 +6529,7 @@
    }
   },
   "yihui-dev/awesome-opus5-5-videos": {
-   "stars": 18157,
+   "stars": 18159,
    "forks": 1967,
    "pushed": "2026-12-22",
    "head": "e6b86de9ec",
@@ -6545,10 +6545,10 @@
    "licence": "MIT"
   },
   "seedds/nxnative": {
-   "stars": 18193,
-   "forks": 3354,
+   "stars": 18194,
+   "forks": 3356,
    "pushed": "2026-12-25",
-   "head": "31ea80c620",
+   "head": "ab709b5b22",
    "lang": "Objective-C",
    "desc": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN\u2192Metal)",
    "licence": "MIT",
@@ -6560,10 +6560,10 @@
    }
   },
   "horizon-rust/horizon": {
-   "stars": 16066,
+   "stars": 16068,
    "forks": 2684,
    "pushed": "2026-12-25",
-   "head": "91a7618b53",
+   "head": "b91d1c5d6d",
    "lang": "Rust",
    "desc": "Minecraft 26.4 rewritten in Rust.",
    "topics": [
@@ -6583,8 +6583,8 @@
    }
   },
   "Minireel/HGhub": {
-   "stars": 15343,
-   "forks": 10039,
+   "stars": 15344,
+   "forks": 10040,
    "pushed": "2026-12-18",
    "head": "c8e001cc43",
    "lang": "Rust",
@@ -6606,7 +6606,7 @@
    }
   },
   "shihabal3amri/DiPlay": {
-   "stars": 14982,
+   "stars": 14983,
    "forks": 1932,
    "pushed": "2026-12-22",
    "head": "1586afea15",
@@ -6615,8 +6615,8 @@
    "licence": "GPL-3.0"
   },
   "RoutineMiku/apkstart": {
-   "stars": 13701,
-   "forks": 1255,
+   "stars": 13708,
+   "forks": 1256,
    "pushed": "2026-12-15",
    "head": "4d3dba4dae",
    "lang": "JavaScript",
@@ -6638,8 +6638,8 @@
    }
   },
   "Jakeschincariol/day-trader-skill": {
-   "stars": 13292,
-   "forks": 3251,
+   "stars": 13297,
+   "forks": 3252,
    "pushed": "2026-10-20",
    "head": "3d0f4ef698",
    "lang": "Python",
@@ -6654,7 +6654,7 @@
    "licence": "MIT"
   },
   "Jakeschincariol/replica-skill": {
-   "stars": 12936,
+   "stars": 12938,
    "forks": 2366,
    "pushed": "2026-10-03",
    "head": "77c9436fb3",
@@ -6694,7 +6694,7 @@
   },
   "HeyPuter/everything": {
    "stars": 11382,
-   "forks": 1277,
+   "forks": 1278,
    "pushed": "2026-12-18",
    "head": "29453aee8c",
    "lang": "JavaScript",
@@ -6734,9 +6734,9 @@
   },
   "zortos293/Lichii": {
    "stars": 11037,
-   "forks": 1706,
+   "forks": 1707,
    "pushed": "2026-12-25",
-   "head": "07dd0fa0aa",
+   "head": "1a5415388c",
    "lang": "C++",
    "desc": "VERY experimental Nintendo Switch 1/2 emulator",
    "licence": "GPL-3.0",
@@ -6748,8 +6748,8 @@
    }
   },
   "anhao/ai-pose-gallery-zh": {
-   "stars": 11075,
-   "forks": 2866,
+   "stars": 11082,
+   "forks": 2868,
    "pushed": "2026-12-24",
    "head": "b32ad4dbb1",
    "lang": "TypeScript",
@@ -6765,7 +6765,7 @@
    "licence": "MIT"
   },
   "LNPANDY/NX2Apple": {
-   "stars": 10944,
+   "stars": 10946,
    "forks": 1281,
    "pushed": "2026-12-22",
    "head": "af4c03ae5a",
@@ -6788,10 +6788,10 @@
    }
   },
   "thtbee/nectarlink": {
-   "stars": 10832,
+   "stars": 10840,
    "forks": 839,
    "pushed": "2026-12-25",
-   "head": "1726d23126",
+   "head": "30b7a55952",
    "lang": "Rust",
    "desc": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
    "topics": [
@@ -6811,8 +6811,8 @@
    }
   },
   "jonathanmuller/NoModem": {
-   "stars": 11493,
-   "forks": 1547,
+   "stars": 11515,
+   "forks": 1551,
    "pushed": "2026-12-23",
    "head": "9d2c0de44b",
    "lang": "C",
@@ -6820,8 +6820,8 @@
    "licence": "AGPL-3.0"
   },
   "tidain/YunX-Desktop": {
-   "stars": 10526,
-   "forks": 768,
+   "stars": 10531,
+   "forks": 769,
    "pushed": "2026-12-25",
    "head": "383a65b79b",
    "lang": "Kotlin",
@@ -6835,8 +6835,8 @@
    }
   },
   "huami1314/GestaltX": {
-   "stars": 11339,
-   "forks": 2916,
+   "stars": 11344,
+   "forks": 2917,
    "pushed": "2026-12-24",
    "head": "8f811f9434",
    "lang": "Swift",
@@ -6851,9 +6851,9 @@
   },
   "storytold/effectcraft": {
    "stars": 10175,
-   "forks": 4908,
+   "forks": 4907,
    "pushed": "2026-12-25",
-   "head": "6a3ceab2a2",
+   "head": "e04ffd4da6",
    "lang": "Rust",
    "desc": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
    "topics": [
@@ -6872,10 +6872,10 @@
    }
   },
   "nvdriver/nvdriver": {
-   "stars": 10334,
+   "stars": 10336,
    "forks": 1310,
    "pushed": "2026-12-25",
-   "head": "98c50c9992",
+   "head": "ae444d41a0",
    "lang": "Rust",
    "desc": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
    "topics": [
@@ -6925,7 +6925,7 @@
    "licence": "MIT"
   },
   "valentderah/totk-pc-recomp": {
-   "stars": 9428,
+   "stars": 9430,
    "forks": 750,
    "pushed": "2026-12-25",
    "head": "b0bafd03e4",
@@ -6977,7 +6977,7 @@
    "licence": "Apache-2.0"
   },
   "MiniMax-AI/MFlashKV": {
-   "stars": 3460,
+   "stars": 3462,
    "forks": 382,
    "pushed": "2026-12-24",
    "head": "dd5f953657",
@@ -7016,8 +7016,8 @@
    "licence": "Apache-2.0"
   },
   "NVlabs/nanolize": {
-   "stars": 2836,
-   "forks": 204,
+   "stars": 2858,
+   "forks": 206,
    "pushed": "2026-12-25",
    "head": "b922c40d15",
    "lang": "Python",
@@ -7063,7 +7063,7 @@
    "head": "d9eb072ecc"
   },
   "anthropics/FlashProve": {
-   "stars": 1349,
+   "stars": 1350,
    "forks": 157,
    "pushed": "2026-12-18",
    "head": "c0b9013294",
@@ -7139,7 +7139,7 @@
    }
   },
   "vercel-labs/tui": {
-   "stars": 980,
+   "stars": 981,
    "forks": 43,
    "pushed": "2026-12-25",
    "head": "a7e426a3d2",
@@ -7172,7 +7172,7 @@
    "licence": "Apache-2.0"
   },
   "github/replica": {
-   "stars": 763,
+   "stars": 764,
    "forks": 90,
    "pushed": "2026-12-24",
    "head": "ca74f47862",
@@ -7261,7 +7261,7 @@
    "licence": "Apache-2.0"
   },
   "NVIDIA/GeoNeMo": {
-   "stars": 348,
+   "stars": 349,
    "forks": 59,
    "pushed": "2026-12-01",
    "head": "d7d7f93cc6",
@@ -7317,7 +7317,7 @@
    "licence": "NOASSERTION"
   },
   "huggingface/oppi": {
-   "stars": 322,
+   "stars": 323,
    "forks": 19,
    "pushed": "2026-12-25",
    "head": "69a0e3b0dc",
@@ -7391,7 +7391,7 @@
    }
   },
   "bytedance/Invariant-kernel": {
-   "stars": 49,
+   "stars": 50,
    "forks": 9,
    "pushed": "2026-12-22",
    "head": "2849182d34",
@@ -7419,7 +7419,7 @@
    "licence": "MIT"
   },
   "51bodila/quant-trading-math": {
-   "stars": 4180,
+   "stars": 4181,
    "forks": 905,
    "pushed": "2026-12-10",
    "head": "19e52378e8",
@@ -7436,7 +7436,7 @@
    "licence": "MIT"
   },
   "pithings/unkernel": {
-   "stars": 7768,
+   "stars": 7771,
    "forks": 631,
    "pushed": "2026-12-25",
    "head": "0dbb368c2a",
@@ -7474,10 +7474,10 @@
    }
   },
   "anomalyco/blood": {
-   "stars": 10503,
-   "forks": 365,
+   "stars": 10573,
+   "forks": 369,
    "pushed": "2026-12-25",
-   "head": "9bf93a6a36",
+   "head": "9ab08565a3",
    "lang": "C",
    "desc": "A stupidly fast language for building anything.",
    "topics": [
@@ -7655,7 +7655,7 @@
   },
   "mbzuai-oryx/LoopedWSP": {
    "stars": 159,
-   "forks": 26,
+   "forks": 28,
    "pushed": "2026-12-25",
    "head": "ced6af4f31",
    "lang": "Python",
@@ -8147,7 +8147,7 @@
    }
   },
   "codecrafters-io/build-your-own-x": {
-   "stars": 571006,
+   "stars": 571010,
    "forks": 53213,
    "pushed": "2026-12-22",
    "head": "ada2bc460d",
@@ -8163,8 +8163,8 @@
    ]
   },
   "sindresorhus/awesome": {
-   "stars": 558263,
-   "forks": 39290,
+   "stars": 558283,
+   "forks": 39292,
    "pushed": "2026-09-02",
    "head": "bc98e517dd",
    "desc": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
@@ -8178,8 +8178,8 @@
    "licence": "CC0-1.0"
   },
   "public-apis/public-apis": {
-   "stars": 506250,
-   "forks": 57740,
+   "stars": 506253,
+   "forks": 57739,
    "pushed": "2026-12-21",
    "head": "48c3fcfbfc",
    "lang": "Python",
@@ -8195,8 +8195,8 @@
    "licence": "MIT"
   },
   "freeCodeCamp/freeCodeCamp": {
-   "stars": 460556,
-   "forks": 46884,
+   "stars": 460561,
+   "forks": 46885,
    "pushed": "2026-12-25",
    "head": "fc95b2bdd6",
    "lang": "TypeScript",
@@ -8212,8 +8212,8 @@
    "licence": "BSD-3-Clause"
   },
   "EbookFoundation/free-programming-books": {
-   "stars": 404320,
-   "forks": 67411,
+   "stars": 404323,
+   "forks": 67414,
    "pushed": "2026-12-21",
    "head": "00cc906a16",
    "lang": "Python",
@@ -8228,10 +8228,10 @@
    "licence": "CC-BY-4.0"
   },
   "openclaw/openclaw": {
-   "stars": 396783,
-   "forks": 83294,
+   "stars": 396786,
+   "forks": 83291,
    "pushed": "2026-12-25",
-   "head": "b8a5b16f55",
+   "head": "a5215d7db1",
    "lang": "TypeScript",
    "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e",
    "topics": [
@@ -8251,7 +8251,7 @@
    }
   },
   "donnemartin/system-design-primer": {
-   "stars": 381432,
+   "stars": 381434,
    "forks": 59604,
    "pushed": "2026-09-15",
    "head": "ae9bbd7b02",
@@ -8268,7 +8268,7 @@
    "licence": "NOASSERTION"
   },
   "nilbuild/developer-roadmap": {
-   "stars": 374550,
+   "stars": 374555,
    "forks": 45551,
    "pushed": "2026-12-25",
    "head": "27ec4d8759",
@@ -8291,8 +8291,8 @@
    }
   },
   "jwasham/coding-interview-university": {
-   "stars": 366127,
-   "forks": 85219,
+   "stars": 366129,
+   "forks": 85220,
    "pushed": "2026-11-07",
    "head": "2399df2f68",
    "desc": "A complete computer science study plan to become a software engineer.",
@@ -8307,8 +8307,8 @@
    "licence": "CC-BY-SA-4.0"
   },
   "awesome-selfhosted/awesome-selfhosted": {
-   "stars": 349634,
-   "forks": 16271,
+   "stars": 349645,
+   "forks": 16272,
    "pushed": "2026-12-25",
    "head": "71569fc785",
    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
@@ -8329,7 +8329,7 @@
    }
   },
   "vinta/awesome-python": {
-   "stars": 342304,
+   "stars": 342308,
    "forks": 29278,
    "pushed": "2026-12-24",
    "head": "498b4325fe",
@@ -8346,8 +8346,8 @@
    "licence": "NOASSERTION"
   },
   "obra/superpowers": {
-   "stars": 343527,
-   "forks": 30422,
+   "stars": 343536,
+   "forks": 30426,
    "pushed": "2026-12-24",
    "head": "522986dabe",
    "lang": "Shell",
@@ -8369,7 +8369,7 @@
    }
   },
   "practical-tutorials/project-based-learning": {
-   "stars": 292279,
+   "stars": 292281,
    "forks": 36967,
    "pushed": "2026-12-21",
    "head": "c47954ad57",
@@ -8386,7 +8386,7 @@
    "licence": "MIT"
   },
   "996icu/996.ICU": {
-   "stars": 277190,
+   "stars": 277189,
    "forks": 20556,
    "pushed": "2025-08-22",
    "head": "f5e35f48d7",
@@ -8394,10 +8394,10 @@
    "licence": "NOASSERTION"
   },
   "NousResearch/hermes-agent": {
-   "stars": 276109,
-   "forks": 63342,
+   "stars": 276123,
+   "forks": 63347,
    "pushed": "2026-12-25",
-   "head": "5abc6e4a31",
+   "head": "01d014afb4",
    "lang": "Python",
    "desc": "The agent that grows with you",
    "topics": [
@@ -8417,8 +8417,8 @@
    }
   },
   "trimstray/the-book-of-secret-knowledge": {
-   "stars": 268715,
-   "forks": 15199,
+   "stars": 268724,
+   "forks": 15200,
    "pushed": "2024-11-19",
    "head": "7d37069a36",
    "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
@@ -8433,7 +8433,7 @@
    "licence": "MIT"
   },
   "torvalds/linux": {
-   "stars": 257814,
+   "stars": 257821,
    "forks": 66831,
    "pushed": "2026-12-24",
    "head": "a79543c10b",
@@ -8442,7 +8442,7 @@
    "licence": "NOASSERTION"
   },
   "react/react": {
-   "stars": 251583,
+   "stars": 251584,
    "forks": 51935,
    "pushed": "2026-12-25",
    "head": "599f5cd016",
@@ -8465,10 +8465,10 @@
    }
   },
   "anomalyco/opencode": {
-   "stars": 236181,
-   "forks": 32650,
+   "stars": 236193,
+   "forks": 32652,
    "pushed": "2026-12-25",
-   "head": "c8d80aa75d",
+   "head": "990ce89a6a",
    "lang": "Rust",
    "desc": "The open source coding agent.",
    "licence": "MIT",
@@ -8480,7 +8480,7 @@
    }
   },
   "TheAlgorithms/Python": {
-   "stars": 226976,
+   "stars": 226978,
    "forks": 51404,
    "pushed": "2026-12-22",
    "head": "9059f70e80",
@@ -8497,8 +8497,8 @@
    "licence": "MIT"
   },
   "firecrawl/firecrawl": {
-   "stars": 223879,
-   "forks": 11679,
+   "stars": 223891,
+   "forks": 11680,
    "pushed": "2026-12-25",
    "head": "f9f78beab4",
    "lang": "TypeScript",
@@ -8520,8 +8520,8 @@
    }
   },
   "yt-dlp/yt-dlp": {
-   "stars": 218231,
-   "forks": 19362,
+   "stars": 218247,
+   "forks": 19365,
    "pushed": "2026-12-22",
    "head": "525b8ebc63",
    "lang": "Python",
@@ -8543,7 +8543,7 @@
    }
   },
   "n8n-io/n8n": {
-   "stars": 215495,
+   "stars": 215501,
    "forks": 61996,
    "pushed": "2026-12-25",
    "head": "016154a482",
@@ -8602,7 +8602,7 @@
    }
   },
   "DigitalPlatDev/FreeDomain": {
-   "stars": 212375,
+   "stars": 212381,
    "forks": 4753,
    "pushed": "2026-08-12",
    "head": "9c7c541107",
@@ -8619,8 +8619,8 @@
    "licence": "AGPL-3.0"
   },
   "anthropics/skills": {
-   "stars": 212137,
-   "forks": 24728,
+   "stars": 212142,
+   "forks": 24731,
    "pushed": "2026-12-22",
    "head": "719bc4d770",
    "lang": "Python",
@@ -8630,7 +8630,7 @@
    ]
   },
   "massgravel/Microsoft-Activation-Scripts": {
-   "stars": 204505,
+   "stars": 204512,
    "forks": 19130,
    "pushed": "2026-11-11",
    "head": "6cfd6f455f",
@@ -8653,8 +8653,8 @@
    }
   },
   "tensorflow/tensorflow": {
-   "stars": 200275,
-   "forks": 76793,
+   "stars": 200276,
+   "forks": 76794,
    "pushed": "2026-12-25",
    "head": "53349842a6",
    "lang": "C++",
@@ -8676,8 +8676,8 @@
    }
   },
   "microsoft/markitdown": {
-   "stars": 204339,
-   "forks": 15714,
+   "stars": 204348,
+   "forks": 15715,
    "pushed": "2026-12-14",
    "head": "3ad018d01c",
    "lang": "Python",
@@ -8699,8 +8699,8 @@
    }
   },
   "avelino/awesome-go": {
-   "stars": 201704,
-   "forks": 13908,
+   "stars": 201717,
+   "forks": 13907,
    "pushed": "2026-12-25",
    "head": "9dd66788e7",
    "lang": "Go",
@@ -8716,7 +8716,7 @@
    "licence": "MIT"
   },
   "trekhleb/javascript-algorithms": {
-   "stars": 196794,
+   "stars": 196795,
    "forks": 30938,
    "pushed": "2026-07-26",
    "head": "85293e3e2b",
@@ -8733,7 +8733,7 @@
    "licence": "MIT"
   },
   "microsoft/vscode": {
-   "stars": 194652,
+   "stars": 194654,
    "forks": 43493,
    "pushed": "2026-12-25",
    "head": "f5b2b95fc5",
@@ -8755,8 +8755,8 @@
    }
   },
   "521xueweihan/HelloGitHub": {
-   "stars": 198077,
-   "forks": 13612,
+   "stars": 198093,
+   "forks": 13613,
    "pushed": "2026-11-27",
    "head": "10518f58df",
    "lang": "Python",
@@ -8775,7 +8775,7 @@
    }
   },
   "ohmyzsh/ohmyzsh": {
-   "stars": 191602,
+   "stars": 191604,
    "forks": 26468,
    "pushed": "2026-12-22",
    "head": "85eb471f60",
@@ -8792,7 +8792,7 @@
    "licence": "MIT"
   },
   "ollama/ollama": {
-   "stars": 191354,
+   "stars": 191359,
    "forks": 19881,
    "pushed": "2026-12-25",
    "head": "74d2531df9",
@@ -8846,8 +8846,8 @@
    "desc": "Python - 100\u5929\u4ece\u65b0\u624b\u5230\u5927\u5e08"
   },
   "CyC2018/CS-Notes": {
-   "stars": 186745,
-   "forks": 50481,
+   "stars": 186746,
+   "forks": 50480,
    "pushed": "2026-11-27",
    "head": "fee5d2f739",
    "lang": "JavaScript",
@@ -8878,7 +8878,7 @@
    "licence": "NOASSERTION"
   },
   "flutter/flutter": {
-   "stars": 181778,
+   "stars": 181779,
    "forks": 31529,
    "pushed": "2026-12-24",
    "head": "bc1f407ef4",
@@ -8901,8 +8901,8 @@
    }
   },
   "f/prompts.chat": {
-   "stars": 181461,
-   "forks": 22948,
+   "stars": 181470,
+   "forks": 22950,
    "pushed": "2026-12-24",
    "head": "0b5fb18b03",
    "lang": "MDX",
@@ -8918,8 +8918,8 @@
    "licence": "NOASSERTION"
   },
   "github/gitignore": {
-   "stars": 176876,
-   "forks": 81836,
+   "stars": 176878,
+   "forks": 81837,
    "pushed": "2026-12-11",
    "head": "2dd7806f98",
    "desc": "A collection of useful .gitignore templates",
@@ -8930,7 +8930,7 @@
    "licence": "CC0-1.0"
   },
   "twbs/bootstrap": {
-   "stars": 175666,
+   "stars": 175668,
    "forks": 78578,
    "pushed": "2026-12-24",
    "head": "1ad03a13b2",
@@ -8953,7 +8953,7 @@
    }
   },
   "msitarzewski/agency-agents": {
-   "stars": 177964,
+   "stars": 177974,
    "forks": 29104,
    "pushed": "2026-12-25",
    "head": "20fd2f1b98",
@@ -8962,7 +8962,7 @@
    "licence": "MIT"
   },
   "huggingface/transformers": {
-   "stars": 170274,
+   "stars": 170275,
    "forks": 35603,
    "pushed": "2026-12-25",
    "head": "f49b28caec",
@@ -8985,8 +8985,8 @@
    }
   },
   "AUTOMATIC1111/stable-diffusion-webui": {
-   "stars": 165508,
-   "forks": 30343,
+   "stars": 165506,
+   "forks": 30342,
    "pushed": "2026-03-02",
    "head": "82a973c043",
    "lang": "Python",
@@ -9008,7 +9008,7 @@
    }
   },
   "clash-verge-rev/clash-verge-rev": {
-   "stars": 167499,
+   "stars": 167518,
    "forks": 11951,
    "pushed": "2026-12-25",
    "head": "04327247b6",
@@ -9031,7 +9031,7 @@
    }
   },
   "jlevy/the-art-of-command-line": {
-   "stars": 162981,
+   "stars": 162982,
    "forks": 14829,
    "pushed": "2024-06-25",
    "head": "6b50745d2e",
@@ -9046,10 +9046,10 @@
    ]
   },
   "langgenius/dify": {
-   "stars": 163699,
+   "stars": 163702,
    "forks": 25979,
    "pushed": "2026-12-25",
-   "head": "8bb345fd10",
+   "head": "4f39df9f42",
    "lang": "Python",
    "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
    "topics": [
@@ -9069,7 +9069,7 @@
    }
   },
   "open-webui/open-webui": {
-   "stars": 162036,
+   "stars": 162038,
    "forks": 23470,
    "pushed": "2026-12-25",
    "head": "8f8ff29b4c",
@@ -9092,10 +9092,10 @@
    }
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-   "stars": 171103,
-   "forks": 17804,
+   "stars": 171164,
+   "forks": 17812,
    "pushed": "2026-12-25",
-   "head": "e9d49eefb2",
+   "head": "5d580c3279",
    "lang": "Python",
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "topics": [
@@ -9115,7 +9115,7 @@
    }
   },
   "Snailclimb/JavaGuide": {
-   "stars": 159992,
+   "stars": 159993,
    "forks": 46041,
    "pushed": "2026-12-24",
    "head": "02691071b9",
@@ -9132,8 +9132,8 @@
    "licence": "Apache-2.0"
   },
   "farion1231/cc-switch": {
-   "stars": 163991,
-   "forks": 10620,
+   "stars": 164002,
+   "forks": 10622,
    "pushed": "2026-12-25",
    "head": "22b5befb94",
    "lang": "Rust",
@@ -9155,7 +9155,7 @@
    }
   },
   "anthropics/claude-code": {
-   "stars": 160405,
+   "stars": 160404,
    "forks": 24857,
    "pushed": "2026-12-25",
    "head": "49394378c5",
@@ -9169,8 +9169,8 @@
    }
   },
   "langflow-ai/langflow": {
-   "stars": 157490,
-   "forks": 10539,
+   "stars": 157489,
+   "forks": 10540,
    "pushed": "2026-12-25",
    "head": "b5ba8b0c21",
    "lang": "Python",
@@ -9192,8 +9192,8 @@
    }
   },
   "Genymobile/scrcpy": {
-   "stars": 159112,
-   "forks": 14537,
+   "stars": 159119,
+   "forks": 14539,
    "pushed": "2026-12-23",
    "head": "ac19d5fc07",
    "lang": "C",
@@ -9215,8 +9215,8 @@
    }
   },
   "github/spec-kit": {
-   "stars": 156895,
-   "forks": 14055,
+   "stars": 156901,
+   "forks": 14053,
    "pushed": "2026-12-24",
    "head": "571736d35d",
    "lang": "Python",
@@ -9238,8 +9238,8 @@
    }
   },
   "langchain-ai/langchain": {
-   "stars": 151176,
-   "forks": 25387,
+   "stars": 151177,
+   "forks": 25389,
    "pushed": "2026-12-25",
    "head": "3e218566f2",
    "lang": "Python",
@@ -9264,8 +9264,8 @@
    "gone": true
   },
   "harry0703/MoneyPrinterTurbo": {
-   "stars": 150789,
-   "forks": 24374,
+   "stars": 150793,
+   "forks": 24373,
    "pushed": "2026-12-25",
    "head": "1e44d3ca3a",
    "lang": "Python",
@@ -9287,7 +9287,7 @@
    }
   },
   "airbnb/javascript": {
-   "stars": 148027,
+   "stars": 148028,
    "forks": 26434,
    "pushed": "2026-04-16",
    "head": "8ed19247be",
@@ -9304,8 +9304,8 @@
    "licence": "MIT"
   },
   "Shubhamsaboo/awesome-llm-apps": {
-   "stars": 149331,
-   "forks": 22057,
+   "stars": 149335,
+   "forks": 22055,
    "pushed": "2026-12-24",
    "head": "4e7cb56c5d",
    "lang": "Python",
@@ -9319,7 +9319,7 @@
    "licence": "Apache-2.0"
   },
   "iptv-org/iptv": {
-   "stars": 147561,
+   "stars": 147564,
    "forks": 8806,
    "pushed": "2026-12-25",
    "head": "34f5f08452",
@@ -9335,7 +9335,7 @@
    "licence": "Unlicense"
   },
   "x1xhlol/system-prompts-and-models-of-ai-tools": {
-   "stars": 145282,
+   "stars": 145281,
    "forks": 34514,
    "pushed": "2026-10-12",
    "head": "162db92f54",
@@ -9351,7 +9351,7 @@
    "licence": "GPL-3.0"
   },
   "ripienaar/free-for-dev": {
-   "stars": 146467,
+   "stars": 146468,
    "forks": 15968,
    "pushed": "2026-12-24",
    "head": "7df304ca15",
@@ -9363,10 +9363,10 @@
    ]
   },
   "vercel/next.js": {
-   "stars": 144038,
-   "forks": 32169,
+   "stars": 144040,
+   "forks": 32170,
    "pushed": "2026-12-25",
-   "head": "efabcc9ffb",
+   "head": "020f36fcba",
    "lang": "JavaScript",
    "desc": "The React Framework",
    "topics": [
@@ -9386,7 +9386,7 @@
    }
   },
   "yangshun/tech-interview-handbook": {
-   "stars": 144124,
+   "stars": 144125,
    "forks": 16915,
    "pushed": "2026-12-21",
    "head": "54acdfaf40",
@@ -9403,8 +9403,8 @@
    "licence": "MIT"
   },
   "microsoft/PowerToys": {
-   "stars": 142941,
-   "forks": 8793,
+   "stars": 142948,
+   "forks": 8794,
    "pushed": "2026-12-25",
    "head": "22ea44f880",
    "lang": "C",
@@ -9426,7 +9426,7 @@
    }
   },
   "ytdl-org/youtube-dl": {
-   "stars": 141859,
+   "stars": 141861,
    "forks": 10677,
    "pushed": "2026-11-28",
    "head": "41b8560994",
@@ -9441,7 +9441,7 @@
    }
   },
   "golang/go": {
-   "stars": 138537,
+   "stars": 138541,
    "forks": 19601,
    "pushed": "2026-12-25",
    "head": "9affd0ffed",
@@ -9456,8 +9456,8 @@
    "licence": "BSD-3-Clause"
   },
   "ggml-org/llama.cpp": {
-   "stars": 140650,
-   "forks": 27829,
+   "stars": 140660,
+   "forks": 27834,
    "pushed": "2026-12-25",
    "head": "5090ef2882",
    "lang": "C++",
@@ -9474,8 +9474,8 @@
    }
   },
   "openai/codex": {
-   "stars": 140009,
-   "forks": 22179,
+   "stars": 140017,
+   "forks": 22180,
    "pushed": "2026-12-25",
    "head": "f8cc658d46",
    "lang": "Rust",
@@ -9489,7 +9489,7 @@
    }
   },
   "excalidraw/excalidraw": {
-   "stars": 138046,
+   "stars": 138050,
    "forks": 16754,
    "pushed": "2026-12-23",
    "head": "c2afe49b0c",
@@ -9528,8 +9528,8 @@
    ]
   },
   "rustdesk/rustdesk": {
-   "stars": 137515,
-   "forks": 22745,
+   "stars": 137523,
+   "forks": 22749,
    "pushed": "2026-12-25",
    "head": "8fb3cfc846",
    "lang": "Rust",
@@ -9552,7 +9552,7 @@
   },
   "krahets/hello-algo": {
    "stars": 133598,
-   "forks": 15580,
+   "forks": 15578,
    "pushed": "2026-12-25",
    "head": "4cf6f9e41a",
    "lang": "Python",
@@ -9574,8 +9574,8 @@
    }
   },
   "shadcn-ui/ui": {
-   "stars": 131582,
-   "forks": 11159,
+   "stars": 131585,
+   "forks": 11162,
    "pushed": "2026-12-25",
    "head": "7d685c2bd1",
    "lang": "TypeScript",
@@ -9620,7 +9620,7 @@
    }
   },
   "kubernetes/kubernetes": {
-   "stars": 127840,
+   "stars": 127842,
    "forks": 44605,
    "pushed": "2026-12-25",
    "head": "d699581abc",
@@ -9641,7 +9641,7 @@
    }
   },
   "Hack-with-Github/Awesome-Hacking": {
-   "stars": 129118,
+   "stars": 129124,
    "forks": 11223,
    "pushed": "2026-10-27",
    "head": "440486fd08",
@@ -9681,7 +9681,7 @@
    "renamed": "react/react-native"
   },
   "TauricResearch/TradingAgents": {
-   "stars": 127322,
+   "stars": 127327,
    "forks": 24265,
    "pushed": "2026-12-23",
    "head": "d25ed9596a",
@@ -9704,8 +9704,8 @@
    }
   },
   "microsoft/generative-ai-for-beginners": {
-   "stars": 125964,
-   "forks": 68076,
+   "stars": 125966,
+   "forks": 68079,
    "pushed": "2026-12-24",
    "head": "899f0de456",
    "lang": "Jupyter Notebook",
@@ -9721,7 +9721,7 @@
    "licence": "MIT"
   },
   "electron/electron": {
-   "stars": 124629,
+   "stars": 124632,
    "forks": 18015,
    "pushed": "2026-12-25",
    "head": "54b8578b4d",
@@ -9747,9 +9747,9 @@
    "stars": 124320,
    "forks": 13963,
    "pushed": "2026-12-25",
-   "head": "68dd14f0b5",
+   "head": "8120d1d561",
    "lang": "Python",
-   "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+   "desc": "Stealth browser infrastructure for AI agents.",
    "topics": [
     "llm",
     "ai-agents",
@@ -9767,7 +9767,7 @@
    }
   },
   "pbakaus/impeccable": {
-   "stars": 130789,
+   "stars": 130796,
    "forks": 8002,
    "pushed": "2026-12-25",
    "head": "dfc1d237aa",
@@ -9789,8 +9789,8 @@
    }
   },
   "thedotmack/claude-mem": {
-   "stars": 124090,
-   "forks": 10961,
+   "stars": 124094,
+   "forks": 10958,
    "pushed": "2026-12-25",
    "head": "fc8bce38de",
    "lang": "TypeScript",
@@ -9812,8 +9812,8 @@
    }
   },
   "anthropics/claude-plugins-official": {
-   "stars": 50582,
-   "forks": 5435,
+   "stars": 50587,
+   "forks": 5436,
    "pushed": "2026-12-25",
    "head": "c9308d8f85",
    "lang": "Python",
@@ -9826,8 +9826,8 @@
    "licence": "Apache-2.0"
   },
   "google-labs-code/stitch-skills": {
-   "stars": 18968,
-   "forks": 1658,
+   "stars": 18969,
+   "forks": 1660,
    "pushed": "2026-12-22",
    "head": "5f0a59a4b5",
    "lang": "TypeScript",
@@ -9849,8 +9849,8 @@
    "licence": "MIT"
   },
   "K-Dense-AI/scientific-agent-skills": {
-   "stars": 61703,
-   "forks": 5368,
+   "stars": 61707,
+   "forks": 5369,
    "pushed": "2026-12-21",
    "head": "e4e38c1618",
    "lang": "Python",
@@ -9872,8 +9872,8 @@
    }
   },
   "hugohe3/ppt-master": {
-   "stars": 86839,
-   "forks": 6670,
+   "stars": 86845,
+   "forks": 6671,
    "pushed": "2026-12-24",
    "head": "97b486f12f",
    "lang": "Python",
@@ -9895,8 +9895,8 @@
    }
   },
   "MadsLorentzen/ai-job-search": {
-   "stars": 77074,
-   "forks": 24197,
+   "stars": 77076,
+   "forks": 24200,
    "pushed": "2026-12-25",
    "head": "3049ea6059",
    "lang": "Python",
@@ -9919,7 +9919,7 @@
    "renamed": "ai-job-search-dev/ai-job-search"
   },
   "tigerless-labs/autoharness": {
-   "stars": 7815,
+   "stars": 7818,
    "forks": 578,
    "pushed": "2026-12-24",
    "head": "0ee788b848",
@@ -9941,8 +9941,8 @@
    }
   },
   "hypit-ai/hypit": {
-   "stars": 33507,
-   "forks": 4023,
+   "stars": 33510,
+   "forks": 4025,
    "pushed": "2026-12-24",
    "head": "11ddf34c5a",
    "lang": "TypeScript",
@@ -10019,7 +10019,7 @@
    }
   },
   "chuspeeism/dashi-ppt-skill": {
-   "stars": 12070,
+   "stars": 12072,
    "forks": 984,
    "pushed": "2026-11-06",
    "head": "d2b75389ca",
@@ -10065,7 +10065,7 @@
    }
   },
   "Agents365-ai/drawio-skill": {
-   "stars": 11488,
+   "stars": 11490,
    "forks": 795,
    "pushed": "2026-12-25",
    "head": "c1f3c6d4cc",
@@ -10089,7 +10089,7 @@
   },
   "ComposioHQ/awesome-claude-skills": {
    "stars": 82221,
-   "forks": 10543,
+   "forks": 10544,
    "pushed": "2026-09-18",
    "head": "be2a406907",
    "lang": "Python",
@@ -10104,8 +10104,8 @@
    ]
   },
   "hesreallyhim/awesome-claude-code": {
-   "stars": 60720,
-   "forks": 5130,
+   "stars": 60722,
+   "forks": 5131,
    "pushed": "2026-12-25",
    "head": "1a31805245",
    "lang": "Python",
@@ -10122,7 +10122,7 @@
   },
   "travisvn/awesome-claude-skills": {
    "stars": 16192,
-   "forks": 2349,
+   "forks": 2350,
    "pushed": "2026-04-28",
    "head": "1da55aa810",
    "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows \u2014 particularly Claude Code",
@@ -10136,7 +10136,7 @@
    ]
   },
   "hindsightai/hindsight": {
-   "stars": 76355,
+   "stars": 76367,
    "forks": 9304,
    "pushed": "2026-12-24",
    "head": "fc7ea87f38",
@@ -10157,10 +10157,10 @@
    }
   },
   "BitterSecurity/Decepticon": {
-   "stars": 23761,
-   "forks": 4049,
+   "stars": 23777,
+   "forks": 4050,
    "pushed": "2026-12-25",
-   "head": "ed87c9761d",
+   "head": "84cef2d2a4",
    "lang": "Python",
    "desc": "Autonomous Hacking Agent for Red Team",
    "topics": [
@@ -10180,7 +10180,7 @@
    }
   },
   "cursor/plugins": {
-   "stars": 27692,
+   "stars": 27698,
    "forks": 3041,
    "pushed": "2026-12-25",
    "head": "3f7f415a49",
@@ -10232,7 +10232,7 @@
    }
   },
   "shareAI-lab/learn-claude-code": {
-   "stars": 82024,
+   "stars": 82029,
    "forks": 13008,
    "pushed": "2026-11-15",
    "head": "448c75bb59",
